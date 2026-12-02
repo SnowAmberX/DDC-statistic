@@ -1,0 +1,6 @@
+# Preserve the bytes covered by the cleaned corpus manifest on every checkout.
+cleaning/*.py text eol=lf
+cleaning/*.cpp text eol=lf
+cleaning/reference/*.csv -text whitespace=cr-at-eol
+data/cleaned_v3_1/*.csv -text whitespace=cr-at-eol
+data/cleaned_v3_1/*.json text eol=lf
