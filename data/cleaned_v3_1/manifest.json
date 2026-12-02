@@ -1,0 +1,62 @@
+{
+  "ag_news_revision": "eb185aade064a813bc0b7f42de02595523103ca4",
+  "code_sha256": {
+    "build.py": "da6c8d91fceb331b8cba70805b9c70d45cf880bcf437a6f27bcdeb014401bc79",
+    "clean_encoding.py": "6cfa0d44fb072fa8977ab7ece462b1c1363ff21742d90b44058febf6a568a4b9",
+    "cross_overlap.py": "81ac80d82b5a8d8cd60b6ba11da31e808ba8c314b107b386d8a3e797499a6986",
+    "label_leak.py": "e2136cafb84c914c2c885f6adbeabbe471db60f4ef15be91b12dde93c6d91455",
+    "near.cpp": "8f4883150d0f21e7c16f44634ad1cffbcbc973a2a042392b7c651bfa5b25e576",
+    "news_reference.py": "502fb849a4e8bfb7fba153976cc58190a5eab1337c8ca73852f697e687b8e3f7",
+    "raw_catalogue_match.py": "98d2f993d7cb88698a70c3a8a314d2cb0ae39e33d45943f5af83ee4b97643aa2",
+    "raw_evidence.py": "7da89d2f064edb0eab65b391e01ce04376d94bb7fad072f332518eea82126a2b",
+    "raw_groups.py": "59cd662e7aacf00a0244e934a7b040422fa6686934087aeab48c32b7fa007f31",
+    "raw_identity.py": "28ab250a9d2b9c32c5a87685052843481f712aa614c13e43659bec0e13826185",
+    "raw_news_labels.py": "676945cb57729a1c68962d8a1ef2620009096986332afa4cbf1148ae68dc6d4a",
+    "raw_paratext.py": "9847cfe65297ddff505a755e3329dd0561dbd1978ee58a27b49d8601098079c0",
+    "raw_review.py": "17988d8ae7f12a440c06e4e9a8cb7909ebeb51fd6bc7665bc9dd2d8477c04ce5",
+    "raw_reviewed_labels.py": "ec430f6909b44e9a624cdb8f6447fd10100e5ed04ab161ef5bd059224bf01bfe",
+    "raw_sources.py": "5e712c9a07ba9292dde7208849cac568cf92c7d5a43892bed2a95c85b59b4d4f",
+    "raw_text.py": "e132a173cb977cb8b888e5d892731dd71aebc36996b8b10e7e31ebbc956f9059",
+    "records.py": "96218b06d3b7709bfcb0e4a809eebe3f920f56f993f5417d24e40f71bc2a163c",
+    "text_quality.py": "06556a7c51720a8b5279653903d93394986a3c7ad6bd5901132360897d130fe5",
+    "wire_encoding.py": "4ac97b8ec8beaba375ba41c8749ade6dee8128c984cd70738d77f2f7ba24954f"
+  },
+  "commit": "84ac373ef48816e66566b35133cb40251373031f",
+  "output_content_sha256": {
+    "catalogue_verified.csv": "ff27bb576e756317476276b8dcfbc1c2a91648d14222129ee6f00fb9e923dd84",
+    "group_members.csv.gz": "b89356f7c317707aa441999e97459eec8506d1afc2ca7d35d079801e10694940",
+    "news_label_provenance.csv.gz": "f55d5b358e1bac269b1a1608f89bc6034d1c9d9821c66d63d9c50d955ef39650",
+    "per_class.csv": "ed8eb0b7d8fe5015fc4e13ab14b461798cdc1924857f061d877e6973dbbb17cf",
+    "review_source_links.csv.gz": "7b9ba31e51fab98c5244628faf7a20e85e161270e3bdae21c10b7177a4bdc644",
+    "reviewed_label_sources.csv.gz": "368538845d0d3be5150ad15c258250d5bdfe97cdd6d9ace6e0051c1e2f4e6691",
+    "source_abstract_conflicts.csv.gz": "db1f717f7add51b943787342d300c68947ce24460a74c2030add5b7bc1cd4617",
+    "source_ai_matches.csv.gz": "bb58680033df801f0c2004296ed58bbf1a105da2a1d13f440b05eec7a578b841",
+    "source_inventory.json": "3f2b291def09c0f3e8316d214bdd6f6d2915dc53020db3b13f2a4a8e319e554e",
+    "source_label_conflicts.csv.gz": "295120d469fd61cb1528374a0e166ab061f302325e79486676be3fc342644afe",
+    "source_news_conflicts.csv.gz": "dec0857fe5f1883cad67fafa6a3c3a313fe317a396ef4ed637d557a438cd562d",
+    "source_rows.csv.gz": "fd581f33691ea70891d427cf9eaefd7e0a0a1755d8ea1042f90215ed403e9360",
+    "summary.json": "998e56b2a63e4818753295cbc38cc0bdb94f0adb26e6ed1031ac803fedee941c",
+    "works.csv.gz": "ef73790663ebb317d3aa9e60630cfe56a572cffe89d6d994edb6491f2e3a5d58"
+  },
+  "pipeline": "ddc-clean-v3.1",
+  "reference_sha256": {
+    "ag_news_fingerprints.tsv.gz": "1bdc65f853e6b62f7a78179f79539caf5b48f982a45fe8e15ffa2fdb6620bc7d",
+    "ag_news_label_provenance.csv.gz": "51fb9172033238ce85d68c78f8442d2cfb328a1751261c0a795ceb02487a0467",
+    "catalogue.jsonl.gz": "3e731dfc25d20dc885e88d7bbc7d52c326a96f38f5549d7447523c8033c84719",
+    "dictionary_label_review.csv": "db5a9f8c2babf086d5a9ecbc1f93cc9c5d8d73e9d8ef731da7df9bd889509d36",
+    "label_mapping.csv": "edaec2451bbac9c1ab51864e47a47cae350798aecb384aea44d244e80eb360fb",
+    "raw_catalogue_rows.csv": "811cea9c8515e3d4785f92792720c92de9e764cca13dc7b16add1a3196298f75",
+    "review.csv": "ac14ddbc66a65db66e5992b6c414d4a437a7e532f6b775fcc19697013ed67c5e",
+    "sections.csv": "0e90c0570d5d91c1d3909725347e8b207296eda7e050c6712bd8dc19334577a3",
+    "unresolved_groups.csv": "c6fc2f55e47595a6887e3f6a46b63476e2371d75e3d758ca22c3c98ea63f5be7",
+    "work_id_aliases.csv.gz": "1e7b58a96a67092227642e8347db2a9a2767cff58dcd4b3d9b0a43e7f29be2f6"
+  },
+  "runtime": {
+    "fasttext": "0.9.3",
+    "numpy": "1.26.4",
+    "openpyxl": "3.1.5",
+    "python": "3.12.13"
+  },
+  "source_tree": "data/data_merge",
+  "upstream": "https://github.com/Jerry-poor/DDC-statistic"
+}

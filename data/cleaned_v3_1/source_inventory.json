@@ -1,0 +1,4144 @@
+[
+  {
+    "blob": "d738a3666415af62454c1d3d2934c5018ec6fdd4",
+    "commit": "84ac373ef48816e66566b35133cb40251373031f",
+    "eligible": 0,
+    "encoding": "Office Open XML",
+    "path": "data/data_merge/0-49.xlsx",
+    "role": "分号段导入工作簿",
+    "rows": 322,
+    "sheets": [
+      {
+        "ai_marked": 0,
+        "ddc_number_formats": {
+          "General": 322
+        },
+        "ddc_types": {
+          "n": 322
+        },
+        "eligible": 0,
+        "eligible_depths": {},
+        "errors": {
+          "短码缺少明确三位原值或显示格式": 322,
+          "缺少字段值:abstract": 3
+        },
+        "headers": [
+          "DDC",
+          "Title",
+          "description",
+          "",
+          ""
+        ],
+        "mapping": {
+          "abstract": "description",
+          "code": "DDC",
+          "title": "Title"
+        },
+        "name": "Sheet1",
+        "raw_code_widths": {
+          "1": 13,
+          "2": 309
+        },
+        "rows": 322,
+        "schema_errors": []
+      }
+    ],
+    "status": "已读"
+  },
+  {
+    "blob": "cb147caff9e64215c81cbf01a1cddec2e8f15679",
+    "commit": "84ac373ef48816e66566b35133cb40251373031f",
+    "eligible": 402,
+    "encoding": "Office Open XML",
+    "path": "data/data_merge/053to99.xlsx",
+    "role": "分号段导入工作簿",
+    "rows": 402,
+    "sheets": [
+      {
+        "ai_marked": 0,
+        "ddc_number_formats": {
+          "General": 402
+        },
+        "ddc_types": {
+          "s": 402
+        },
+        "eligible": 402,
+        "eligible_depths": {
+          "3": 402
+        },
+        "errors": {},
+        "headers": [
+          "DDC",
+          "title",
+          "description"
+        ],
+        "mapping": {
+          "abstract": "description",
+          "code": "DDC",
+          "title": "title"
+        },
+        "name": "english_book_description",
+        "raw_code_widths": {
+          "3": 402
+        },
+        "rows": 402,
+        "schema_errors": []
+      }
+    ],
+    "status": "已读"
+  },
+  {
+    "blob": "089f4cb34ea868b287bbe6e0cc1a3c90dc0b18d9",
+    "commit": "84ac373ef48816e66566b35133cb40251373031f",
+    "eligible": 1161,
+    "encoding": "Office Open XML",
+    "path": "data/data_merge/104to169.xlsx",
+    "role": "分号段导入工作簿",
+    "rows": 1161,
+    "sheets": [
+      {
+        "ai_marked": 0,
+        "ddc_number_formats": {
+          "General": 1161
+        },
+        "ddc_types": {
+          "s": 1161
+        },
+        "eligible": 1161,
+        "eligible_depths": {
+          "3": 1161
+        },
+        "errors": {},
+        "headers": [
+          "DDC",
+          "Title",
+          "description"
+        ],
+        "mapping": {
+          "abstract": "description",
+          "code": "DDC",
+          "title": "Title"
+        },
+        "name": "Sheet1",
+        "raw_code_widths": {
+          "3": 1161
+        },
+        "rows": 1161,
+        "schema_errors": []
+      }
+    ],
+    "status": "已读"
+  },
+  {
+    "blob": "1f16473d31fa929d1ae7475a1d285b83569e7c67",
+    "commit": "84ac373ef48816e66566b35133cb40251373031f",
+    "eligible": 1141,
+    "encoding": "Office Open XML",
+    "path": "data/data_merge/104to169_2.xlsx",
+    "role": "分号段导入工作簿",
+    "rows": 1141,
+    "sheets": [
+      {
+        "ai_marked": 0,
+        "ddc_number_formats": {
+          "General": 1141
+        },
+        "ddc_types": {
+          "s": 1141
+        },
+        "eligible": 1141,
+        "eligible_depths": {
+          "3": 1141
+        },
+        "errors": {},
+        "headers": [
+          "DDC",
+          "Title",
+          "description"
+        ],
+        "mapping": {
+          "abstract": "description",
+          "code": "DDC",
+          "title": "Title"
+        },
+        "name": "Sheet1",
+        "raw_code_widths": {
+          "3": 1141
+        },
+        "rows": 1141,
+        "schema_errors": []
+      }
+    ],
+    "status": "已读"
+  },
+  {
+    "blob": "78346578ad8d01bdb0e6ea15609082164d8b653c",
+    "commit": "84ac373ef48816e66566b35133cb40251373031f",
+    "eligible": 1537,
+    "encoding": "Office Open XML",
+    "path": "data/data_merge/213-298.xlsx",
+    "role": "分号段导入工作簿",
+    "rows": 1537,
+    "sheets": [
+      {
+        "ai_marked": 0,
+        "ddc_number_formats": {
+          "General": 1537
+        },
+        "ddc_types": {
+          "n": 1537
+        },
+        "eligible": 1537,
+        "eligible_depths": {
+          "3": 1537
+        },
+        "errors": {},
+        "headers": [
+          "DDC",
+          "Title",
+          "description"
+        ],
+        "mapping": {
+          "abstract": "description",
+          "code": "DDC",
+          "title": "Title"
+        },
+        "name": "Sheet",
+        "raw_code_widths": {
+          "3": 1537
+        },
+        "rows": 1537,
+        "schema_errors": []
+      }
+    ],
+    "status": "已读"
+  },
+  {
+    "blob": "a7687837028e88d969cd949d76f5100d13f78725",
+    "commit": "84ac373ef48816e66566b35133cb40251373031f",
+    "eligible": 1014,
+    "encoding": "Office Open XML",
+    "path": "data/data_merge/308 - 396.xlsx",
+    "role": "分号段导入工作簿",
+    "rows": 1014,
+    "sheets": [
+      {
+        "ai_marked": 0,
+        "ddc_number_formats": {
+          "General": 1014
+        },
+        "ddc_types": {
+          "s": 1014
+        },
+        "eligible": 1014,
+        "eligible_depths": {
+          "3": 1014
+        },
+        "errors": {},
+        "headers": [
+          "DDC",
+          "Title",
+          "description"
+        ],
+        "mapping": {
+          "abstract": "description",
+          "code": "DDC",
+          "title": "Title"
+        },
+        "name": "Sheet1",
+        "raw_code_widths": {
+          "3": 1014
+        },
+        "rows": 1014,
+        "schema_errors": []
+      }
+    ],
+    "status": "已读"
+  },
+  {
+    "blob": "3f8a3e044c7d475d266df68c87118adf53d492c2",
+    "commit": "84ac373ef48816e66566b35133cb40251373031f",
+    "eligible": 2509,
+    "encoding": "Office Open XML",
+    "path": "data/data_merge/403to474.xlsx",
+    "role": "分号段导入工作簿",
+    "rows": 2509,
+    "sheets": [
+      {
+        "ai_marked": 0,
+        "ddc_number_formats": {
+          "General": 2509
+        },
+        "ddc_types": {
+          "n": 22,
+          "s": 2487
+        },
+        "eligible": 2509,
+        "eligible_depths": {
+          "3": 2509
+        },
+        "errors": {},
+        "headers": [
+          "mds_code",
+          "bookid",
+          "title",
+          "description"
+        ],
+        "mapping": {
+          "abstract": "description",
+          "code": "mds_code",
+          "title": "title"
+        },
+        "name": "english_description",
+        "raw_code_widths": {
+          "3": 2509
+        },
+        "rows": 2509,
+        "schema_errors": []
+      }
+    ],
+    "status": "已读"
+  },
+  {
+    "blob": "faa63636c627ed233e4bc3103e5596e96b82d13a",
+    "commit": "84ac373ef48816e66566b35133cb40251373031f",
+    "eligible": 3313,
+    "encoding": "Office Open XML",
+    "path": "data/data_merge/476to603.xlsx",
+    "role": "分号段导入工作簿",
+    "rows": 3313,
+    "sheets": [
+      {
+        "ai_marked": 0,
+        "ddc_number_formats": {
+          "General": 3313
+        },
+        "ddc_types": {
+          "s": 3313
+        },
+        "eligible": 3313,
+        "eligible_depths": {
+          "3": 3313
+        },
+        "errors": {},
+        "headers": [
+          "DDC",
+          "Title",
+          "description"
+        ],
+        "mapping": {
+          "abstract": "description",
+          "code": "DDC",
+          "title": "Title"
+        },
+        "name": "Sheet1",
+        "raw_code_widths": {
+          "3": 3313
+        },
+        "rows": 3313,
+        "schema_errors": []
+      }
+    ],
+    "status": "已读"
+  },
+  {
+    "blob": "1960e2e5d7ea29484b085a29a82d61b4c4c79bdd",
+    "commit": "84ac373ef48816e66566b35133cb40251373031f",
+    "eligible": 1508,
+    "encoding": "Office Open XML",
+    "path": "data/data_merge/605-765.xlsx",
+    "role": "分号段导入工作簿",
+    "rows": 1509,
+    "sheets": [
+      {
+        "ai_marked": 0,
+        "ddc_number_formats": {
+          "General": 1509
+        },
+        "ddc_types": {
+          "n": 1509
+        },
+        "eligible": 1508,
+        "eligible_depths": {
+          "3": 1508
+        },
+        "errors": {
+          "非文本或错误单元格:title": 1
+        },
+        "headers": [
+          "DDC",
+          "Title",
+          "description"
+        ],
+        "mapping": {
+          "abstract": "description",
+          "code": "DDC",
+          "title": "Title"
+        },
+        "name": "Sheet",
+        "raw_code_widths": {
+          "3": 1509
+        },
+        "rows": 1509,
+        "schema_errors": []
+      }
+    ],
+    "status": "已读"
+  },
+  {
+    "blob": "e555728c6005c502ec1ec718cf55e58fb873ca80",
+    "commit": "84ac373ef48816e66566b35133cb40251373031f",
+    "eligible": 1257,
+    "encoding": "Office Open XML",
+    "path": "data/data_merge/766-909.xlsx",
+    "role": "分号段导入工作簿",
+    "rows": 1257,
+    "sheets": [
+      {
+        "ai_marked": 0,
+        "ddc_number_formats": {
+          "General": 1257
+        },
+        "ddc_types": {
+          "s": 1257
+        },
+        "eligible": 1257,
+        "eligible_depths": {
+          "3": 1257
+        },
+        "errors": {},
+        "headers": [
+          "DDC",
+          "Title",
+          "description"
+        ],
+        "mapping": {
+          "abstract": "description",
+          "code": "DDC",
+          "title": "Title"
+        },
+        "name": "Sheet1",
+        "raw_code_widths": {
+          "3": 1257
+        },
+        "rows": 1257,
+        "schema_errors": []
+      }
+    ],
+    "status": "已读"
+  },
+  {
+    "blob": "56e42e56c8c2dbaee86816e1285c1eeae2b70344",
+    "commit": "84ac373ef48816e66566b35133cb40251373031f",
+    "eligible": 2887,
+    "encoding": "Office Open XML",
+    "path": "data/data_merge/910-940.xlsx",
+    "role": "分号段导入工作簿",
+    "rows": 2888,
+    "sheets": [
+      {
+        "ai_marked": 0,
+        "ddc_number_formats": {
+          "General": 2888
+        },
+        "ddc_types": {
+          "n": 2888
+        },
+        "eligible": 2887,
+        "eligible_depths": {
+          "3": 2887
+        },
+        "errors": {
+          "缺少字段值:title": 1
+        },
+        "headers": [
+          "DDC",
+          "Title",
+          "description"
+        ],
+        "mapping": {
+          "abstract": "description",
+          "code": "DDC",
+          "title": "Title"
+        },
+        "name": "Sheet1",
+        "raw_code_widths": {
+          "3": 2888
+        },
+        "rows": 2888,
+        "schema_errors": []
+      }
+    ],
+    "status": "已读"
+  },
+  {
+    "blob": "1054d2e7edd60b105b7f18e8820daa293344ea4e",
+    "commit": "84ac373ef48816e66566b35133cb40251373031f",
+    "eligible": 3737,
+    "encoding": "Office Open XML",
+    "path": "data/data_merge/941-970.xlsx",
+    "role": "分号段导入工作簿",
+    "rows": 3737,
+    "sheets": [
+      {
+        "ai_marked": 0,
+        "ddc_number_formats": {
+          "General": 3737
+        },
+        "ddc_types": {
+          "s": 3737
+        },
+        "eligible": 3737,
+        "eligible_depths": {
+          "3": 3737
+        },
+        "errors": {},
+        "headers": [
+          "mds_code",
+          "title",
+          "description"
+        ],
+        "mapping": {
+          "abstract": "description",
+          "code": "mds_code",
+          "title": "title"
+        },
+        "name": "books",
+        "raw_code_widths": {
+          "3": 3737
+        },
+        "rows": 3737,
+        "schema_errors": []
+      }
+    ],
+    "status": "已读"
+  },
+  {
+    "blob": "f264399d0baf3f19272fb3c5cfccfea100547d8f",
+    "commit": "84ac373ef48816e66566b35133cb40251373031f",
+    "eligible": 2990,
+    "encoding": "Office Open XML",
+    "path": "data/data_merge/971-999.xlsx",
+    "role": "分号段导入工作簿",
+    "rows": 2990,
+    "sheets": [
+      {
+        "ai_marked": 0,
+        "ddc_number_formats": {
+          "General": 2990
+        },
+        "ddc_types": {
+          "s": 2990
+        },
+        "eligible": 2990,
+        "eligible_depths": {
+          "3": 2990
+        },
+        "errors": {},
+        "headers": [
+          "DDC",
+          "Title",
+          "description"
+        ],
+        "mapping": {
+          "abstract": "description",
+          "code": "DDC",
+          "title": "Title"
+        },
+        "name": "Sheet1",
+        "raw_code_widths": {
+          "3": 2990
+        },
+        "rows": 2990,
+        "schema_errors": []
+      }
+    ],
+    "status": "已读"
+  },
+  {
+    "blob": "415e2c211bfa5c2336b94af6f7cc3af76f8cbc1d",
+    "commit": "84ac373ef48816e66566b35133cb40251373031f",
+    "eligible": 9347,
+    "encoding": "Office Open XML",
+    "path": "data/data_merge/Lib_Dataset_Level1_30Nov25_final.xlsx",
+    "role": "分层导入工作簿",
+    "rows": 9357,
+    "sheets": [
+      {
+        "ai_marked": 0,
+        "ddc_number_formats": {
+          "@": 9357
+        },
+        "ddc_types": {
+          "s": 9357
+        },
+        "eligible": 9347,
+        "eligible_depths": {
+          "1": 9347
+        },
+        "errors": {
+          "非文本或错误单元格:title": 10
+        },
+        "headers": [
+          "DDC-L1",
+          "Title",
+          "Abstract"
+        ],
+        "mapping": {
+          "abstract": "Abstract",
+          "code": "DDC-L1",
+          "title": "Title"
+        },
+        "name": "Merged Data",
+        "raw_code_widths": {
+          "3": 9357
+        },
+        "rows": 9357,
+        "schema_errors": []
+      }
+    ],
+    "status": "已读"
+  },
+  {
+    "blob": "f5e96ca4c5c93d5670a5e1394da5519c0123d689",
+    "commit": "84ac373ef48816e66566b35133cb40251373031f",
+    "eligible": 52231,
+    "encoding": "Office Open XML",
+    "path": "data/data_merge/Lib_Dataset_Level2_27Nov25_final.xlsx",
+    "role": "分层导入工作簿",
+    "rows": 52249,
+    "sheets": [
+      {
+        "ai_marked": 0,
+        "ddc_number_formats": {
+          "General": 52249
+        },
+        "ddc_types": {
+          "s": 52249
+        },
+        "eligible": 52231,
+        "eligible_depths": {
+          "2": 52231
+        },
+        "errors": {
+          "非文本或错误单元格:title": 18
+        },
+        "headers": [
+          "DDC-L2",
+          "Title",
+          "Abstract"
+        ],
+        "mapping": {
+          "abstract": "Abstract",
+          "code": "DDC-L2",
+          "title": "Title"
+        },
+        "name": "Merged Data",
+        "raw_code_widths": {
+          "3": 52249
+        },
+        "rows": 52249,
+        "schema_errors": []
+      }
+    ],
+    "status": "已读"
+  },
+  {
+    "blob": "6ca8a2d7839a55915853ec8cc65eca7d1f858852",
+    "commit": "84ac373ef48816e66566b35133cb40251373031f",
+    "eligible": 211509,
+    "encoding": "Office Open XML",
+    "path": "data/data_merge/Lib_Dataset_Level3_26Nov25_final.xlsx",
+    "role": "分层导入工作簿",
+    "rows": 211534,
+    "sheets": [
+      {
+        "ai_marked": 0,
+        "ddc_number_formats": {
+          "General": 211534
+        },
+        "ddc_types": {
+          "s": 211534
+        },
+        "eligible": 211509,
+        "eligible_depths": {
+          "3": 211509
+        },
+        "errors": {
+          "缺少字段值:title": 10,
+          "非文本或错误单元格:title": 15
+        },
+        "headers": [
+          "DDC-L3",
+          "Title",
+          "Abstract"
+        ],
+        "mapping": {
+          "abstract": "Abstract",
+          "code": "DDC-L3",
+          "title": "Title"
+        },
+        "name": "Merged Data",
+        "raw_code_widths": {
+          "3": 211534
+        },
+        "rows": 211534,
+        "schema_errors": []
+      }
+    ],
+    "status": "已读"
+  },
+  {
+    "blob": "a0b144da2e583756ce14fe12c09a51e14850e421",
+    "commit": "84ac373ef48816e66566b35133cb40251373031f",
+    "eligible": 4797,
+    "encoding": "UTF-8 with BOM",
+    "path": "data/data_merge/book_descriptions_all.csv",
+    "role": "分批导入CSV",
+    "rows": 4797,
+    "sheets": [
+      {
+        "ai_marked": 0,
+        "ddc_number_formats": {},
+        "ddc_types": {
+          "csv": 4797
+        },
+        "eligible": 4797,
+        "eligible_depths": {
+          "3": 4797
+        },
+        "errors": {},
+        "headers": [
+          "DDC",
+          "Title",
+          "description"
+        ],
+        "mapping": {
+          "abstract": "description",
+          "code": "DDC",
+          "title": "Title"
+        },
+        "name": "",
+        "raw_code_widths": {
+          "3": 4797
+        },
+        "rows": 4797,
+        "schema_errors": []
+      }
+    ],
+    "status": "已读"
+  },
+  {
+    "blob": "a98a75302805f35db47ab891cfcd5660f09722f6",
+    "commit": "84ac373ef48816e66566b35133cb40251373031f",
+    "eligible": 5244,
+    "encoding": "UTF-8",
+    "path": "data/data_merge/book_descriptions_all10.csv",
+    "role": "分批导入CSV",
+    "rows": 5244,
+    "sheets": [
+      {
+        "ai_marked": 0,
+        "ddc_number_formats": {},
+        "ddc_types": {
+          "csv": 5244
+        },
+        "eligible": 5244,
+        "eligible_depths": {
+          "3": 5244
+        },
+        "errors": {},
+        "headers": [
+          "mds_code",
+          "bookid",
+          "title",
+          "description"
+        ],
+        "mapping": {
+          "abstract": "description",
+          "code": "mds_code",
+          "title": "title"
+        },
+        "name": "",
+        "raw_code_widths": {
+          "3": 5244
+        },
+        "rows": 5244,
+        "schema_errors": []
+      }
+    ],
+    "status": "已读"
+  },
+  {
+    "blob": "a819355a35e2153a2f14e08e0c073c26cc04fffa",
+    "commit": "84ac373ef48816e66566b35133cb40251373031f",
+    "eligible": 7880,
+    "encoding": "UTF-8 with BOM",
+    "path": "data/data_merge/book_descriptions_all11.csv",
+    "role": "分批导入CSV",
+    "rows": 7880,
+    "sheets": [
+      {
+        "ai_marked": 0,
+        "ddc_number_formats": {},
+        "ddc_types": {
+          "csv": 7880
+        },
+        "eligible": 7880,
+        "eligible_depths": {
+          "3": 7880
+        },
+        "errors": {},
+        "headers": [
+          "DDC",
+          "Title",
+          "description"
+        ],
+        "mapping": {
+          "abstract": "description",
+          "code": "DDC",
+          "title": "Title"
+        },
+        "name": "",
+        "raw_code_widths": {
+          "3": 7880
+        },
+        "rows": 7880,
+        "schema_errors": []
+      }
+    ],
+    "status": "已读"
+  },
+  {
+    "blob": "22043617d425e6403edf1600935353024c1537c8",
+    "commit": "84ac373ef48816e66566b35133cb40251373031f",
+    "eligible": 4860,
+    "encoding": "UTF-8",
+    "path": "data/data_merge/book_descriptions_all12.csv",
+    "role": "分批导入CSV",
+    "rows": 4860,
+    "sheets": [
+      {
+        "ai_marked": 0,
+        "ddc_number_formats": {},
+        "ddc_types": {
+          "csv": 4860
+        },
+        "eligible": 4860,
+        "eligible_depths": {
+          "3": 4860
+        },
+        "errors": {},
+        "headers": [
+          "mds_code",
+          "bookid",
+          "title",
+          "description"
+        ],
+        "mapping": {
+          "abstract": "description",
+          "code": "mds_code",
+          "title": "title"
+        },
+        "name": "",
+        "raw_code_widths": {
+          "3": 4860
+        },
+        "rows": 4860,
+        "schema_errors": []
+      }
+    ],
+    "status": "已读"
+  },
+  {
+    "blob": "4c8ba48086749f8d76ce8ce63614558759617c2c",
+    "commit": "84ac373ef48816e66566b35133cb40251373031f",
+    "eligible": 6286,
+    "encoding": "UTF-8 with BOM",
+    "path": "data/data_merge/book_descriptions_all13.csv",
+    "role": "分批导入CSV",
+    "rows": 6286,
+    "sheets": [
+      {
+        "ai_marked": 0,
+        "ddc_number_formats": {},
+        "ddc_types": {
+          "csv": 6286
+        },
+        "eligible": 6286,
+        "eligible_depths": {
+          "3": 6286
+        },
+        "errors": {},
+        "headers": [
+          "DDC",
+          "Title",
+          "description"
+        ],
+        "mapping": {
+          "abstract": "description",
+          "code": "DDC",
+          "title": "Title"
+        },
+        "name": "",
+        "raw_code_widths": {
+          "3": 6286
+        },
+        "rows": 6286,
+        "schema_errors": []
+      }
+    ],
+    "status": "已读"
+  },
+  {
+    "blob": "9e688a78e64477f22fb3db732bf197a67033b927",
+    "commit": "84ac373ef48816e66566b35133cb40251373031f",
+    "eligible": 888,
+    "encoding": "UTF-8 with BOM",
+    "path": "data/data_merge/book_descriptions_all14.csv",
+    "role": "分批导入CSV",
+    "rows": 888,
+    "sheets": [
+      {
+        "ai_marked": 0,
+        "ddc_number_formats": {},
+        "ddc_types": {
+          "csv": 888
+        },
+        "eligible": 888,
+        "eligible_depths": {
+          "3": 888
+        },
+        "errors": {},
+        "headers": [
+          "DDC",
+          "Title",
+          "description"
+        ],
+        "mapping": {
+          "abstract": "description",
+          "code": "DDC",
+          "title": "Title"
+        },
+        "name": "",
+        "raw_code_widths": {
+          "3": 888
+        },
+        "rows": 888,
+        "schema_errors": []
+      }
+    ],
+    "status": "已读"
+  },
+  {
+    "blob": "20e793b72e7b1e5604ec960afd681f1ff71c6fef",
+    "commit": "84ac373ef48816e66566b35133cb40251373031f",
+    "eligible": 460,
+    "encoding": "UTF-8 with BOM",
+    "path": "data/data_merge/book_descriptions_all15.csv",
+    "role": "分批导入CSV",
+    "rows": 460,
+    "sheets": [
+      {
+        "ai_marked": 0,
+        "ddc_number_formats": {},
+        "ddc_types": {
+          "csv": 460
+        },
+        "eligible": 460,
+        "eligible_depths": {
+          "3": 460
+        },
+        "errors": {},
+        "headers": [
+          "DDC",
+          "Title",
+          "description"
+        ],
+        "mapping": {
+          "abstract": "description",
+          "code": "DDC",
+          "title": "Title"
+        },
+        "name": "",
+        "raw_code_widths": {
+          "3": 460
+        },
+        "rows": 460,
+        "schema_errors": []
+      }
+    ],
+    "status": "已读"
+  },
+  {
+    "blob": "e82e9cf56aeba2fa9278ccbb2de868fbf9264e4b",
+    "commit": "84ac373ef48816e66566b35133cb40251373031f",
+    "eligible": 50,
+    "encoding": "UTF-8",
+    "path": "data/data_merge/book_descriptions_all16.csv",
+    "role": "分批导入CSV",
+    "rows": 50,
+    "sheets": [
+      {
+        "ai_marked": 0,
+        "ddc_number_formats": {},
+        "ddc_types": {
+          "csv": 50
+        },
+        "eligible": 50,
+        "eligible_depths": {
+          "3": 50
+        },
+        "errors": {},
+        "headers": [
+          "DDC",
+          "Title",
+          "description"
+        ],
+        "mapping": {
+          "abstract": "description",
+          "code": "DDC",
+          "title": "Title"
+        },
+        "name": "",
+        "raw_code_widths": {
+          "3": 50
+        },
+        "rows": 50,
+        "schema_errors": []
+      }
+    ],
+    "status": "已读"
+  },
+  {
+    "blob": "4bd16991ba15d4fcc38df4b3a9cf983b60057e48",
+    "commit": "84ac373ef48816e66566b35133cb40251373031f",
+    "eligible": 0,
+    "encoding": "UTF-8 with BOM",
+    "path": "data/data_merge/book_descriptions_all17.csv",
+    "role": "分批导入CSV",
+    "rows": 41,
+    "sheets": [
+      {
+        "ai_marked": 0,
+        "ddc_number_formats": {},
+        "ddc_types": {
+          "csv": 41
+        },
+        "eligible": 0,
+        "eligible_depths": {},
+        "errors": {
+          "短码缺少明确三位原值或显示格式": 41
+        },
+        "headers": [
+          "DDC",
+          "Title",
+          "description"
+        ],
+        "mapping": {
+          "abstract": "description",
+          "code": "DDC",
+          "title": "Title"
+        },
+        "name": "",
+        "raw_code_widths": {
+          "1": 19,
+          "2": 22
+        },
+        "rows": 41,
+        "schema_errors": []
+      }
+    ],
+    "status": "已读"
+  },
+  {
+    "blob": "de70c2b944e7efe229c3030eb0090f9209865797",
+    "commit": "84ac373ef48816e66566b35133cb40251373031f",
+    "eligible": 233,
+    "encoding": "UTF-8",
+    "path": "data/data_merge/book_descriptions_all18.csv",
+    "role": "分批导入CSV",
+    "rows": 233,
+    "sheets": [
+      {
+        "ai_marked": 0,
+        "ddc_number_formats": {},
+        "ddc_types": {
+          "csv": 233
+        },
+        "eligible": 233,
+        "eligible_depths": {
+          "3": 233
+        },
+        "errors": {},
+        "headers": [
+          "DDC",
+          "Title",
+          "description"
+        ],
+        "mapping": {
+          "abstract": "description",
+          "code": "DDC",
+          "title": "Title"
+        },
+        "name": "",
+        "raw_code_widths": {
+          "3": 233
+        },
+        "rows": 233,
+        "schema_errors": []
+      }
+    ],
+    "status": "已读"
+  },
+  {
+    "blob": "2c51d5233ee347fbf106ee04d1ffc430dbb5700c",
+    "commit": "84ac373ef48816e66566b35133cb40251373031f",
+    "eligible": 50,
+    "encoding": "UTF-8",
+    "path": "data/data_merge/book_descriptions_all19.csv",
+    "role": "分批导入CSV",
+    "rows": 97,
+    "sheets": [
+      {
+        "ai_marked": 0,
+        "ddc_number_formats": {},
+        "ddc_types": {
+          "csv": 97
+        },
+        "eligible": 50,
+        "eligible_depths": {
+          "3": 50
+        },
+        "errors": {
+          "短码缺少明确三位原值或显示格式": 47,
+          "缺少字段值:abstract": 1
+        },
+        "headers": [
+          "DDC",
+          "Title",
+          "description"
+        ],
+        "mapping": {
+          "abstract": "description",
+          "code": "DDC",
+          "title": "Title"
+        },
+        "name": "",
+        "raw_code_widths": {
+          "2": 47,
+          "3": 50
+        },
+        "rows": 97,
+        "schema_errors": []
+      }
+    ],
+    "status": "已读"
+  },
+  {
+    "blob": "cec6a2d58c0d974a95e0fe874b3b71b4fea54652",
+    "commit": "84ac373ef48816e66566b35133cb40251373031f",
+    "eligible": 363,
+    "encoding": "UTF-8 with BOM",
+    "path": "data/data_merge/book_descriptions_all2.csv",
+    "role": "分批导入CSV",
+    "rows": 363,
+    "sheets": [
+      {
+        "ai_marked": 0,
+        "ddc_number_formats": {},
+        "ddc_types": {
+          "csv": 363
+        },
+        "eligible": 363,
+        "eligible_depths": {
+          "3": 363
+        },
+        "errors": {},
+        "headers": [
+          "DDC",
+          "Title",
+          "description"
+        ],
+        "mapping": {
+          "abstract": "description",
+          "code": "DDC",
+          "title": "Title"
+        },
+        "name": "",
+        "raw_code_widths": {
+          "3": 363
+        },
+        "rows": 363,
+        "schema_errors": []
+      }
+    ],
+    "status": "已读"
+  },
+  {
+    "blob": "d38649492f154eef19ec95da80d21081b8fc4b3c",
+    "commit": "84ac373ef48816e66566b35133cb40251373031f",
+    "eligible": 42,
+    "encoding": "UTF-8 with BOM",
+    "path": "data/data_merge/book_descriptions_all20.csv",
+    "role": "分批导入CSV",
+    "rows": 66,
+    "sheets": [
+      {
+        "ai_marked": 0,
+        "ddc_number_formats": {},
+        "ddc_types": {
+          "csv": 66
+        },
+        "eligible": 42,
+        "eligible_depths": {
+          "3": 42
+        },
+        "errors": {
+          "短码缺少明确三位原值或显示格式": 24
+        },
+        "headers": [
+          "DDC",
+          "Title",
+          "description"
+        ],
+        "mapping": {
+          "abstract": "description",
+          "code": "DDC",
+          "title": "Title"
+        },
+        "name": "",
+        "raw_code_widths": {
+          "2": 24,
+          "3": 42
+        },
+        "rows": 66,
+        "schema_errors": []
+      }
+    ],
+    "status": "已读"
+  },
+  {
+    "blob": "66c6ed7fdf3977879d2935a914ab3315e64bff96",
+    "commit": "84ac373ef48816e66566b35133cb40251373031f",
+    "eligible": 0,
+    "encoding": "UTF-8",
+    "path": "data/data_merge/book_descriptions_all21.csv",
+    "role": "分批导入CSV",
+    "rows": 50,
+    "sheets": [
+      {
+        "ai_marked": 0,
+        "ddc_number_formats": {},
+        "ddc_types": {
+          "csv": 50
+        },
+        "eligible": 0,
+        "eligible_depths": {},
+        "errors": {
+          "短码缺少明确三位原值或显示格式": 50
+        },
+        "headers": [
+          "DDC",
+          "Title",
+          "description"
+        ],
+        "mapping": {
+          "abstract": "description",
+          "code": "DDC",
+          "title": "Title"
+        },
+        "name": "",
+        "raw_code_widths": {
+          "2": 50
+        },
+        "rows": 50,
+        "schema_errors": []
+      }
+    ],
+    "status": "已读"
+  },
+  {
+    "blob": "f70b7c89c5023050876b19bd3b79e5569e06ab07",
+    "commit": "84ac373ef48816e66566b35133cb40251373031f",
+    "eligible": 50,
+    "encoding": "UTF-8",
+    "path": "data/data_merge/book_descriptions_all22.csv",
+    "role": "分批导入CSV",
+    "rows": 50,
+    "sheets": [
+      {
+        "ai_marked": 0,
+        "ddc_number_formats": {},
+        "ddc_types": {
+          "csv": 50
+        },
+        "eligible": 50,
+        "eligible_depths": {
+          "3": 50
+        },
+        "errors": {},
+        "headers": [
+          "DDC",
+          "Title",
+          "description"
+        ],
+        "mapping": {
+          "abstract": "description",
+          "code": "DDC",
+          "title": "Title"
+        },
+        "name": "",
+        "raw_code_widths": {
+          "3": 50
+        },
+        "rows": 50,
+        "schema_errors": []
+      }
+    ],
+    "status": "已读"
+  },
+  {
+    "blob": "663c71957bb298a682ae97844960b589e04699d6",
+    "commit": "84ac373ef48816e66566b35133cb40251373031f",
+    "eligible": 0,
+    "encoding": "UTF-8",
+    "path": "data/data_merge/book_descriptions_all23.csv",
+    "role": "分批导入CSV",
+    "rows": 61,
+    "sheets": [
+      {
+        "ai_marked": 0,
+        "ddc_number_formats": {},
+        "ddc_types": {
+          "csv": 61
+        },
+        "eligible": 0,
+        "eligible_depths": {},
+        "errors": {
+          "短码缺少明确三位原值或显示格式": 61
+        },
+        "headers": [
+          "DDC",
+          "Title",
+          "description"
+        ],
+        "mapping": {
+          "abstract": "description",
+          "code": "DDC",
+          "title": "Title"
+        },
+        "name": "",
+        "raw_code_widths": {
+          "2": 61
+        },
+        "rows": 61,
+        "schema_errors": []
+      }
+    ],
+    "status": "已读"
+  },
+  {
+    "blob": "3fe563fca2a1898ec1405907b517ce123e4d6023",
+    "commit": "84ac373ef48816e66566b35133cb40251373031f",
+    "eligible": 29,
+    "encoding": "UTF-8 with BOM",
+    "path": "data/data_merge/book_descriptions_all24.csv",
+    "role": "分批导入CSV",
+    "rows": 29,
+    "sheets": [
+      {
+        "ai_marked": 0,
+        "ddc_number_formats": {},
+        "ddc_types": {
+          "csv": 29
+        },
+        "eligible": 29,
+        "eligible_depths": {
+          "3": 29
+        },
+        "errors": {},
+        "headers": [
+          "DDC",
+          "Title",
+          "description"
+        ],
+        "mapping": {
+          "abstract": "description",
+          "code": "DDC",
+          "title": "Title"
+        },
+        "name": "",
+        "raw_code_widths": {
+          "3": 29
+        },
+        "rows": 29,
+        "schema_errors": []
+      }
+    ],
+    "status": "已读"
+  },
+  {
+    "blob": "2374c365345c2730971ca624e46d95bb022adf03",
+    "commit": "84ac373ef48816e66566b35133cb40251373031f",
+    "eligible": 126,
+    "encoding": "UTF-8 with BOM",
+    "path": "data/data_merge/book_descriptions_all25.csv",
+    "role": "分批导入CSV",
+    "rows": 203,
+    "sheets": [
+      {
+        "ai_marked": 0,
+        "ddc_number_formats": {},
+        "ddc_types": {
+          "csv": 203
+        },
+        "eligible": 126,
+        "eligible_depths": {
+          "3": 126
+        },
+        "errors": {
+          "短码缺少明确三位原值或显示格式": 77
+        },
+        "headers": [
+          "DDC",
+          "Title",
+          "description"
+        ],
+        "mapping": {
+          "abstract": "description",
+          "code": "DDC",
+          "title": "Title"
+        },
+        "name": "",
+        "raw_code_widths": {
+          "2": 77,
+          "3": 126
+        },
+        "rows": 203,
+        "schema_errors": []
+      }
+    ],
+    "status": "已读"
+  },
+  {
+    "blob": "4c1546b3316daac7f6142a36e2eb63b00fb6af5a",
+    "commit": "84ac373ef48816e66566b35133cb40251373031f",
+    "eligible": 77,
+    "encoding": "UTF-8 with BOM",
+    "path": "data/data_merge/book_descriptions_all26.csv",
+    "role": "分批导入CSV",
+    "rows": 77,
+    "sheets": [
+      {
+        "ai_marked": 0,
+        "ddc_number_formats": {},
+        "ddc_types": {
+          "csv": 77
+        },
+        "eligible": 77,
+        "eligible_depths": {
+          "3": 77
+        },
+        "errors": {},
+        "headers": [
+          "DDC",
+          "Title",
+          "Description"
+        ],
+        "mapping": {
+          "abstract": "Description",
+          "code": "DDC",
+          "title": "Title"
+        },
+        "name": "",
+        "raw_code_widths": {
+          "3": 77
+        },
+        "rows": 77,
+        "schema_errors": []
+      }
+    ],
+    "status": "已读"
+  },
+  {
+    "blob": "fb48903ce5ec8398f6bf53e16cb065775ee9006e",
+    "commit": "84ac373ef48816e66566b35133cb40251373031f",
+    "eligible": 20,
+    "encoding": "UTF-8",
+    "path": "data/data_merge/book_descriptions_all27.csv",
+    "role": "分批导入CSV",
+    "rows": 20,
+    "sheets": [
+      {
+        "ai_marked": 0,
+        "ddc_number_formats": {},
+        "ddc_types": {
+          "csv": 20
+        },
+        "eligible": 20,
+        "eligible_depths": {
+          "3": 20
+        },
+        "errors": {},
+        "headers": [
+          "DDC",
+          "Title",
+          "Description"
+        ],
+        "mapping": {
+          "abstract": "Description",
+          "code": "DDC",
+          "title": "Title"
+        },
+        "name": "",
+        "raw_code_widths": {
+          "3": 20
+        },
+        "rows": 20,
+        "schema_errors": []
+      }
+    ],
+    "status": "已读"
+  },
+  {
+    "blob": "c0c81ecd4f829e12f329052d78d53aeae78767a7",
+    "commit": "84ac373ef48816e66566b35133cb40251373031f",
+    "eligible": 19,
+    "encoding": "UTF-8 with BOM",
+    "path": "data/data_merge/book_descriptions_all28.csv",
+    "role": "分批导入CSV",
+    "rows": 19,
+    "sheets": [
+      {
+        "ai_marked": 0,
+        "ddc_number_formats": {},
+        "ddc_types": {
+          "csv": 19
+        },
+        "eligible": 19,
+        "eligible_depths": {
+          "3": 19
+        },
+        "errors": {},
+        "headers": [
+          "DDC",
+          "Title",
+          "Description"
+        ],
+        "mapping": {
+          "abstract": "Description",
+          "code": "DDC",
+          "title": "Title"
+        },
+        "name": "",
+        "raw_code_widths": {
+          "3": 19
+        },
+        "rows": 19,
+        "schema_errors": []
+      }
+    ],
+    "status": "已读"
+  },
+  {
+    "blob": "32c5aff933f586102eeb73892988c16ccc3026a8",
+    "commit": "84ac373ef48816e66566b35133cb40251373031f",
+    "eligible": 30,
+    "encoding": "UTF-8 with BOM",
+    "path": "data/data_merge/book_descriptions_all29.csv",
+    "role": "分批导入CSV",
+    "rows": 30,
+    "sheets": [
+      {
+        "ai_marked": 0,
+        "ddc_number_formats": {},
+        "ddc_types": {
+          "csv": 30
+        },
+        "eligible": 30,
+        "eligible_depths": {
+          "3": 30
+        },
+        "errors": {},
+        "headers": [
+          "DDC",
+          "Title",
+          "Description"
+        ],
+        "mapping": {
+          "abstract": "Description",
+          "code": "DDC",
+          "title": "Title"
+        },
+        "name": "",
+        "raw_code_widths": {
+          "3": 30
+        },
+        "rows": 30,
+        "schema_errors": []
+      }
+    ],
+    "status": "已读"
+  },
+  {
+    "blob": "0b88e12a537ca0cceace708ce179133e335b1f65",
+    "commit": "84ac373ef48816e66566b35133cb40251373031f",
+    "eligible": 4101,
+    "encoding": "UTF-8 with BOM",
+    "path": "data/data_merge/book_descriptions_all3.csv",
+    "role": "分批导入CSV",
+    "rows": 4101,
+    "sheets": [
+      {
+        "ai_marked": 0,
+        "ddc_number_formats": {},
+        "ddc_types": {
+          "csv": 4101
+        },
+        "eligible": 4101,
+        "eligible_depths": {
+          "3": 4101
+        },
+        "errors": {},
+        "headers": [
+          "DDC",
+          "Title",
+          "description"
+        ],
+        "mapping": {
+          "abstract": "description",
+          "code": "DDC",
+          "title": "Title"
+        },
+        "name": "",
+        "raw_code_widths": {
+          "3": 4101
+        },
+        "rows": 4101,
+        "schema_errors": []
+      }
+    ],
+    "status": "已读"
+  },
+  {
+    "blob": "d16f81b6eb6464745e011aec3650f14b40640d8b",
+    "commit": "84ac373ef48816e66566b35133cb40251373031f",
+    "eligible": 17,
+    "encoding": "UTF-8 with BOM",
+    "path": "data/data_merge/book_descriptions_all30.csv",
+    "role": "分批导入CSV",
+    "rows": 22,
+    "sheets": [
+      {
+        "ai_marked": 0,
+        "ddc_number_formats": {},
+        "ddc_types": {
+          "csv": 22
+        },
+        "eligible": 17,
+        "eligible_depths": {
+          "3": 17
+        },
+        "errors": {
+          "短码缺少明确三位原值或显示格式": 5
+        },
+        "headers": [
+          "DDC",
+          "Title",
+          "Description"
+        ],
+        "mapping": {
+          "abstract": "Description",
+          "code": "DDC",
+          "title": "Title"
+        },
+        "name": "",
+        "raw_code_widths": {
+          "2": 5,
+          "3": 17
+        },
+        "rows": 22,
+        "schema_errors": []
+      }
+    ],
+    "status": "已读"
+  },
+  {
+    "blob": "2c02bae0ad97184cf6cdd07642bc8ea8ea6638b5",
+    "commit": "84ac373ef48816e66566b35133cb40251373031f",
+    "eligible": 0,
+    "encoding": "UTF-8",
+    "path": "data/data_merge/book_descriptions_all31.csv",
+    "role": "分批导入CSV",
+    "rows": 20,
+    "sheets": [
+      {
+        "ai_marked": 0,
+        "ddc_number_formats": {},
+        "ddc_types": {
+          "csv": 20
+        },
+        "eligible": 0,
+        "eligible_depths": {},
+        "errors": {
+          "短码缺少明确三位原值或显示格式": 20,
+          "缺少字段值:abstract": 5,
+          "缺少字段值:title": 5
+        },
+        "headers": [
+          "DDC",
+          "Title",
+          "Description"
+        ],
+        "mapping": {
+          "abstract": "Description",
+          "code": "DDC",
+          "title": "Title"
+        },
+        "name": "",
+        "raw_code_widths": {
+          "2": 20
+        },
+        "rows": 20,
+        "schema_errors": []
+      }
+    ],
+    "status": "已读"
+  },
+  {
+    "blob": "6b45af86b315f3f82aab5a969f7d63860d49688a",
+    "commit": "84ac373ef48816e66566b35133cb40251373031f",
+    "eligible": 213,
+    "encoding": "UTF-8",
+    "path": "data/data_merge/book_descriptions_all32.csv",
+    "role": "分批导入CSV",
+    "rows": 213,
+    "sheets": [
+      {
+        "ai_marked": 0,
+        "ddc_number_formats": {},
+        "ddc_types": {
+          "csv": 213
+        },
+        "eligible": 213,
+        "eligible_depths": {
+          "3": 213
+        },
+        "errors": {},
+        "headers": [
+          "DDC",
+          "Title",
+          "description"
+        ],
+        "mapping": {
+          "abstract": "description",
+          "code": "DDC",
+          "title": "Title"
+        },
+        "name": "",
+        "raw_code_widths": {
+          "3": 213
+        },
+        "rows": 213,
+        "schema_errors": []
+      }
+    ],
+    "status": "已读"
+  },
+  {
+    "blob": "dbbc2a608e9ab767691fba5c6319408d13565617",
+    "commit": "84ac373ef48816e66566b35133cb40251373031f",
+    "eligible": 11,
+    "encoding": "UTF-8",
+    "path": "data/data_merge/book_descriptions_all33.csv",
+    "role": "分批导入CSV",
+    "rows": 13,
+    "sheets": [
+      {
+        "ai_marked": 0,
+        "ddc_number_formats": {},
+        "ddc_types": {
+          "csv": 13
+        },
+        "eligible": 11,
+        "eligible_depths": {
+          "3": 11
+        },
+        "errors": {
+          "短码缺少明确三位原值或显示格式": 2
+        },
+        "headers": [
+          "DDC",
+          "Title",
+          "description"
+        ],
+        "mapping": {
+          "abstract": "description",
+          "code": "DDC",
+          "title": "Title"
+        },
+        "name": "",
+        "raw_code_widths": {
+          "2": 2,
+          "3": 11
+        },
+        "rows": 13,
+        "schema_errors": []
+      }
+    ],
+    "status": "已读"
+  },
+  {
+    "blob": "7f06fab8a0be0e25c6bb34094556e13699e3ef6d",
+    "commit": "84ac373ef48816e66566b35133cb40251373031f",
+    "eligible": 8,
+    "encoding": "UTF-8",
+    "path": "data/data_merge/book_descriptions_all34.csv",
+    "role": "分批导入CSV",
+    "rows": 8,
+    "sheets": [
+      {
+        "ai_marked": 0,
+        "ddc_number_formats": {},
+        "ddc_types": {
+          "csv": 8
+        },
+        "eligible": 8,
+        "eligible_depths": {
+          "3": 8
+        },
+        "errors": {},
+        "headers": [
+          "DDC",
+          "Title",
+          "description"
+        ],
+        "mapping": {
+          "abstract": "description",
+          "code": "DDC",
+          "title": "Title"
+        },
+        "name": "",
+        "raw_code_widths": {
+          "3": 8
+        },
+        "rows": 8,
+        "schema_errors": []
+      }
+    ],
+    "status": "已读"
+  },
+  {
+    "blob": "241c5623ba3a415d9939b78005e2b314a8e87ab0",
+    "commit": "84ac373ef48816e66566b35133cb40251373031f",
+    "eligible": 6,
+    "encoding": "UTF-8",
+    "path": "data/data_merge/book_descriptions_all35.csv",
+    "role": "分批导入CSV",
+    "rows": 19,
+    "sheets": [
+      {
+        "ai_marked": 0,
+        "ddc_number_formats": {},
+        "ddc_types": {
+          "csv": 19
+        },
+        "eligible": 6,
+        "eligible_depths": {
+          "3": 6
+        },
+        "errors": {
+          "DDC缺失或非法": 13,
+          "缺少字段值:abstract": 13,
+          "缺少字段值:title": 13
+        },
+        "headers": [
+          "DDC",
+          "Title",
+          "description"
+        ],
+        "mapping": {
+          "abstract": "description",
+          "code": "DDC",
+          "title": "Title"
+        },
+        "name": "",
+        "raw_code_widths": {
+          "3": 6,
+          "invalid": 13
+        },
+        "rows": 19,
+        "schema_errors": []
+      }
+    ],
+    "status": "已读"
+  },
+  {
+    "blob": "0a6ac065778139fc668cba6f9794aa0838f06114",
+    "commit": "84ac373ef48816e66566b35133cb40251373031f",
+    "eligible": 1,
+    "encoding": "UTF-8",
+    "path": "data/data_merge/book_descriptions_all36.csv",
+    "role": "分批导入CSV",
+    "rows": 19,
+    "sheets": [
+      {
+        "ai_marked": 0,
+        "ddc_number_formats": {},
+        "ddc_types": {
+          "csv": 19
+        },
+        "eligible": 1,
+        "eligible_depths": {
+          "3": 1
+        },
+        "errors": {
+          "DDC缺失或非法": 18,
+          "缺少字段值:abstract": 18,
+          "缺少字段值:title": 18
+        },
+        "headers": [
+          "DDC",
+          "Title",
+          "description"
+        ],
+        "mapping": {
+          "abstract": "description",
+          "code": "DDC",
+          "title": "Title"
+        },
+        "name": "",
+        "raw_code_widths": {
+          "3": 1,
+          "invalid": 18
+        },
+        "rows": 19,
+        "schema_errors": []
+      }
+    ],
+    "status": "已读"
+  },
+  {
+    "blob": "743002de6f81135c4a60b96a6290029697940577",
+    "commit": "84ac373ef48816e66566b35133cb40251373031f",
+    "eligible": 30,
+    "encoding": "UTF-8 with BOM",
+    "path": "data/data_merge/book_descriptions_all37.csv",
+    "role": "分批导入CSV",
+    "rows": 30,
+    "sheets": [
+      {
+        "ai_marked": 0,
+        "ddc_number_formats": {},
+        "ddc_types": {
+          "csv": 30
+        },
+        "eligible": 30,
+        "eligible_depths": {
+          "3": 30
+        },
+        "errors": {},
+        "headers": [
+          "title",
+          "ddc",
+          "key",
+          "description",
+          "subjects"
+        ],
+        "mapping": {
+          "abstract": "description",
+          "code": "ddc",
+          "title": "title"
+        },
+        "name": "",
+        "raw_code_widths": {
+          "3": 30
+        },
+        "rows": 30,
+        "schema_errors": []
+      }
+    ],
+    "status": "已读"
+  },
+  {
+    "blob": "4796cdfca6ebf7a08556ea82b66bf856b241417a",
+    "commit": "84ac373ef48816e66566b35133cb40251373031f",
+    "eligible": 7,
+    "encoding": "UTF-8",
+    "path": "data/data_merge/book_descriptions_all38.csv",
+    "role": "分批导入CSV",
+    "rows": 7,
+    "sheets": [
+      {
+        "ai_marked": 0,
+        "ddc_number_formats": {},
+        "ddc_types": {
+          "csv": 7
+        },
+        "eligible": 7,
+        "eligible_depths": {
+          "3": 7
+        },
+        "errors": {},
+        "headers": [
+          "DDC",
+          "Title",
+          "description"
+        ],
+        "mapping": {
+          "abstract": "description",
+          "code": "DDC",
+          "title": "Title"
+        },
+        "name": "",
+        "raw_code_widths": {
+          "3": 7
+        },
+        "rows": 7,
+        "schema_errors": []
+      }
+    ],
+    "status": "已读"
+  },
+  {
+    "blob": "bcce24bc6f7aa37ae7d61cc6ec354f1c32f9b2a8",
+    "commit": "84ac373ef48816e66566b35133cb40251373031f",
+    "eligible": 2,
+    "encoding": "UTF-8 with BOM",
+    "path": "data/data_merge/book_descriptions_all39.csv",
+    "role": "分批导入CSV",
+    "rows": 42,
+    "sheets": [
+      {
+        "ai_marked": 0,
+        "ddc_number_formats": {},
+        "ddc_types": {
+          "csv": 42
+        },
+        "eligible": 2,
+        "eligible_depths": {
+          "3": 2
+        },
+        "errors": {
+          "短码缺少明确三位原值或显示格式": 40
+        },
+        "headers": [
+          "DDC",
+          "Title",
+          "description"
+        ],
+        "mapping": {
+          "abstract": "description",
+          "code": "DDC",
+          "title": "Title"
+        },
+        "name": "",
+        "raw_code_widths": {
+          "2": 40,
+          "3": 2
+        },
+        "rows": 42,
+        "schema_errors": []
+      }
+    ],
+    "status": "已读"
+  },
+  {
+    "blob": "637fc6680d45d908f9e3dac7d23113aa23578a9f",
+    "commit": "84ac373ef48816e66566b35133cb40251373031f",
+    "eligible": 7122,
+    "encoding": "UTF-8 with BOM",
+    "path": "data/data_merge/book_descriptions_all4.csv",
+    "role": "分批导入CSV",
+    "rows": 7122,
+    "sheets": [
+      {
+        "ai_marked": 0,
+        "ddc_number_formats": {},
+        "ddc_types": {
+          "csv": 7122
+        },
+        "eligible": 7122,
+        "eligible_depths": {
+          "3": 7122
+        },
+        "errors": {},
+        "headers": [
+          "DDC",
+          "Title",
+          "description"
+        ],
+        "mapping": {
+          "abstract": "description",
+          "code": "DDC",
+          "title": "Title"
+        },
+        "name": "",
+        "raw_code_widths": {
+          "3": 7122
+        },
+        "rows": 7122,
+        "schema_errors": []
+      }
+    ],
+    "status": "已读"
+  },
+  {
+    "blob": "a6b3f3ee552587193e334a4009cb56ecb42ceefa",
+    "commit": "84ac373ef48816e66566b35133cb40251373031f",
+    "eligible": 10,
+    "encoding": "UTF-8",
+    "path": "data/data_merge/book_descriptions_all40.csv",
+    "role": "分批导入CSV",
+    "rows": 10,
+    "sheets": [
+      {
+        "ai_marked": 0,
+        "ddc_number_formats": {},
+        "ddc_types": {
+          "csv": 10
+        },
+        "eligible": 10,
+        "eligible_depths": {
+          "3": 10
+        },
+        "errors": {},
+        "headers": [
+          "DDC",
+          "Title",
+          "description"
+        ],
+        "mapping": {
+          "abstract": "description",
+          "code": "DDC",
+          "title": "Title"
+        },
+        "name": "",
+        "raw_code_widths": {
+          "3": 10
+        },
+        "rows": 10,
+        "schema_errors": []
+      }
+    ],
+    "status": "已读"
+  },
+  {
+    "blob": "7950b58fda2edeca791fd71bd95593bec3684b45",
+    "commit": "84ac373ef48816e66566b35133cb40251373031f",
+    "eligible": 204,
+    "encoding": "UTF-8",
+    "path": "data/data_merge/book_descriptions_all41.csv",
+    "role": "分批导入CSV",
+    "rows": 834,
+    "sheets": [
+      {
+        "ai_marked": 0,
+        "ddc_number_formats": {},
+        "ddc_types": {
+          "csv": 834
+        },
+        "eligible": 204,
+        "eligible_depths": {
+          "3": 204
+        },
+        "errors": {
+          "缺少字段值:abstract": 630
+        },
+        "headers": [
+          "DDC",
+          "Title",
+          "description"
+        ],
+        "mapping": {
+          "abstract": "description",
+          "code": "DDC",
+          "title": "Title"
+        },
+        "name": "",
+        "raw_code_widths": {
+          "3": 834
+        },
+        "rows": 834,
+        "schema_errors": []
+      }
+    ],
+    "status": "已读"
+  },
+  {
+    "blob": "c06b5c2d54b041103f89e7d8d1261c1359a836aa",
+    "commit": "84ac373ef48816e66566b35133cb40251373031f",
+    "eligible": 191,
+    "encoding": "UTF-8",
+    "path": "data/data_merge/book_descriptions_all42.csv",
+    "role": "分批导入CSV",
+    "rows": 256,
+    "sheets": [
+      {
+        "ai_marked": 0,
+        "ddc_number_formats": {},
+        "ddc_types": {
+          "csv": 256
+        },
+        "eligible": 191,
+        "eligible_depths": {
+          "3": 191
+        },
+        "errors": {
+          "短码缺少明确三位原值或显示格式": 65
+        },
+        "headers": [
+          "DDC",
+          "Title",
+          "description"
+        ],
+        "mapping": {
+          "abstract": "description",
+          "code": "DDC",
+          "title": "Title"
+        },
+        "name": "",
+        "raw_code_widths": {
+          "2": 65,
+          "3": 191
+        },
+        "rows": 256,
+        "schema_errors": []
+      }
+    ],
+    "status": "已读"
+  },
+  {
+    "blob": "f06fb34fabe380bcca01c819350053a5e7143da1",
+    "commit": "84ac373ef48816e66566b35133cb40251373031f",
+    "eligible": 360,
+    "encoding": "UTF-8 with BOM",
+    "path": "data/data_merge/book_descriptions_all43.csv",
+    "role": "分批导入CSV",
+    "rows": 1275,
+    "sheets": [
+      {
+        "ai_marked": 0,
+        "ddc_number_formats": {},
+        "ddc_types": {
+          "csv": 1275
+        },
+        "eligible": 360,
+        "eligible_depths": {
+          "3": 360
+        },
+        "errors": {
+          "缺少字段值:abstract": 915
+        },
+        "headers": [
+          "DDC",
+          "Title",
+          "description"
+        ],
+        "mapping": {
+          "abstract": "description",
+          "code": "DDC",
+          "title": "Title"
+        },
+        "name": "",
+        "raw_code_widths": {
+          "3": 1275
+        },
+        "rows": 1275,
+        "schema_errors": []
+      }
+    ],
+    "status": "已读"
+  },
+  {
+    "blob": "2b634521d26b65ab29d42632e838786777e6b54d",
+    "commit": "84ac373ef48816e66566b35133cb40251373031f",
+    "eligible": 283,
+    "encoding": "UTF-8",
+    "path": "data/data_merge/book_descriptions_all44.csv",
+    "role": "分批导入CSV",
+    "rows": 332,
+    "sheets": [
+      {
+        "ai_marked": 0,
+        "ddc_number_formats": {},
+        "ddc_types": {
+          "csv": 332
+        },
+        "eligible": 283,
+        "eligible_depths": {
+          "3": 283
+        },
+        "errors": {
+          "短码缺少明确三位原值或显示格式": 49
+        },
+        "headers": [
+          "DDC",
+          "Title",
+          "description"
+        ],
+        "mapping": {
+          "abstract": "description",
+          "code": "DDC",
+          "title": "Title"
+        },
+        "name": "",
+        "raw_code_widths": {
+          "2": 49,
+          "3": 283
+        },
+        "rows": 332,
+        "schema_errors": []
+      }
+    ],
+    "status": "已读"
+  },
+  {
+    "blob": "857383beb02d075d4b6671631a8e342ef3e8c0fb",
+    "commit": "84ac373ef48816e66566b35133cb40251373031f",
+    "eligible": 326,
+    "encoding": "UTF-8 with BOM",
+    "path": "data/data_merge/book_descriptions_all45.csv",
+    "role": "分批导入CSV",
+    "rows": 1138,
+    "sheets": [
+      {
+        "ai_marked": 0,
+        "ddc_number_formats": {},
+        "ddc_types": {
+          "csv": 1138
+        },
+        "eligible": 326,
+        "eligible_depths": {
+          "3": 326
+        },
+        "errors": {
+          "缺少字段值:abstract": 812
+        },
+        "headers": [
+          "DDC",
+          "Title",
+          "description"
+        ],
+        "mapping": {
+          "abstract": "description",
+          "code": "DDC",
+          "title": "Title"
+        },
+        "name": "",
+        "raw_code_widths": {
+          "3": 1138
+        },
+        "rows": 1138,
+        "schema_errors": []
+      }
+    ],
+    "status": "已读"
+  },
+  {
+    "blob": "fa4338c9df4ff3f1548dc6e1e63ee40405573fff",
+    "commit": "84ac373ef48816e66566b35133cb40251373031f",
+    "eligible": 310,
+    "encoding": "UTF-8",
+    "path": "data/data_merge/book_descriptions_all46.csv",
+    "role": "分批导入CSV",
+    "rows": 1386,
+    "sheets": [
+      {
+        "ai_marked": 0,
+        "ddc_number_formats": {},
+        "ddc_types": {
+          "csv": 1386
+        },
+        "eligible": 310,
+        "eligible_depths": {
+          "3": 310
+        },
+        "errors": {
+          "缺少字段值:abstract": 1076
+        },
+        "headers": [
+          "DDC",
+          "Title",
+          "description"
+        ],
+        "mapping": {
+          "abstract": "description",
+          "code": "DDC",
+          "title": "Title"
+        },
+        "name": "",
+        "raw_code_widths": {
+          "3": 1386
+        },
+        "rows": 1386,
+        "schema_errors": []
+      }
+    ],
+    "status": "已读"
+  },
+  {
+    "blob": "09671758e8515b5bea2ffa01d46a4a7e33645b1e",
+    "commit": "84ac373ef48816e66566b35133cb40251373031f",
+    "eligible": 372,
+    "encoding": "UTF-8",
+    "path": "data/data_merge/book_descriptions_all47.csv",
+    "role": "分批导入CSV",
+    "rows": 375,
+    "sheets": [
+      {
+        "ai_marked": 0,
+        "ddc_number_formats": {},
+        "ddc_types": {
+          "csv": 375
+        },
+        "eligible": 372,
+        "eligible_depths": {
+          "3": 372
+        },
+        "errors": {
+          "短码缺少明确三位原值或显示格式": 3
+        },
+        "headers": [
+          "DDC",
+          "Title",
+          "description"
+        ],
+        "mapping": {
+          "abstract": "description",
+          "code": "DDC",
+          "title": "Title"
+        },
+        "name": "",
+        "raw_code_widths": {
+          "1": 3,
+          "3": 372
+        },
+        "rows": 375,
+        "schema_errors": []
+      }
+    ],
+    "status": "已读"
+  },
+  {
+    "blob": "4043edd34e0caedd324f179103c875d3e82de33b",
+    "commit": "84ac373ef48816e66566b35133cb40251373031f",
+    "eligible": 393,
+    "encoding": "UTF-8 with BOM",
+    "path": "data/data_merge/book_descriptions_all48.csv",
+    "role": "分批导入CSV",
+    "rows": 1389,
+    "sheets": [
+      {
+        "ai_marked": 0,
+        "ddc_number_formats": {},
+        "ddc_types": {
+          "csv": 1389
+        },
+        "eligible": 393,
+        "eligible_depths": {
+          "3": 393
+        },
+        "errors": {
+          "缺少字段值:abstract": 996
+        },
+        "headers": [
+          "DDC",
+          "Title",
+          "description"
+        ],
+        "mapping": {
+          "abstract": "description",
+          "code": "DDC",
+          "title": "Title"
+        },
+        "name": "",
+        "raw_code_widths": {
+          "3": 1389
+        },
+        "rows": 1389,
+        "schema_errors": []
+      }
+    ],
+    "status": "已读"
+  },
+  {
+    "blob": "a3107514b3b6b8ccd07518e701c8999407c921fc",
+    "commit": "84ac373ef48816e66566b35133cb40251373031f",
+    "eligible": 376,
+    "encoding": "UTF-8",
+    "path": "data/data_merge/book_descriptions_all49.csv",
+    "role": "分批导入CSV",
+    "rows": 1284,
+    "sheets": [
+      {
+        "ai_marked": 0,
+        "ddc_number_formats": {},
+        "ddc_types": {
+          "csv": 1284
+        },
+        "eligible": 376,
+        "eligible_depths": {
+          "3": 376
+        },
+        "errors": {
+          "缺少字段值:abstract": 908
+        },
+        "headers": [
+          "DDC",
+          "Title",
+          "description"
+        ],
+        "mapping": {
+          "abstract": "description",
+          "code": "DDC",
+          "title": "Title"
+        },
+        "name": "",
+        "raw_code_widths": {
+          "3": 1284
+        },
+        "rows": 1284,
+        "schema_errors": []
+      }
+    ],
+    "status": "已读"
+  },
+  {
+    "blob": "7cfb2263ee2db5c23c5e561a2106060248fba8fb",
+    "commit": "84ac373ef48816e66566b35133cb40251373031f",
+    "eligible": 9309,
+    "encoding": "UTF-8 with BOM",
+    "path": "data/data_merge/book_descriptions_all5.csv",
+    "role": "分批导入CSV",
+    "rows": 9309,
+    "sheets": [
+      {
+        "ai_marked": 0,
+        "ddc_number_formats": {},
+        "ddc_types": {
+          "csv": 9309
+        },
+        "eligible": 9309,
+        "eligible_depths": {
+          "3": 9309
+        },
+        "errors": {},
+        "headers": [
+          "DDC",
+          "Title",
+          "description"
+        ],
+        "mapping": {
+          "abstract": "description",
+          "code": "DDC",
+          "title": "Title"
+        },
+        "name": "",
+        "raw_code_widths": {
+          "3": 9309
+        },
+        "rows": 9309,
+        "schema_errors": []
+      }
+    ],
+    "status": "已读"
+  },
+  {
+    "blob": "cf301bf86a0c9fdde500342e866d59f945a6afd2",
+    "commit": "84ac373ef48816e66566b35133cb40251373031f",
+    "eligible": 446,
+    "encoding": "UTF-8",
+    "path": "data/data_merge/book_descriptions_all50.csv",
+    "role": "分批导入CSV",
+    "rows": 1692,
+    "sheets": [
+      {
+        "ai_marked": 0,
+        "ddc_number_formats": {},
+        "ddc_types": {
+          "csv": 1692
+        },
+        "eligible": 446,
+        "eligible_depths": {
+          "3": 446
+        },
+        "errors": {
+          "缺少字段值:abstract": 1246
+        },
+        "headers": [
+          "DDC",
+          "Title",
+          "description"
+        ],
+        "mapping": {
+          "abstract": "description",
+          "code": "DDC",
+          "title": "Title"
+        },
+        "name": "",
+        "raw_code_widths": {
+          "3": 1692
+        },
+        "rows": 1692,
+        "schema_errors": []
+      }
+    ],
+    "status": "已读"
+  },
+  {
+    "blob": "4152aa1d24a8159385e5cb3ee0d4e17afb74455c",
+    "commit": "84ac373ef48816e66566b35133cb40251373031f",
+    "eligible": 360,
+    "encoding": "UTF-8",
+    "path": "data/data_merge/book_descriptions_all51.csv",
+    "role": "分批导入CSV",
+    "rows": 1066,
+    "sheets": [
+      {
+        "ai_marked": 0,
+        "ddc_number_formats": {},
+        "ddc_types": {
+          "csv": 1066
+        },
+        "eligible": 360,
+        "eligible_depths": {
+          "3": 360
+        },
+        "errors": {
+          "缺少字段值:abstract": 706,
+          "缺少字段值:title": 1
+        },
+        "headers": [
+          "DDC",
+          "Title",
+          "description"
+        ],
+        "mapping": {
+          "abstract": "description",
+          "code": "DDC",
+          "title": "Title"
+        },
+        "name": "",
+        "raw_code_widths": {
+          "3": 1066
+        },
+        "rows": 1066,
+        "schema_errors": []
+      }
+    ],
+    "status": "已读"
+  },
+  {
+    "blob": "d4a77eb3d3e9d22d9c5847c18a9bfc1e8f6be9c6",
+    "commit": "84ac373ef48816e66566b35133cb40251373031f",
+    "eligible": 312,
+    "encoding": "UTF-8",
+    "path": "data/data_merge/book_descriptions_all52.csv",
+    "role": "分批导入CSV",
+    "rows": 1032,
+    "sheets": [
+      {
+        "ai_marked": 0,
+        "ddc_number_formats": {},
+        "ddc_types": {
+          "csv": 1032
+        },
+        "eligible": 312,
+        "eligible_depths": {
+          "3": 312
+        },
+        "errors": {
+          "缺少字段值:abstract": 720
+        },
+        "headers": [
+          "DDC",
+          "Title",
+          "description"
+        ],
+        "mapping": {
+          "abstract": "description",
+          "code": "DDC",
+          "title": "Title"
+        },
+        "name": "",
+        "raw_code_widths": {
+          "3": 1032
+        },
+        "rows": 1032,
+        "schema_errors": []
+      }
+    ],
+    "status": "已读"
+  },
+  {
+    "blob": "3484dcd0c2284fee7fcaa660bf6b56d5a9205db5",
+    "commit": "84ac373ef48816e66566b35133cb40251373031f",
+    "eligible": 986,
+    "encoding": "UTF-8",
+    "path": "data/data_merge/book_descriptions_all53.csv",
+    "role": "分批导入CSV",
+    "rows": 1191,
+    "sheets": [
+      {
+        "ai_marked": 0,
+        "ddc_number_formats": {},
+        "ddc_types": {
+          "csv": 1191
+        },
+        "eligible": 986,
+        "eligible_depths": {
+          "3": 986
+        },
+        "errors": {
+          "短码缺少明确三位原值或显示格式": 205
+        },
+        "headers": [
+          "DDC",
+          "Title",
+          "description"
+        ],
+        "mapping": {
+          "abstract": "description",
+          "code": "DDC",
+          "title": "Title"
+        },
+        "name": "",
+        "raw_code_widths": {
+          "2": 205,
+          "3": 986
+        },
+        "rows": 1191,
+        "schema_errors": []
+      }
+    ],
+    "status": "已读"
+  },
+  {
+    "blob": "8c4d6bfaa85223d2e19285d1c2b0588e4976be75",
+    "commit": "84ac373ef48816e66566b35133cb40251373031f",
+    "eligible": 649,
+    "encoding": "UTF-8 with BOM",
+    "path": "data/data_merge/book_descriptions_all54.csv",
+    "role": "分批导入CSV",
+    "rows": 2387,
+    "sheets": [
+      {
+        "ai_marked": 0,
+        "ddc_number_formats": {},
+        "ddc_types": {
+          "csv": 2387
+        },
+        "eligible": 649,
+        "eligible_depths": {
+          "3": 649
+        },
+        "errors": {
+          "缺少字段值:abstract": 1738
+        },
+        "headers": [
+          "DDC",
+          "Title",
+          "description"
+        ],
+        "mapping": {
+          "abstract": "description",
+          "code": "DDC",
+          "title": "Title"
+        },
+        "name": "",
+        "raw_code_widths": {
+          "3": 2387
+        },
+        "rows": 2387,
+        "schema_errors": []
+      }
+    ],
+    "status": "已读"
+  },
+  {
+    "blob": "99df926f8939cb19f2839d798a550342c4870b35",
+    "commit": "84ac373ef48816e66566b35133cb40251373031f",
+    "eligible": 304,
+    "encoding": "UTF-8",
+    "path": "data/data_merge/book_descriptions_all55.csv",
+    "role": "分批导入CSV",
+    "rows": 835,
+    "sheets": [
+      {
+        "ai_marked": 0,
+        "ddc_number_formats": {},
+        "ddc_types": {
+          "csv": 835
+        },
+        "eligible": 304,
+        "eligible_depths": {
+          "3": 304
+        },
+        "errors": {
+          "缺少字段值:abstract": 531
+        },
+        "headers": [
+          "DDC",
+          "Title",
+          "description"
+        ],
+        "mapping": {
+          "abstract": "description",
+          "code": "DDC",
+          "title": "Title"
+        },
+        "name": "",
+        "raw_code_widths": {
+          "3": 835
+        },
+        "rows": 835,
+        "schema_errors": []
+      }
+    ],
+    "status": "已读"
+  },
+  {
+    "blob": "d48afe5ac646b1dd7731e6460ff6aa933bba78e9",
+    "commit": "84ac373ef48816e66566b35133cb40251373031f",
+    "eligible": 0,
+    "encoding": "UTF-8",
+    "path": "data/data_merge/book_descriptions_all56.csv",
+    "role": "分批导入CSV",
+    "rows": 95,
+    "sheets": [
+      {
+        "ai_marked": 95,
+        "ddc_number_formats": {},
+        "ddc_types": {
+          "csv": 95
+        },
+        "eligible": 0,
+        "eligible_depths": {},
+        "errors": {
+          "上游标注AI生成": 95,
+          "短码缺少明确三位原值或显示格式": 10
+        },
+        "headers": [
+          "DDC",
+          "Title",
+          "description",
+          "remark"
+        ],
+        "mapping": {
+          "abstract": "description",
+          "code": "DDC",
+          "remark": "remark",
+          "title": "Title"
+        },
+        "name": "",
+        "raw_code_widths": {
+          "2": 10,
+          "3": 85
+        },
+        "rows": 95,
+        "schema_errors": []
+      }
+    ],
+    "status": "已读"
+  },
+  {
+    "blob": "8427839b54b8e1d0396bf782888318e779de66eb",
+    "commit": "84ac373ef48816e66566b35133cb40251373031f",
+    "eligible": 0,
+    "encoding": "UTF-8",
+    "path": "data/data_merge/book_descriptions_all57.csv",
+    "role": "分批导入CSV",
+    "rows": 784,
+    "sheets": [
+      {
+        "ai_marked": 784,
+        "ddc_number_formats": {},
+        "ddc_types": {
+          "csv": 784
+        },
+        "eligible": 0,
+        "eligible_depths": {},
+        "errors": {
+          "上游标注AI生成": 784,
+          "短码缺少明确三位原值或显示格式": 90
+        },
+        "headers": [
+          "DDC",
+          "Title",
+          "description",
+          "remark"
+        ],
+        "mapping": {
+          "abstract": "description",
+          "code": "DDC",
+          "remark": "remark",
+          "title": "Title"
+        },
+        "name": "",
+        "raw_code_widths": {
+          "2": 90,
+          "3": 694
+        },
+        "rows": 784,
+        "schema_errors": []
+      }
+    ],
+    "status": "已读"
+  },
+  {
+    "blob": "7107296ae498194cb7fa098d83afc5b6a0424351",
+    "commit": "84ac373ef48816e66566b35133cb40251373031f",
+    "eligible": 0,
+    "encoding": "UTF-8",
+    "path": "data/data_merge/book_descriptions_all58.csv",
+    "role": "分批导入CSV",
+    "rows": 720,
+    "sheets": [
+      {
+        "ai_marked": 720,
+        "ddc_number_formats": {},
+        "ddc_types": {
+          "csv": 720
+        },
+        "eligible": 0,
+        "eligible_depths": {},
+        "errors": {
+          "上游标注AI生成": 720
+        },
+        "headers": [
+          "DDC",
+          "Title",
+          "description",
+          "remark"
+        ],
+        "mapping": {
+          "abstract": "description",
+          "code": "DDC",
+          "remark": "remark",
+          "title": "Title"
+        },
+        "name": "",
+        "raw_code_widths": {
+          "3": 720
+        },
+        "rows": 720,
+        "schema_errors": []
+      }
+    ],
+    "status": "已读"
+  },
+  {
+    "blob": "24b2428ef381d0719902411790494d89e7022b68",
+    "commit": "84ac373ef48816e66566b35133cb40251373031f",
+    "eligible": 0,
+    "encoding": "UTF-8",
+    "path": "data/data_merge/book_descriptions_all59.csv",
+    "role": "分批导入CSV",
+    "rows": 720,
+    "sheets": [
+      {
+        "ai_marked": 720,
+        "ddc_number_formats": {},
+        "ddc_types": {
+          "csv": 720
+        },
+        "eligible": 0,
+        "eligible_depths": {},
+        "errors": {
+          "上游标注AI生成": 720
+        },
+        "headers": [
+          "DDC",
+          "Title",
+          "description",
+          "remark"
+        ],
+        "mapping": {
+          "abstract": "description",
+          "code": "DDC",
+          "remark": "remark",
+          "title": "Title"
+        },
+        "name": "",
+        "raw_code_widths": {
+          "3": 720
+        },
+        "rows": 720,
+        "schema_errors": []
+      }
+    ],
+    "status": "已读"
+  },
+  {
+    "blob": "6627b70fd37b8f8c9b928fb99ed8a50662ad9c2b",
+    "commit": "84ac373ef48816e66566b35133cb40251373031f",
+    "eligible": 14161,
+    "encoding": "UTF-8 with BOM",
+    "path": "data/data_merge/book_descriptions_all6.csv",
+    "role": "分批导入CSV",
+    "rows": 14162,
+    "sheets": [
+      {
+        "ai_marked": 0,
+        "ddc_number_formats": {},
+        "ddc_types": {
+          "csv": 14162
+        },
+        "eligible": 14161,
+        "eligible_depths": {
+          "3": 14161
+        },
+        "errors": {
+          "缺少字段值:title": 1
+        },
+        "headers": [
+          "mds_code",
+          "bookid",
+          "title",
+          "description"
+        ],
+        "mapping": {
+          "abstract": "description",
+          "code": "mds_code",
+          "title": "title"
+        },
+        "name": "",
+        "raw_code_widths": {
+          "3": 14162
+        },
+        "rows": 14162,
+        "schema_errors": []
+      }
+    ],
+    "status": "已读"
+  },
+  {
+    "blob": "d8cea7963e115ccfb3e2fa926b0b6ad779807539",
+    "commit": "84ac373ef48816e66566b35133cb40251373031f",
+    "eligible": 0,
+    "encoding": "UTF-8",
+    "path": "data/data_merge/book_descriptions_all60.csv",
+    "role": "分批导入CSV",
+    "rows": 720,
+    "sheets": [
+      {
+        "ai_marked": 720,
+        "ddc_number_formats": {},
+        "ddc_types": {
+          "csv": 720
+        },
+        "eligible": 0,
+        "eligible_depths": {},
+        "errors": {
+          "上游标注AI生成": 720,
+          "短码缺少明确三位原值或显示格式": 120
+        },
+        "headers": [
+          "DDC",
+          "Title",
+          "description",
+          "remark"
+        ],
+        "mapping": {
+          "abstract": "description",
+          "code": "DDC",
+          "remark": "remark",
+          "title": "Title"
+        },
+        "name": "",
+        "raw_code_widths": {
+          "2": 120,
+          "3": 600
+        },
+        "rows": 720,
+        "schema_errors": []
+      }
+    ],
+    "status": "已读"
+  },
+  {
+    "blob": "db27a42b3fbb0acd1bd3eef26457873c71e36e08",
+    "commit": "84ac373ef48816e66566b35133cb40251373031f",
+    "eligible": 0,
+    "encoding": "UTF-8",
+    "path": "data/data_merge/book_descriptions_all61.csv",
+    "role": "分批导入CSV",
+    "rows": 271,
+    "sheets": [
+      {
+        "ai_marked": 271,
+        "ddc_number_formats": {},
+        "ddc_types": {
+          "csv": 271
+        },
+        "eligible": 0,
+        "eligible_depths": {},
+        "errors": {
+          "上游标注AI生成": 271,
+          "短码缺少明确三位原值或显示格式": 32
+        },
+        "headers": [
+          "DDC",
+          "Title",
+          "description",
+          "remark"
+        ],
+        "mapping": {
+          "abstract": "description",
+          "code": "DDC",
+          "remark": "remark",
+          "title": "Title"
+        },
+        "name": "",
+        "raw_code_widths": {
+          "1": 1,
+          "2": 31,
+          "3": 239
+        },
+        "rows": 271,
+        "schema_errors": []
+      }
+    ],
+    "status": "已读"
+  },
+  {
+    "blob": "0209b4cf7914e0bfd63e93caf9b36c06ca3fda2d",
+    "commit": "84ac373ef48816e66566b35133cb40251373031f",
+    "eligible": 0,
+    "encoding": "UTF-8",
+    "path": "data/data_merge/book_descriptions_all62.csv",
+    "role": "分批导入CSV",
+    "rows": 685,
+    "sheets": [
+      {
+        "ai_marked": 685,
+        "ddc_number_formats": {},
+        "ddc_types": {
+          "csv": 685
+        },
+        "eligible": 0,
+        "eligible_depths": {},
+        "errors": {
+          "上游标注AI生成": 685
+        },
+        "headers": [
+          "DDC",
+          "Title",
+          "description",
+          "remark"
+        ],
+        "mapping": {
+          "abstract": "description",
+          "code": "DDC",
+          "remark": "remark",
+          "title": "Title"
+        },
+        "name": "",
+        "raw_code_widths": {
+          "3": 685
+        },
+        "rows": 685,
+        "schema_errors": []
+      }
+    ],
+    "status": "已读"
+  },
+  {
+    "blob": "62780c2b46f82b020e17413f90ba9a1d96e7b581",
+    "commit": "84ac373ef48816e66566b35133cb40251373031f",
+    "eligible": 294,
+    "encoding": "UTF-8",
+    "path": "data/data_merge/book_descriptions_all63.csv",
+    "role": "分批导入CSV",
+    "rows": 327,
+    "sheets": [
+      {
+        "ai_marked": 0,
+        "ddc_number_formats": {},
+        "ddc_types": {
+          "csv": 327
+        },
+        "eligible": 294,
+        "eligible_depths": {
+          "3": 294
+        },
+        "errors": {
+          "短码缺少明确三位原值或显示格式": 33
+        },
+        "headers": [
+          "DDC",
+          "Title",
+          "description"
+        ],
+        "mapping": {
+          "abstract": "description",
+          "code": "DDC",
+          "title": "Title"
+        },
+        "name": "",
+        "raw_code_widths": {
+          "2": 33,
+          "3": 294
+        },
+        "rows": 327,
+        "schema_errors": []
+      }
+    ],
+    "status": "已读"
+  },
+  {
+    "blob": "a4691b3b224e63161727a1c239fb62e7ea406c6d",
+    "commit": "84ac373ef48816e66566b35133cb40251373031f",
+    "eligible": 362,
+    "encoding": "UTF-8",
+    "path": "data/data_merge/book_descriptions_all64.csv",
+    "role": "分批导入CSV",
+    "rows": 1390,
+    "sheets": [
+      {
+        "ai_marked": 0,
+        "ddc_number_formats": {},
+        "ddc_types": {
+          "csv": 1390
+        },
+        "eligible": 362,
+        "eligible_depths": {
+          "3": 362
+        },
+        "errors": {
+          "缺少字段值:abstract": 1028
+        },
+        "headers": [
+          "DDC",
+          "Title",
+          "description"
+        ],
+        "mapping": {
+          "abstract": "description",
+          "code": "DDC",
+          "title": "Title"
+        },
+        "name": "",
+        "raw_code_widths": {
+          "3": 1390
+        },
+        "rows": 1390,
+        "schema_errors": []
+      }
+    ],
+    "status": "已读"
+  },
+  {
+    "blob": "1f42359be0ead80d422d303f129d887d3f2952b0",
+    "commit": "84ac373ef48816e66566b35133cb40251373031f",
+    "eligible": 296,
+    "encoding": "UTF-8 with BOM",
+    "path": "data/data_merge/book_descriptions_all65.csv",
+    "role": "分批导入CSV",
+    "rows": 1209,
+    "sheets": [
+      {
+        "ai_marked": 0,
+        "ddc_number_formats": {},
+        "ddc_types": {
+          "csv": 1209
+        },
+        "eligible": 296,
+        "eligible_depths": {
+          "3": 296
+        },
+        "errors": {
+          "缺少字段值:abstract": 913
+        },
+        "headers": [
+          "DDC",
+          "Title",
+          "description"
+        ],
+        "mapping": {
+          "abstract": "description",
+          "code": "DDC",
+          "title": "Title"
+        },
+        "name": "",
+        "raw_code_widths": {
+          "3": 1209
+        },
+        "rows": 1209,
+        "schema_errors": []
+      }
+    ],
+    "status": "已读"
+  },
+  {
+    "blob": "f717f1d111f62e25ca56840f4d78505732036880",
+    "commit": "84ac373ef48816e66566b35133cb40251373031f",
+    "eligible": 381,
+    "encoding": "UTF-8 with BOM",
+    "path": "data/data_merge/book_descriptions_all66.csv",
+    "role": "分批导入CSV",
+    "rows": 1378,
+    "sheets": [
+      {
+        "ai_marked": 0,
+        "ddc_number_formats": {},
+        "ddc_types": {
+          "csv": 1378
+        },
+        "eligible": 381,
+        "eligible_depths": {
+          "3": 381
+        },
+        "errors": {
+          "缺少字段值:abstract": 997,
+          "缺少字段值:title": 1
+        },
+        "headers": [
+          "DDC",
+          "Title",
+          "description"
+        ],
+        "mapping": {
+          "abstract": "description",
+          "code": "DDC",
+          "title": "Title"
+        },
+        "name": "",
+        "raw_code_widths": {
+          "3": 1378
+        },
+        "rows": 1378,
+        "schema_errors": []
+      }
+    ],
+    "status": "已读"
+  },
+  {
+    "blob": "731b563f75e11ae7c99f32cd7fa0b1d75546762f",
+    "commit": "84ac373ef48816e66566b35133cb40251373031f",
+    "eligible": 387,
+    "encoding": "UTF-8 with BOM",
+    "path": "data/data_merge/book_descriptions_all67.csv",
+    "role": "分批导入CSV",
+    "rows": 1573,
+    "sheets": [
+      {
+        "ai_marked": 0,
+        "ddc_number_formats": {},
+        "ddc_types": {
+          "csv": 1573
+        },
+        "eligible": 387,
+        "eligible_depths": {
+          "3": 387
+        },
+        "errors": {
+          "缺少字段值:abstract": 1186
+        },
+        "headers": [
+          "DDC",
+          "Title",
+          "description"
+        ],
+        "mapping": {
+          "abstract": "description",
+          "code": "DDC",
+          "title": "Title"
+        },
+        "name": "",
+        "raw_code_widths": {
+          "3": 1573
+        },
+        "rows": 1573,
+        "schema_errors": []
+      }
+    ],
+    "status": "已读"
+  },
+  {
+    "blob": "7a0edd9fee360e6ea0e72655c61d58b8180c7269",
+    "commit": "84ac373ef48816e66566b35133cb40251373031f",
+    "eligible": 249,
+    "encoding": "UTF-8",
+    "path": "data/data_merge/book_descriptions_all68.csv",
+    "role": "分批导入CSV",
+    "rows": 331,
+    "sheets": [
+      {
+        "ai_marked": 0,
+        "ddc_number_formats": {},
+        "ddc_types": {
+          "csv": 331
+        },
+        "eligible": 249,
+        "eligible_depths": {
+          "3": 249
+        },
+        "errors": {
+          "短码缺少明确三位原值或显示格式": 82
+        },
+        "headers": [
+          "DDC",
+          "Title",
+          "description"
+        ],
+        "mapping": {
+          "abstract": "description",
+          "code": "DDC",
+          "title": "Title"
+        },
+        "name": "",
+        "raw_code_widths": {
+          "2": 82,
+          "3": 249
+        },
+        "rows": 331,
+        "schema_errors": []
+      }
+    ],
+    "status": "已读"
+  },
+  {
+    "blob": "11fdb1a0ea4e0cbebab5a8198d789c85d21f2de8",
+    "commit": "84ac373ef48816e66566b35133cb40251373031f",
+    "eligible": 305,
+    "encoding": "UTF-8",
+    "path": "data/data_merge/book_descriptions_all69.csv",
+    "role": "分批导入CSV",
+    "rows": 430,
+    "sheets": [
+      {
+        "ai_marked": 0,
+        "ddc_number_formats": {},
+        "ddc_types": {
+          "csv": 430
+        },
+        "eligible": 305,
+        "eligible_depths": {
+          "3": 305
+        },
+        "errors": {
+          "短码缺少明确三位原值或显示格式": 125
+        },
+        "headers": [
+          "DDC",
+          "Title",
+          "description"
+        ],
+        "mapping": {
+          "abstract": "description",
+          "code": "DDC",
+          "title": "Title"
+        },
+        "name": "",
+        "raw_code_widths": {
+          "2": 125,
+          "3": 305
+        },
+        "rows": 430,
+        "schema_errors": []
+      }
+    ],
+    "status": "已读"
+  },
+  {
+    "blob": "516816bf01d3a399e313a8f17d43f2a9ca4bd462",
+    "commit": "84ac373ef48816e66566b35133cb40251373031f",
+    "eligible": 7956,
+    "encoding": "UTF-8 with BOM",
+    "path": "data/data_merge/book_descriptions_all7.csv",
+    "role": "分批导入CSV",
+    "rows": 7956,
+    "sheets": [
+      {
+        "ai_marked": 0,
+        "ddc_number_formats": {},
+        "ddc_types": {
+          "csv": 7956
+        },
+        "eligible": 7956,
+        "eligible_depths": {
+          "3": 7956
+        },
+        "errors": {},
+        "headers": [
+          "DDC",
+          "Title",
+          "description"
+        ],
+        "mapping": {
+          "abstract": "description",
+          "code": "DDC",
+          "title": "Title"
+        },
+        "name": "",
+        "raw_code_widths": {
+          "3": 7956
+        },
+        "rows": 7956,
+        "schema_errors": []
+      }
+    ],
+    "status": "已读"
+  },
+  {
+    "blob": "f9ef2e4fdd588553b4ef034da04a300a74c8667b",
+    "commit": "84ac373ef48816e66566b35133cb40251373031f",
+    "eligible": 377,
+    "encoding": "UTF-8",
+    "path": "data/data_merge/book_descriptions_all70.csv",
+    "role": "分批导入CSV",
+    "rows": 1410,
+    "sheets": [
+      {
+        "ai_marked": 0,
+        "ddc_number_formats": {},
+        "ddc_types": {
+          "csv": 1410
+        },
+        "eligible": 377,
+        "eligible_depths": {
+          "3": 377
+        },
+        "errors": {
+          "缺少字段值:abstract": 1033
+        },
+        "headers": [
+          "DDC",
+          "Title",
+          "description"
+        ],
+        "mapping": {
+          "abstract": "description",
+          "code": "DDC",
+          "title": "Title"
+        },
+        "name": "",
+        "raw_code_widths": {
+          "3": 1410
+        },
+        "rows": 1410,
+        "schema_errors": []
+      }
+    ],
+    "status": "已读"
+  },
+  {
+    "blob": "34e074b3849655b06f9fc99e8f96e050a1379d58",
+    "commit": "84ac373ef48816e66566b35133cb40251373031f",
+    "eligible": 537,
+    "encoding": "UTF-8",
+    "path": "data/data_merge/book_descriptions_all71.csv",
+    "role": "分批导入CSV",
+    "rows": 1935,
+    "sheets": [
+      {
+        "ai_marked": 0,
+        "ddc_number_formats": {},
+        "ddc_types": {
+          "csv": 1935
+        },
+        "eligible": 537,
+        "eligible_depths": {
+          "3": 537
+        },
+        "errors": {
+          "缺少字段值:abstract": 1398
+        },
+        "headers": [
+          "DDC",
+          "Title",
+          "description"
+        ],
+        "mapping": {
+          "abstract": "description",
+          "code": "DDC",
+          "title": "Title"
+        },
+        "name": "",
+        "raw_code_widths": {
+          "3": 1935
+        },
+        "rows": 1935,
+        "schema_errors": []
+      }
+    ],
+    "status": "已读"
+  },
+  {
+    "blob": "b120b49deb566e5901d7582a50b66a2a50422de7",
+    "commit": "84ac373ef48816e66566b35133cb40251373031f",
+    "eligible": 280,
+    "encoding": "UTF-8",
+    "path": "data/data_merge/book_descriptions_all72.csv",
+    "role": "分批导入CSV",
+    "rows": 1140,
+    "sheets": [
+      {
+        "ai_marked": 0,
+        "ddc_number_formats": {},
+        "ddc_types": {
+          "csv": 1140
+        },
+        "eligible": 280,
+        "eligible_depths": {
+          "3": 280
+        },
+        "errors": {
+          "缺少字段值:abstract": 860
+        },
+        "headers": [
+          "DDC",
+          "Title",
+          "description"
+        ],
+        "mapping": {
+          "abstract": "description",
+          "code": "DDC",
+          "title": "Title"
+        },
+        "name": "",
+        "raw_code_widths": {
+          "3": 1140
+        },
+        "rows": 1140,
+        "schema_errors": []
+      }
+    ],
+    "status": "已读"
+  },
+  {
+    "blob": "d27023118fb4383265f904246672b8f4c1963d5e",
+    "commit": "84ac373ef48816e66566b35133cb40251373031f",
+    "eligible": 0,
+    "encoding": "UTF-8",
+    "path": "data/data_merge/book_descriptions_all75.csv",
+    "role": "分批导入CSV",
+    "rows": 1045,
+    "sheets": [
+      {
+        "ai_marked": 1045,
+        "ddc_number_formats": {},
+        "ddc_types": {
+          "csv": 1045
+        },
+        "eligible": 0,
+        "eligible_depths": {},
+        "errors": {
+          "上游标注AI生成": 1045
+        },
+        "headers": [
+          "DDC",
+          "Title",
+          "Description",
+          "remark"
+        ],
+        "mapping": {
+          "abstract": "Description",
+          "code": "DDC",
+          "remark": "remark",
+          "title": "Title"
+        },
+        "name": "",
+        "raw_code_widths": {
+          "3": 1045
+        },
+        "rows": 1045,
+        "schema_errors": []
+      }
+    ],
+    "status": "已读"
+  },
+  {
+    "blob": "c238f69f0f88ffffe5a6e8da0f3b1a1bd3fe34b7",
+    "commit": "84ac373ef48816e66566b35133cb40251373031f",
+    "eligible": 0,
+    "encoding": "UTF-8",
+    "path": "data/data_merge/book_descriptions_all76.csv",
+    "role": "分批导入CSV",
+    "rows": 509,
+    "sheets": [
+      {
+        "ai_marked": 509,
+        "ddc_number_formats": {},
+        "ddc_types": {
+          "csv": 509
+        },
+        "eligible": 0,
+        "eligible_depths": {},
+        "errors": {
+          "上游标注AI生成": 509
+        },
+        "headers": [
+          "DDC",
+          "Title",
+          "description",
+          "remark"
+        ],
+        "mapping": {
+          "abstract": "description",
+          "code": "DDC",
+          "remark": "remark",
+          "title": "Title"
+        },
+        "name": "",
+        "raw_code_widths": {
+          "3": 509
+        },
+        "rows": 509,
+        "schema_errors": []
+      }
+    ],
+    "status": "已读"
+  },
+  {
+    "blob": "ed5c1e6ef657682f35855117cf6a3690762228d6",
+    "commit": "84ac373ef48816e66566b35133cb40251373031f",
+    "eligible": 0,
+    "encoding": "UTF-8",
+    "path": "data/data_merge/book_descriptions_all77.csv",
+    "role": "分批导入CSV",
+    "rows": 1500,
+    "sheets": [
+      {
+        "ai_marked": 1500,
+        "ddc_number_formats": {},
+        "ddc_types": {
+          "csv": 1500
+        },
+        "eligible": 0,
+        "eligible_depths": {},
+        "errors": {
+          "上游标注AI生成": 1500,
+          "短码缺少明确三位原值或显示格式": 460
+        },
+        "headers": [
+          "DDC",
+          "Title",
+          "description",
+          "remark"
+        ],
+        "mapping": {
+          "abstract": "description",
+          "code": "DDC",
+          "remark": "remark",
+          "title": "Title"
+        },
+        "name": "",
+        "raw_code_widths": {
+          "2": 460,
+          "3": 1040
+        },
+        "rows": 1500,
+        "schema_errors": []
+      }
+    ],
+    "status": "已读"
+  },
+  {
+    "blob": "2299226340c643a8e07c756cc334c749b6f46959",
+    "commit": "84ac373ef48816e66566b35133cb40251373031f",
+    "eligible": 0,
+    "encoding": "UTF-8",
+    "path": "data/data_merge/book_descriptions_all78.csv",
+    "role": "分批导入CSV",
+    "rows": 980,
+    "sheets": [
+      {
+        "ai_marked": 980,
+        "ddc_number_formats": {},
+        "ddc_types": {
+          "csv": 980
+        },
+        "eligible": 0,
+        "eligible_depths": {},
+        "errors": {
+          "上游标注AI生成": 980
+        },
+        "headers": [
+          "DDC",
+          "Title",
+          "description",
+          "remark"
+        ],
+        "mapping": {
+          "abstract": "description",
+          "code": "DDC",
+          "remark": "remark",
+          "title": "Title"
+        },
+        "name": "",
+        "raw_code_widths": {
+          "3": 980
+        },
+        "rows": 980,
+        "schema_errors": []
+      }
+    ],
+    "status": "已读"
+  },
+  {
+    "blob": "ffd1642350597b3087337fedf842a937d2586f96",
+    "commit": "84ac373ef48816e66566b35133cb40251373031f",
+    "eligible": 0,
+    "encoding": "UTF-8",
+    "path": "data/data_merge/book_descriptions_all79.csv",
+    "role": "分批导入CSV",
+    "rows": 2,
+    "sheets": [
+      {
+        "ai_marked": 2,
+        "ddc_number_formats": {},
+        "ddc_types": {
+          "csv": 2
+        },
+        "eligible": 0,
+        "eligible_depths": {},
+        "errors": {
+          "上游标注AI生成": 2
+        },
+        "headers": [
+          "DDC",
+          "Title",
+          "description",
+          "remark"
+        ],
+        "mapping": {
+          "abstract": "description",
+          "code": "DDC",
+          "remark": "remark",
+          "title": "Title"
+        },
+        "name": "",
+        "raw_code_widths": {
+          "3": 2
+        },
+        "rows": 2,
+        "schema_errors": []
+      }
+    ],
+    "status": "已读"
+  },
+  {
+    "blob": "44aa0689737b7312436049da88c95e39932e3280",
+    "commit": "84ac373ef48816e66566b35133cb40251373031f",
+    "eligible": 4535,
+    "encoding": "UTF-8 with BOM",
+    "path": "data/data_merge/book_descriptions_all8.csv",
+    "role": "分批导入CSV",
+    "rows": 4535,
+    "sheets": [
+      {
+        "ai_marked": 0,
+        "ddc_number_formats": {},
+        "ddc_types": {
+          "csv": 4535
+        },
+        "eligible": 4535,
+        "eligible_depths": {
+          "3": 4535
+        },
+        "errors": {},
+        "headers": [
+          "DDC",
+          "Title",
+          "description"
+        ],
+        "mapping": {
+          "abstract": "description",
+          "code": "DDC",
+          "title": "Title"
+        },
+        "name": "",
+        "raw_code_widths": {
+          "3": 4535
+        },
+        "rows": 4535,
+        "schema_errors": []
+      }
+    ],
+    "status": "已读"
+  },
+  {
+    "blob": "0f5924fba2eeb8f55e4d5e464e8fe00f379339ee",
+    "commit": "84ac373ef48816e66566b35133cb40251373031f",
+    "eligible": 0,
+    "encoding": "UTF-8",
+    "path": "data/data_merge/book_descriptions_all80.csv",
+    "role": "分批导入CSV",
+    "rows": 4871,
+    "sheets": [
+      {
+        "ai_marked": 0,
+        "ddc_number_formats": {},
+        "ddc_types": {
+          "csv": 4871
+        },
+        "eligible": 0,
+        "eligible_depths": {},
+        "errors": {
+          "第80–83批短码层级不明": 4871,
+          "缺少字段值:abstract": 3290,
+          "缺少字段值:title": 1
+        },
+        "headers": [
+          "DDC",
+          "Title",
+          "description"
+        ],
+        "mapping": {
+          "abstract": "description",
+          "code": "DDC",
+          "title": "Title"
+        },
+        "name": "",
+        "raw_code_widths": {
+          "1": 4871
+        },
+        "rows": 4871,
+        "schema_errors": []
+      }
+    ],
+    "status": "已读"
+  },
+  {
+    "blob": "bc5bea29dfa49d19b13aaff28c5327e468b204d5",
+    "commit": "84ac373ef48816e66566b35133cb40251373031f",
+    "eligible": 0,
+    "encoding": "UTF-8",
+    "path": "data/data_merge/book_descriptions_all81.csv",
+    "role": "分批导入CSV",
+    "rows": 6533,
+    "sheets": [
+      {
+        "ai_marked": 0,
+        "ddc_number_formats": {},
+        "ddc_types": {
+          "csv": 6533
+        },
+        "eligible": 0,
+        "eligible_depths": {},
+        "errors": {
+          "第80–83批短码层级不明": 6533
+        },
+        "headers": [
+          "DDC",
+          "Title",
+          "description"
+        ],
+        "mapping": {
+          "abstract": "description",
+          "code": "DDC",
+          "title": "Title"
+        },
+        "name": "",
+        "raw_code_widths": {
+          "1": 6533
+        },
+        "rows": 6533,
+        "schema_errors": []
+      }
+    ],
+    "status": "已读"
+  },
+  {
+    "blob": "423d34f91cc3a4990c0cc9222a456d9131ac50db",
+    "commit": "84ac373ef48816e66566b35133cb40251373031f",
+    "eligible": 0,
+    "encoding": "UTF-8",
+    "path": "data/data_merge/book_descriptions_all83.csv",
+    "role": "分批导入CSV",
+    "rows": 3292,
+    "sheets": [
+      {
+        "ai_marked": 0,
+        "ddc_number_formats": {},
+        "ddc_types": {
+          "csv": 3292
+        },
+        "eligible": 0,
+        "eligible_depths": {},
+        "errors": {
+          "第80–83批短码层级不明": 3292
+        },
+        "headers": [
+          "DDC",
+          "Title",
+          "description"
+        ],
+        "mapping": {
+          "abstract": "description",
+          "code": "DDC",
+          "title": "Title"
+        },
+        "name": "",
+        "raw_code_widths": {
+          "1": 3292
+        },
+        "rows": 3292,
+        "schema_errors": []
+      }
+    ],
+    "status": "已读"
+  },
+  {
+    "blob": "e7274a3b50e28c059437e89f9b6d50f4eb67f09f",
+    "commit": "84ac373ef48816e66566b35133cb40251373031f",
+    "eligible": 6691,
+    "encoding": "UTF-8 with BOM",
+    "path": "data/data_merge/book_descriptions_all9.csv",
+    "role": "分批导入CSV",
+    "rows": 6691,
+    "sheets": [
+      {
+        "ai_marked": 0,
+        "ddc_number_formats": {},
+        "ddc_types": {
+          "csv": 6691
+        },
+        "eligible": 6691,
+        "eligible_depths": {
+          "3": 6691
+        },
+        "errors": {},
+        "headers": [
+          "DDC",
+          "Title",
+          "description"
+        ],
+        "mapping": {
+          "abstract": "description",
+          "code": "DDC",
+          "title": "Title"
+        },
+        "name": "",
+        "raw_code_widths": {
+          "3": 6691
+        },
+        "rows": 6691,
+        "schema_errors": []
+      }
+    ],
+    "status": "已读"
+  },
+  {
+    "blob": "25f89c862654dc8b8c4a9211ee0c7fdef2bb3c9d",
+    "commit": "84ac373ef48816e66566b35133cb40251373031f",
+    "eligible": 0,
+    "encoding": "UTF-8",
+    "path": "data/data_merge/book_discriptions_all82.csv",
+    "role": "分批导入CSV",
+    "rows": 3053,
+    "sheets": [
+      {
+        "ai_marked": 0,
+        "ddc_number_formats": {},
+        "ddc_types": {
+          "csv": 3053
+        },
+        "eligible": 0,
+        "eligible_depths": {},
+        "errors": {
+          "第80–83批短码层级不明": 3053,
+          "缺少字段值:abstract": 2336
+        },
+        "headers": [
+          "DDC",
+          "Title",
+          "description"
+        ],
+        "mapping": {
+          "abstract": "description",
+          "code": "DDC",
+          "title": "Title"
+        },
+        "name": "",
+        "raw_code_widths": {
+          "1": 3053
+        },
+        "rows": 3053,
+        "schema_errors": []
+      }
+    ],
+    "status": "已读"
+  },
+  {
+    "blob": "f8d29bb3b3789cef9df91ebda4a054d43c1f34a0",
+    "commit": "84ac373ef48816e66566b35133cb40251373031f",
+    "eligible": null,
+    "encoding": null,
+    "path": "data/data_merge/dataclean.py",
+    "role": "上游处理脚本",
+    "rows": null,
+    "sheets": [],
+    "status": "跳过"
+  },
+  {
+    "blob": "1fb85b357b22f67f019567f0e7003f4d49bda7a0",
+    "commit": "84ac373ef48816e66566b35133cb40251373031f",
+    "eligible": null,
+    "encoding": null,
+    "path": "data/data_merge/lid.176.ftz",
+    "role": "语言识别模型",
+    "rows": null,
+    "sheets": [],
+    "status": "跳过"
+  },
+  {
+    "blob": "35160d6160618bf6ed7d3b9abd1b7eca2fda8fa3",
+    "commit": "84ac373ef48816e66566b35133cb40251373031f",
+    "eligible": null,
+    "encoding": null,
+    "path": "data/data_merge/merge_dedup_all3cols.py",
+    "role": "上游处理脚本",
+    "rows": null,
+    "sheets": [],
+    "status": "跳过"
+  },
+  {
+    "blob": "662bcb3c43812d73f7e52835f57aa7cae742822d",
+    "commit": "84ac373ef48816e66566b35133cb40251373031f",
+    "eligible": null,
+    "encoding": null,
+    "path": "data/merged_dedup_all3cols.xlsx",
+    "role": "上游合并派生表",
+    "rows": null,
+    "sheets": [],
+    "status": "跳过"
+  },
+  {
+    "blob": "8a42e36f072c2bbd16a9060f524dacae05d3a19f",
+    "commit": "84ac373ef48816e66566b35133cb40251373031f",
+    "eligible": null,
+    "encoding": null,
+    "path": "data/merged_dedup_all3cols_clean.xlsx",
+    "role": "上游合并派生表",
+    "rows": null,
+    "sheets": [],
+    "status": "跳过"
+  },
+  {
+    "blob": "b72674042c80cf2ec4877af77e030f59f1940598",
+    "commit": "84ac373ef48816e66566b35133cb40251373031f",
+    "eligible": null,
+    "encoding": null,
+    "path": "data/merged_dedup_all3cols_clean_no_ai.xlsx",
+    "role": "上游合并派生表",
+    "rows": null,
+    "sheets": [],
+    "status": "跳过"
+  },
+  {
+    "blob": "e5c6a55108c060081cdb7339e63e8823222a5d98",
+    "commit": "84ac373ef48816e66566b35133cb40251373031f",
+    "eligible": null,
+    "encoding": null,
+    "path": "data/statistics.json",
+    "role": "非原始输入",
+    "rows": null,
+    "sheets": [],
+    "status": "跳过"
+  }
+]
