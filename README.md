@@ -12,6 +12,10 @@ The [v3.1 corpus](data/cleaned_v3_1/works.csv.gz) contains 197,747 English-langu
 
 The [rebuild and verification guide](cleaning/README.md) describes the pinned source tables, the evidence behind the cleaning decisions, and how to verify a fresh build. The statistics below describe the upstream merged data.
 
+## Paper training and common test set
+
+The [frozen paper split](splits/paper_40k_10k_v1/README.md) provides [40,000 training works](data/paper_40k_10k_v1/train.csv) and [10,000 common test works](data/paper_40k_10k_v1/test.csv) for comparing classifiers and LLMs on the same works. The [class counts](data/paper_40k_10k_v1/per_class.csv) cover all 1,000 three-digit codes.
+
 ## Statistics
 
 ### DDC data distribution

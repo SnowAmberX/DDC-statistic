@@ -4,3 +4,7 @@ cleaning/*.cpp text eol=lf
 cleaning/reference/*.csv -text whitespace=cr-at-eol
 data/cleaned_v3_1/*.csv -text whitespace=cr-at-eol
 data/cleaned_v3_1/*.json text eol=lf
+splits/paper_40k_10k_v1/*.py text eol=lf
+splits/paper_40k_10k_v1/*.csv -text whitespace=cr-at-eol
+data/paper_40k_10k_v1/*.csv -text
+data/paper_40k_10k_v1/*.json text eol=lf
