@@ -1,0 +1,51 @@
+{
+  "ag500_pool": 9322,
+  "ag500_review_outcomes": {
+    "exclude": 21,
+    "include": 1,
+    "uncertain": 6
+  },
+  "build_inputs_sha256": {
+    "ag500_decisions.csv": "06fb1796e997ec77a4ec4376ebae15e75d7ab8cc1348a553fe281cde8c1f0cd2",
+    "ag_review.py": "e581ce35661ff0f74c5193e1a5f0902d63751341ce26a02733db10fb1f391e3a",
+    "approved_quotas.csv": "3c0f36c19e655d7ae8ee8ebc51a34cfcf107e467a5bd9c5b069f7b7d5df23006",
+    "build.py": "c7aa62fa4476180fc7cb68b31ce21d7df506bcdc0d97216e5cfe9ac7fd8042e3"
+  },
+  "catalogue_sha256": "ff27bb576e756317476276b8dcfbc1c2a91648d14222129ee6f00fb9e923dd84",
+  "clean_commit": "6cef354177e824f541bff2437f3119cd5bc07387",
+  "clean_manifest_sha256": "64cfe9ec819da8f0f4cf972b3805d6368bd5bf3e813837776046102619ed0911",
+  "independent_validation": 0,
+  "output_sha256": {
+    "ag500_review.csv": "3c5f1d28efb608f224c7acf39c76a361911431ce98d68c9fc41b458d795fd8e5",
+    "assignments.csv": "d51da7dda7efc36df021c659f0b882d0da39e7b54ad2d8dd573f11f8718ddbaa",
+    "per_class.csv": "30f8bd852a2c42cfa7423849c268f7c6e3fb7f606aafedce96d243aceecab93d",
+    "test.csv": "62c7e61699b920a78d8b6c2cc86042a0bc35abd49844a388ec0761879da28884",
+    "train.csv": "83e6a9b3f3d4603e26948f1df8e1293e32384c2068da485ecd00451b5f8c1ddc"
+  },
+  "reserved_catalogue_works": 26,
+  "selection_stages": {
+    "additional_other": 1648,
+    "common_test": 10000,
+    "folded_validation": 3000,
+    "original_train": 35351,
+    "reviewed_ag500": 1
+  },
+  "splits": {
+    "test": {
+      "classes": 893,
+      "sources": {
+        "other": 10000
+      },
+      "works": 10000
+    },
+    "train": {
+      "classes": 899,
+      "sources": {
+        "AG News": 1,
+        "other": 39999
+      },
+      "works": 40000
+    }
+  },
+  "version": "ddc-paper-40k-10k-v1"
+}

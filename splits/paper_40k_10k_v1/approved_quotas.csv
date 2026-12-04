@@ -1,0 +1,1001 @@
+﻿DDC文本,类名,原训练配额,并入训练的原验证配额,扩充前训练合计,新增其他来源_28条AG通过时,新增AG_28条通过时,最终训练_28条AG通过时,最终训练_0条AG通过时,独立验证配额,共同测试配额
+000,"Computer science, information, general works",13,1,14,0,0,14,14,0,2
+001,Knowledge,50,5,55,2,0,57,58,0,15
+002,The book,50,5,55,2,0,57,57,0,15
+003,Systems,50,4,54,3,0,57,57,0,15
+004,Computer science,50,5,55,2,0,57,58,0,15
+005,"Computer programming, programs, & data",50,4,54,4,0,58,58,0,15
+006,Special computer methods,50,5,55,2,0,57,57,0,15
+007,[Unassigned],0,0,0,0,0,0,0,0,0
+008,[Unassigned],0,0,0,0,0,0,0,0,0
+009,[Unassigned],0,0,0,0,0,0,0,0,0
+010,Bibliography,46,1,47,0,0,47,47,0,10
+011,Bibliographies and catalogs,50,5,55,3,0,58,58,0,15
+012,Bibliographies and catalogs of individuals,14,1,15,0,0,15,15,0,2
+013,[Unassigned],0,0,0,0,0,0,0,0,0
+014,Of anonymous & pseudonymous works,9,0,9,0,0,9,9,0,2
+015,Of works from specific places,40,1,41,0,0,41,41,0,8
+016,Of works on specific subjects,50,5,55,3,0,58,58,0,15
+017,General subject catalogs,16,1,17,0,0,17,17,0,2
+018,[Unassigned],0,0,0,0,0,0,0,0,0
+019,[Unassigned],0,0,0,0,0,0,0,0,0
+020,Library and information sciences,50,5,55,2,0,57,57,0,16
+021,Relationships of libraries and archives,50,5,55,3,0,58,58,0,16
+022,Administration of physical plant,50,4,54,2,0,56,56,0,13
+023,Personnel management,50,5,55,3,0,58,58,0,15
+024,[Unassigned],0,0,0,0,0,0,0,0,0
+025,Operations of libraries and archives,50,5,55,3,0,58,58,0,16
+026,Libraries and archives devoted to specific subjects,50,4,54,4,0,58,58,0,15
+027,General libraries and archives,50,4,54,4,0,58,58,0,15
+028,Reading and use of other information media,50,5,55,3,0,58,58,0,15
+029,[Unassigned],0,0,0,0,0,0,0,0,0
+030,General encyclopedic works,36,1,37,0,0,37,37,0,7
+031,General encyclopedic works in American English,50,5,55,3,0,58,58,0,15
+032,General encyclopedic works in English,50,5,55,2,0,57,57,0,15
+033,Encyclopedias in other Germanic languages,11,1,12,0,0,12,12,0,1
+034,"Encyclopedias in French, Occitan & Catalan",5,0,5,0,0,5,5,0,1
+035,"Encyclopedias in Italian, Romanian & related languages",1,0,1,0,0,1,1,0,1
+036,"Encyclopedias in Spanish, Portuguese & Galician",7,0,7,0,0,7,7,0,1
+037,General encyclopedic works in Slavic languages,1,0,1,0,0,1,1,0,1
+038,General encyclopedic works in Scandinavian languages,0,0,0,0,0,0,0,0,0
+039,General encyclopedic works in other languages,7,0,7,0,0,7,7,0,1
+040,[Unassigned],0,0,0,0,0,0,0,0,0
+041,[Unassigned],0,0,0,0,0,0,0,0,0
+042,[Unassigned],0,0,0,0,0,0,0,0,0
+043,[Unassigned],0,0,0,0,0,0,0,0,0
+044,[Unassigned],0,0,0,0,0,0,0,0,0
+045,[Unassigned],0,0,0,0,0,0,0,0,0
+046,[Unassigned],0,0,0,0,0,0,0,0,0
+047,[Unassigned],0,0,0,0,0,0,0,0,0
+048,[Unassigned],0,0,0,0,0,0,0,0,0
+049,[Unassigned],0,0,0,0,0,0,0,0,0
+050,General serial publications,20,1,21,0,0,21,21,0,3
+051,General serial publications in American English,36,1,37,0,0,37,37,0,7
+052,General serial publications in English,36,1,37,0,0,37,37,0,7
+053,Serials in other Germanic languages,2,0,2,0,0,2,2,0,1
+054,"Serials in French, Occitan & Catalan",9,0,9,0,0,9,9,0,2
+055,"Serials in Italian, Romanian & related languages",4,0,4,0,0,4,4,0,1
+056,"Serials in Spanish, Portuguese & Galician",1,0,1,0,0,1,1,0,1
+057,General serial publications in Slavic languages,1,0,1,0,0,1,1,0,1
+058,Serials in Scandinavian languages,1,0,1,0,0,1,1,0,0
+059,General serial publications in other languages,6,0,6,0,0,6,6,0,1
+060,General organizations & museum science,1,0,1,0,0,1,1,0,1
+061,General organizations in North America,16,1,17,0,0,17,17,0,2
+062,General organizations in British Isles,7,0,7,0,0,7,7,0,1
+063,General organizations in Germany; in Central Europe,12,1,13,0,0,13,13,0,2
+064,General organizations in France and Monaco,1,0,1,0,0,1,1,0,0
+065,General organizations in Italy,3,0,3,0,0,3,3,0,1
+066,General organizations in Spain,1,0,1,0,0,1,1,0,0
+067,General organizations in Russia; in Eastern Europe,0,0,0,0,0,0,0,0,0
+068,General organizations in other geographic areas,12,1,13,0,0,13,13,0,2
+069,Museology (Museum science),27,1,28,0,0,28,28,0,5
+070,"Documentary, educational, news media; journalism",50,4,54,4,0,58,58,0,15
+071,Journalism and newspapers in North America,19,1,20,0,0,20,20,0,3
+072,Journalism and newspapers in British Isles,9,0,9,0,0,9,9,0,2
+073,Journalism and newspapers in Germany,11,1,12,0,0,12,12,0,1
+074,Journalism and newspapers in France and Monaco,10,1,11,0,0,11,11,0,1
+075,Journalism and newspapers in Italy,4,0,4,0,0,4,4,0,1
+076,Journalism and newspapers in Spain,1,0,1,0,0,1,1,0,1
+077,Journalism and newspapers in Russia,8,0,8,0,0,8,8,0,2
+078,Journalism and newspapers in Scandinavia,3,0,3,0,0,3,3,0,1
+079,Newspapers in other geographic areas,8,0,8,0,0,8,8,0,1
+080,General collections,10,1,11,0,0,11,11,0,1
+081,General collections in American English,4,0,4,0,0,4,4,0,1
+082,General collections in English,1,0,1,0,0,1,1,0,1
+083,General collections in other Germanic languages,2,0,2,0,0,2,2,0,1
+084,"General collections in French, Occitan & Catalan",1,0,1,0,0,1,1,0,1
+085,"Collections in Italian, Romanian & related languages",1,0,1,0,0,1,1,0,1
+086,"Collections in Spanish, Portuguese & Galician",7,0,7,0,0,7,7,0,1
+087,General collections in Slavic languages,19,1,20,0,0,20,20,0,3
+088,General collections in Scandinavian languages,3,0,3,0,0,3,3,0,1
+089,General collections in other languages,19,1,20,0,0,20,20,0,3
+090,Manuscripts and rare books,1,0,1,0,0,1,1,0,1
+091,Manuscripts,13,1,14,0,0,14,14,0,2
+092,Block books,50,5,55,2,0,57,57,0,15
+093,Incunabula,9,0,9,0,0,9,9,0,2
+094,Printed books,1,0,1,0,0,1,1,0,0
+095,Books notable for bindings,1,0,1,0,0,1,1,0,1
+096,Books notable for illustrations and materials,1,0,1,0,0,1,1,0,0
+097,Books notable for ownership or origin,2,0,2,0,0,2,2,0,1
+098,"Prohibited works, forgeries, hoaxes",1,0,1,0,0,1,1,0,0
+099,Books notable for format,10,1,11,0,0,11,11,0,1
+100,Philosophy & psychology,20,1,21,0,0,21,21,0,4
+101,Theory of philosophy,50,4,54,3,0,57,57,0,15
+102,Miscellany of philosophy,31,1,32,0,0,32,32,0,6
+103,Dictionaries & encyclopedias,40,1,41,0,0,41,41,0,9
+104,[Unassigned],0,0,0,0,0,0,0,0,0
+105,Serial publications of philosophy,50,5,55,3,0,58,58,0,16
+106,Organizations & management,50,5,55,3,0,58,58,0,15
+107,"Education, research & related topics",50,5,55,2,0,57,57,0,15
+108,Groups of people,50,5,55,2,0,57,57,0,16
+109,History and collected biography,50,4,54,3,0,57,57,0,15
+110,Metaphysics,50,5,55,3,0,58,58,0,15
+111,Ontology,50,5,55,3,0,58,58,0,15
+112,[Unassigned],0,0,0,0,0,0,0,0,0
+113,Cosmology (Philosophy of nature),50,5,55,2,0,57,57,0,16
+114,Space,50,5,55,2,0,57,57,0,15
+115,Time,50,5,55,3,0,58,58,0,15
+116,Change,50,1,51,0,0,51,51,0,12
+117,Structure,46,1,47,0,0,47,47,0,10
+118,Force and energy,13,1,14,0,0,14,14,0,2
+119,Number and quantity,16,1,17,0,0,17,17,0,3
+120,"Epistemology, causation, humankind",50,2,52,0,0,52,52,0,12
+121,Epistemology (Theory of knowledge),50,5,55,3,0,58,58,0,15
+122,Causation,50,4,54,3,0,57,57,0,15
+123,Determinism and indeterminism,50,4,54,3,0,57,58,0,15
+124,Teleology,50,4,54,4,0,58,58,0,15
+125,[Unassigned],0,0,0,0,0,0,0,0,0
+126,The self,50,5,55,3,0,58,58,0,15
+127,The unconscious and the subconscious,13,1,14,0,0,14,14,0,2
+128,Humankind,50,5,55,2,0,57,57,0,15
+129,Origin and destiny of individual souls,50,5,55,2,0,57,57,0,15
+130,Parapsychology and occultism,50,5,55,3,0,58,58,0,16
+131,Parapsychological and occult methods,50,5,55,2,0,57,58,0,15
+132,[Unassigned],0,0,0,0,0,0,0,0,0
+133,Specific topics in parapsychology & occultism,50,5,55,3,0,58,58,0,15
+134,[Unassigned],0,0,0,0,0,0,0,0,0
+135,Dreams and mysteries,50,4,54,4,0,58,58,0,15
+136,[Unassigned],0,0,0,0,0,0,0,0,0
+137,Divinatory graphology,20,1,21,0,0,21,21,0,4
+138,Physiognomy,46,1,47,0,0,47,47,0,10
+139,Phrenology,12,1,13,0,0,13,13,0,2
+140,Specific philosophical schools,43,1,44,0,0,44,44,0,9
+141,Idealism and related systems,50,5,55,3,0,58,58,0,15
+142,Critical philosophy,50,5,55,3,0,58,58,0,15
+143,Bergsonism and intuitionism,14,1,15,0,0,15,15,0,2
+144,Humanism and related systems,50,4,54,4,0,58,58,0,15
+145,Sensationalism,12,1,13,0,0,13,13,0,1
+146,Naturalism and related systems,50,5,55,3,0,58,58,0,15
+147,Pantheism and related systems,50,5,55,2,0,57,57,0,15
+148,"Eclecticism, liberalism, & traditionalism",28,1,29,0,0,29,29,0,5
+149,Other philosophical systems and doctrines,50,5,55,3,0,58,58,0,16
+150,Psychology,50,5,55,3,0,58,58,0,15
+151,[Unassigned],0,0,0,0,0,0,0,0,0
+152,"Perception, movement, emotions & drives",50,5,55,3,0,58,58,0,15
+153,Conscious mental processes & intelligence,50,5,55,3,0,58,58,0,16
+154,Subconscious & altered states,21,1,22,0,0,22,22,0,4
+155,Differential & developmental psychology,50,5,55,2,0,57,57,0,15
+156,Comparative psychology,16,1,17,0,0,17,17,0,3
+157,[Unassigned],0,0,0,0,0,0,0,0,0
+158,Applied psychology,50,4,54,3,0,57,57,0,16
+159,[Unassigned],0,0,0,0,0,0,0,0,0
+160,Philosophical logic,19,1,20,0,0,20,20,0,3
+161,Induction,50,5,55,3,0,58,58,0,15
+162,Deduction,12,1,13,0,0,13,13,0,1
+163,[Unassigned],0,0,0,0,0,0,0,0,0
+164,[Unassigned],0,0,0,0,0,0,0,0,0
+165,Fallacies and sources of error,12,1,13,0,0,13,13,0,1
+166,Syllogisms,20,1,21,0,0,21,21,0,3
+167,Hypotheses,8,0,8,0,0,8,8,0,1
+168,Argument and persuasion,14,1,15,0,0,15,15,0,2
+169,Analogy,25,1,26,0,0,26,26,0,5
+170,Ethics (Moral philosophy),50,5,55,2,0,57,57,0,16
+171,Ethical systems,27,1,28,0,0,28,28,0,5
+172,Political ethics,33,1,34,0,0,34,34,0,7
+173,Ethics of family relationships,16,1,17,0,0,17,17,0,2
+174,Occupational ethics,50,4,54,4,0,58,58,0,15
+175,Ethics of recreation & leisure,15,1,16,0,0,16,16,0,2
+176,Ethics of sex & reproduction,16,1,17,0,0,17,17,0,3
+177,Ethics of social relations,20,1,21,0,0,21,21,0,4
+178,Ethics of consumption,11,1,12,0,0,12,12,0,1
+179,Other ethical norms,40,1,41,0,0,41,41,0,8
+180,"Ancient, medieval & eastern philosophy",12,1,13,0,0,13,13,0,2
+181,Eastern philosophy,50,5,55,2,0,57,57,0,15
+182,Pre-Socratic Greek philosophies,11,1,12,0,0,12,12,0,1
+183,"Sophistic, Socratic, related philosophies",12,1,13,0,0,13,13,0,1
+184,Platonic philosophy,14,1,15,0,0,15,15,0,2
+185,Aristotelian philosophy,7,0,7,0,0,7,7,0,1
+186,Skeptic and Neoplatonic philosophies,21,1,22,0,0,22,22,0,4
+187,Epicurean philosophy,0,0,0,0,0,0,0,0,0
+188,Stoic philosophy,14,1,15,0,0,15,15,0,2
+189,Medieval western philosophy,12,1,13,0,0,13,13,0,2
+190,Modern western philosophy,28,1,29,0,0,29,29,0,5
+191,Philosophy of United States and Canada,21,1,22,0,0,22,22,0,4
+192,Philosophy of British Isles,38,1,39,0,0,39,39,0,8
+193,Philosophy of Germany and Austria,50,1,51,0,0,51,51,0,12
+194,Philosophy of France,44,1,45,0,0,45,45,0,9
+195,Philosophy of Italy,3,0,3,0,0,3,3,0,1
+196,Philosophy of Spain and Portugal,13,1,14,0,0,14,14,0,2
+197,Philosophy of Russia,17,1,18,0,0,18,18,0,3
+198,Philosophy of Scandinavia and Finland,7,0,7,0,0,7,7,0,1
+199,Philosophy of other geographic areas,12,1,13,0,0,13,13,0,1
+200,Religion,50,5,55,2,0,57,57,0,15
+201,Religious mythology & social theology,50,4,54,4,0,58,58,0,15
+202,Doctrines,50,5,55,2,0,57,57,0,15
+203,Public worship and other practices,50,5,55,3,0,58,58,0,15
+204,"Religious experience, life, practice",50,4,54,3,0,57,58,0,16
+205,Religious ethics,50,4,54,3,0,57,58,0,15
+206,Leaders and organization,50,5,55,3,0,58,58,0,15
+207,Missions and religious education,50,5,55,1,0,56,56,0,13
+208,Sources,50,5,55,3,0,58,58,0,16
+209,Sects and reform movements,50,5,55,3,0,58,58,0,15
+210,Philosophy and theory of religion,50,4,54,4,0,58,58,0,15
+211,Concepts of God,50,5,55,2,0,57,57,0,15
+212,"Existence, knowability & attributes of God",50,5,55,2,0,57,57,0,15
+213,Creation,50,5,55,3,0,58,58,0,15
+214,Theodicy,50,5,55,2,0,57,57,0,14
+215,Science and religion,50,5,55,3,0,58,58,0,15
+216,[Unassigned],0,0,0,0,0,0,0,0,0
+217,[Unassigned],0,0,0,0,0,0,0,0,0
+218,Humankind,34,1,35,0,0,35,35,0,7
+219,[Unassigned],0,0,0,0,0,0,0,0,0
+220,Bible,23,1,24,0,0,24,24,0,4
+221,Old Testament (Tanakh),9,0,9,0,0,9,9,0,2
+222,Historical books of Old Testament,10,1,11,0,0,11,11,0,1
+223,Poetic books of Old Testament,50,5,55,2,0,57,57,0,15
+224,Prophetic books of Old Testament,50,5,55,2,0,57,57,0,16
+225,New Testament,12,1,13,0,0,13,13,0,2
+226,Gospels and Acts,50,5,55,3,0,58,58,0,16
+227,Epistles,50,5,55,2,0,57,57,0,16
+228,Revelation (Apocalypse),50,5,55,2,0,57,58,0,16
+229,Apocrypha and pseudepigrapha,50,5,55,3,0,58,58,0,15
+230,Christianity,47,1,48,0,0,48,48,0,10
+231,God,50,5,55,3,0,58,58,0,15
+232,Jesus Christ and his family,50,5,55,3,0,58,58,0,16
+233,Humankind,50,4,54,3,0,57,57,0,15
+234,Salvation and grace,50,5,55,2,0,57,58,0,16
+235,Spiritual beings,50,4,54,4,0,58,58,0,15
+236,Eschatology,50,5,55,3,0,58,58,0,16
+237,[Unassigned],0,0,0,0,0,0,0,0,0
+238,Creeds & catechisms,50,4,54,4,0,58,58,0,16
+239,Apologetics and polemics,50,4,54,4,0,58,58,0,15
+240,Christian moral and devotional theology,44,1,45,0,0,45,45,0,9
+241,Christian ethics,50,4,54,3,0,57,57,0,15
+242,Devotional literature,50,5,55,3,0,58,58,0,15
+243,Evangelistic writings for individuals,50,5,55,3,0,58,58,0,16
+244,[Unassigned],0,0,0,0,0,0,0,0,0
+245,[Unassigned],0,0,0,0,0,0,0,0,0
+246,Use of art in Christianity,50,5,55,3,0,58,58,0,15
+247,Church furnishings and related articles,49,1,50,0,0,50,50,0,11
+248,"Christian experience, practice, life",50,5,55,2,0,57,58,0,15
+249,Christian observances in family life,50,5,55,3,0,58,58,0,15
+250,Local Christian church and religious orders,50,5,55,2,0,57,57,0,15
+251,Preaching (Homiletics),50,5,55,3,0,58,58,0,15
+252,Texts of sermons,50,4,54,3,0,57,57,0,15
+253,Pastoral work (Pastoral theology),50,5,55,3,0,58,58,0,15
+254,Local church administration,50,5,55,3,0,58,58,0,15
+255,Religious congregations and orders,50,5,55,2,0,57,57,0,16
+256,[Unassigned],0,0,0,0,0,0,0,0,0
+257,[Unassigned],0,0,0,0,0,0,0,0,0
+258,[Unassigned],0,0,0,0,0,0,0,0,0
+259,Pastoral care of families & groups of people,50,5,55,3,0,58,58,0,16
+260,Christian social and ecclesiastical theology,50,5,55,3,0,58,58,0,15
+261,Social theology and interreligious relations,50,5,55,2,0,57,57,0,15
+262,Ecclesiology,50,5,55,3,0,58,58,0,15
+263,"Days, times, places of religious observance",50,5,55,2,0,57,57,0,16
+264,Public worship,50,5,55,2,0,57,57,0,15
+265,"Sacraments, other rites and acts",50,4,54,3,0,57,57,0,15
+266,Missions,50,5,55,3,0,58,58,0,15
+267,Associations for religious work,50,4,54,3,0,57,57,0,15
+268,Religious education,50,5,55,3,0,58,58,0,15
+269,Spiritual renewal,50,5,55,2,0,57,57,0,15
+270,"History, geographic treatment, biography",50,5,55,3,0,58,58,0,15
+271,Religious orders in church history,50,5,55,2,0,57,57,0,16
+272,Persecutions in general church history,50,5,55,3,0,58,58,0,15
+273,Doctrinal controversies & heresies,50,5,55,2,0,57,57,0,15
+274,History of Christianity in Europe,50,4,54,3,0,57,57,0,15
+275,History of Christianity in Asia,50,5,55,3,0,58,58,0,16
+276,History of Christianity in Africa,50,5,55,3,0,58,58,0,15
+277,History of Christianity in North America,50,5,55,3,0,58,58,0,15
+278,History of Christianity in South America,31,1,32,0,0,32,32,0,6
+279,History of Christianity in other areas,50,1,51,0,0,51,51,0,11
+280,Denominations & sects of Christian church,50,5,55,2,0,57,57,0,15
+281,Early church and Eastern churches,50,4,54,4,0,58,58,0,15
+282,Roman Catholic Church,50,5,55,3,0,58,58,0,16
+283,Anglican churches,50,4,54,4,0,58,58,0,15
+284,Protestants of Continental origin,50,5,55,2,0,57,57,0,15
+285,"Presbyterian, Reformed & Congregational",50,5,55,2,0,57,57,0,16
+286,"Baptist, Restoration & Adventist",50,4,54,3,0,57,57,0,15
+287,Methodist and related churches,50,5,55,3,0,58,58,0,15
+288,[Unassigned],0,0,0,0,0,0,0,0,0
+289,Other denominations and sects,50,5,55,3,0,58,58,0,16
+290,Other religions,29,1,30,0,0,30,30,0,6
+291,[Unassigned],0,0,0,0,0,0,0,0,0
+292,Classical religion (Greek & Roman religion),50,5,55,3,0,58,58,0,15
+293,Germanic religion,50,5,55,3,0,58,58,0,15
+294,Religions of Indic origin,50,5,55,3,0,58,58,0,15
+295,"Zoroastrianism (Mazdaism, Parseeism)",40,1,41,0,0,41,41,0,8
+296,Judaism,50,5,55,3,0,58,58,0,16
+297,"Islam, Babism & Bahai Faith",50,5,55,3,0,58,58,0,15
+298,(Optional number),0,0,0,0,0,0,0,0,0
+299,Religions not provided for elsewhere,50,4,54,4,0,58,58,0,15
+300,Social sciences,50,5,55,3,0,58,58,0,15
+301,Sociology and anthropology,50,4,54,3,0,57,57,0,15
+302,Social interaction,50,4,54,4,0,58,58,0,15
+303,Social processes,50,5,55,2,0,57,57,0,15
+304,Factors affecting social behavior,50,5,55,3,0,58,58,0,15
+305,Groups of people,50,4,54,4,0,58,58,0,15
+306,Culture and institutions,50,4,54,4,0,58,58,0,15
+307,Communities,50,4,54,3,0,57,57,0,15
+308,[Unassigned],0,0,0,0,0,0,0,0,0
+309,[Unassigned],0,0,0,0,0,0,0,0,0
+310,Collections of general statistics,50,5,55,3,0,58,58,0,15
+311,[Unassigned],0,0,0,0,0,0,0,0,0
+312,[Unassigned],0,0,0,0,0,0,0,0,0
+313,[Unassigned],0,0,0,0,0,0,0,0,0
+314,General statistics of Europe,50,5,55,2,0,57,57,0,16
+315,General statistics of Asia,44,1,45,0,0,45,45,0,9
+316,General statistics of Africa,49,1,50,0,0,50,50,0,11
+317,General statistics of North America,50,5,55,3,0,58,58,0,15
+318,General statistics of South America,33,1,34,0,0,34,34,0,7
+319,General statistics of other areas,50,5,55,2,0,57,57,0,15
+320,Political science (Politics and government),50,5,55,3,0,58,58,0,15
+321,Systems of governments and states,50,5,55,3,0,58,58,0,15
+322,Relation of state to organized groups,50,5,55,3,0,58,58,0,15
+323,Civil and political rights,50,5,55,3,0,58,58,0,15
+324,The political process,50,5,55,2,0,57,57,0,15
+325,International migration and colonization,50,5,55,3,0,58,58,0,15
+326,Slavery and emancipation,50,5,55,3,0,58,58,0,15
+327,International relations,50,4,54,4,0,58,58,0,15
+328,The legislative process,50,4,54,4,0,58,58,0,16
+329,[Unassigned],0,0,0,0,0,0,0,0,0
+330,Economics,50,4,54,4,0,58,58,0,15
+331,Labor economics,50,5,55,3,0,58,58,0,15
+332,Financial economics,50,4,54,4,0,58,58,0,15
+333,Economics of land and energy,50,5,55,2,0,57,57,0,15
+334,Cooperatives,50,5,55,3,0,58,58,0,16
+335,Socialism and related systems,50,5,55,3,0,58,58,0,16
+336,Public finance,50,5,55,3,0,58,58,0,15
+337,International economics,50,5,55,2,0,57,57,0,15
+338,Production,50,4,54,4,0,58,58,0,15
+339,Macroeconomics and related topics,50,5,55,3,0,58,58,0,15
+340,Law,50,5,55,3,0,58,58,0,15
+341,Law of nations,50,5,55,2,0,57,57,0,15
+342,Constitutional and administrative law,50,5,55,3,0,58,58,0,15
+343,"Military, tax, trade & industrial law",50,5,55,2,0,57,57,0,15
+344,"Labor, social, education & cultural law",50,5,55,2,0,57,57,0,15
+345,Criminal law,50,4,54,3,0,57,57,0,16
+346,Private law,50,4,54,4,0,58,58,0,15
+347,Procedure and courts,50,5,55,3,0,58,58,0,15
+348,"Laws, regulations, cases",49,1,50,0,0,50,50,0,11
+349,Law of specific jurisdictions & areas,50,5,55,2,0,57,57,0,15
+350,Public administration and military science,50,3,53,0,0,53,53,0,13
+351,Public administration,50,5,55,2,0,57,57,0,15
+352,General considerations of public administration,50,5,55,3,0,58,58,0,15
+353,Specific fields of public administration,50,5,55,3,0,58,58,0,15
+354,Administration of economy & environment,50,4,54,3,0,57,57,0,15
+355,Military science,50,5,55,2,0,57,57,0,15
+356,Foot forces & warfare,50,5,55,2,0,57,57,0,16
+357,Mounted forces & warfare,50,5,55,3,0,58,58,0,15
+358,Air & other specialized forces,50,5,55,2,0,57,57,0,15
+359,Naval forces and warfare,50,4,54,4,0,58,58,0,15
+360,Social problems and services; associations,33,1,34,0,0,34,34,0,7
+361,Social problems and services,50,4,54,4,0,58,58,0,16
+362,Social problems and services to groups,50,5,55,3,0,58,58,0,15
+363,Other social problems and services,50,5,55,2,0,57,57,0,15
+364,Criminology,50,5,55,3,0,58,58,0,15
+365,Penal and related institutions,50,5,55,2,0,57,57,0,16
+366,Secret associations and societies,50,4,54,4,0,58,58,0,15
+367,General clubs,50,1,51,0,0,51,51,0,11
+368,Insurance,50,5,55,2,0,57,57,0,16
+369,Associations,50,4,54,4,0,58,58,0,15
+370,Education,50,4,54,4,0,58,58,0,16
+371,Schools and their activities; special education,50,5,55,3,0,58,58,0,15
+372,Primary education (Elementary education),50,5,55,2,0,57,57,0,16
+373,Secondary education,50,5,55,3,0,58,58,0,15
+374,Adult education,50,4,54,4,0,58,58,0,15
+375,Curricula,50,5,55,2,0,57,57,0,15
+376,[Unassigned],0,0,0,0,0,0,0,0,0
+377,[Unassigned],0,0,0,0,0,0,0,0,0
+378,Higher education (Tertiary education),50,5,55,3,0,58,58,0,16
+379,Public policy issues in education,50,5,55,2,0,57,57,0,15
+380,"Commerce, communications, transportation",50,5,55,2,0,57,58,0,15
+381,Commerce (Trade),50,4,54,4,0,58,58,0,16
+382,International commerce (Foreign trade),50,4,54,4,0,58,58,0,15
+383,Postal communication,50,5,55,2,0,57,57,0,16
+384,Communications,50,5,55,2,0,57,58,0,16
+385,Railroad transportation,50,4,54,4,0,58,58,0,16
+386,Inland waterway and ferry transportation,50,5,55,2,0,57,57,0,15
+387,"Water, air, space transportation",50,5,55,2,0,57,58,0,15
+388,Transportation,50,5,55,3,0,58,58,0,15
+389,Metrology and standardization,49,1,50,0,0,50,50,0,11
+390,"Customs, etiquette, folklore",50,5,55,3,0,58,58,0,15
+391,Costume and personal appearance,50,5,55,3,0,58,58,0,15
+392,Customs of life cycle and domestic life,50,5,55,2,0,57,57,0,15
+393,Death customs,50,4,54,4,0,58,58,0,15
+394,General customs,50,5,55,3,0,58,58,0,15
+395,Etiquette (Manners),50,5,55,3,0,58,58,0,15
+396,[Unassigned],0,0,0,0,0,0,0,0,0
+397,[Unassigned],0,0,0,0,0,0,0,0,0
+398,Folklore,50,5,55,2,0,57,57,0,15
+399,Customs of war and diplomacy,9,0,9,0,0,9,9,0,2
+400,Language,50,4,54,3,0,57,57,0,15
+401,Philosophy and theory; international languages,50,5,55,3,0,58,58,0,15
+402,Miscellany,42,1,43,0,0,43,43,0,9
+403,Dictionaries & encyclopedias,50,1,51,0,0,51,51,0,12
+404,Special topics of language,50,5,55,2,0,57,57,0,15
+405,Serial publications,50,5,55,3,0,58,58,0,14
+406,Organizations and management,34,1,35,0,0,35,35,0,7
+407,"Education, research, related topics",50,5,55,2,0,57,57,0,15
+408,Groups of people,50,5,55,3,0,58,58,0,16
+409,Geographic treatment and biography,50,5,55,2,0,57,57,0,15
+410,Linguistics,50,5,55,3,0,58,58,0,15
+411,Writing systems,50,4,54,3,0,57,58,0,16
+412,Etymology,50,1,51,0,0,51,51,0,12
+413,Dictionaries,50,4,54,4,0,58,58,0,15
+414,Phonology & phonetics,50,4,54,4,0,58,58,0,16
+415,Grammar,50,5,55,3,0,58,58,0,15
+416,[Unassigned],0,0,0,0,0,0,0,0,0
+417,Dialectology and historical linguistics,50,5,55,3,0,58,58,0,15
+418,Applied linguistics,50,5,55,2,0,57,57,0,15
+419,Sign languages,50,4,54,3,0,57,57,0,15
+420,English & Old English (Anglo-Saxon),50,5,55,2,0,57,57,0,15
+421,"Writing system, phonology, phonetics",50,5,55,3,0,58,58,0,15
+422,Etymology of standard English,50,5,55,3,0,58,58,0,15
+423,Dictionaries of standard English,50,5,55,3,0,58,58,0,15
+424,[Unassigned],0,0,0,0,0,0,0,0,0
+425,Grammar of standard English,50,5,55,3,0,58,58,0,15
+426,[Unassigned],0,0,0,0,0,0,0,0,0
+427,English language variations,50,5,55,3,0,58,58,0,15
+428,Standard English usage,50,5,55,3,0,58,58,0,15
+429,Old English (Anglo-Saxon),50,4,54,3,0,57,57,0,15
+430,German and related languages,48,1,49,0,0,49,49,0,10
+431,"Writing system, phonology, phonetics",33,1,34,0,0,34,34,0,7
+432,Etymology of standard German,19,1,20,0,0,20,20,0,3
+433,Dictionaries of standard German,50,5,55,2,0,57,57,0,15
+434,[Unassigned],0,0,0,0,0,0,0,0,0
+435,Grammar of standard German,17,1,18,0,0,18,18,0,3
+436,[Unassigned],0,0,0,0,0,0,0,0,0
+437,German language variations,27,1,28,0,0,28,28,0,5
+438,Standard German usage,50,5,55,2,0,57,57,0,15
+439,Other Germanic languages,50,5,55,2,0,57,57,0,15
+440,French & related Romance languages,50,5,55,2,0,57,57,0,15
+441,"Writing system, phonology, phonetics",26,1,27,0,0,27,27,0,5
+442,Etymology of standard French,40,1,41,0,0,41,41,0,8
+443,Dictionaries of standard French,50,5,55,3,0,58,58,0,15
+444,[Unassigned],0,0,0,0,0,0,0,0,0
+445,Grammar of standard French,32,1,33,0,0,33,33,0,7
+446,[Unassigned],0,0,0,0,0,0,0,0,0
+447,French language variations,50,5,55,2,0,57,57,0,15
+448,Standard French usage,50,5,55,3,0,58,58,0,15
+449,"Occitan, Catalan, Franco-Provençal",32,1,33,0,0,33,33,0,6
+450,"Italian, Romanian & related languages",8,0,8,0,0,8,8,0,2
+451,"Writing system, phonology, phonetics",50,4,54,4,0,58,58,0,15
+452,Etymology of standard Italian,29,1,30,0,0,30,30,0,6
+453,Dictionaries of standard Italian,50,5,55,3,0,58,58,0,15
+454,[Unassigned],0,0,0,0,0,0,0,0,0
+455,Grammar of standard Italian,11,1,12,0,0,12,12,0,1
+456,[Unassigned],0,0,0,0,0,0,0,0,0
+457,Italian language variations,15,1,16,0,0,16,16,0,2
+458,Standard Italian usage,17,1,18,0,0,18,18,0,3
+459,"Romanian, Rhaetian, Sardinian, Corsican",18,1,19,0,0,19,19,0,3
+460,"Spanish, Portuguese, Galician",16,1,17,0,0,17,17,0,3
+461,"Writing system, phonology, phonetics",2,0,2,0,0,2,2,0,1
+462,Etymology of standard Spanish,25,1,26,0,0,26,26,0,5
+463,Dictionaries of standard Spanish,50,5,55,3,0,58,58,0,15
+464,[Unassigned],0,0,0,0,0,0,0,0,0
+465,Grammar of standard Spanish,16,1,17,0,0,17,17,0,2
+466,[Unassigned],0,0,0,0,0,0,0,0,0
+467,Spanish language variations,16,1,17,0,0,17,17,0,3
+468,Standard Spanish usage,13,1,14,0,0,14,14,0,2
+469,Portuguese,10,1,11,0,0,11,11,0,1
+470,Latin and related Italic languages,16,1,17,0,0,17,17,0,2
+471,"Writing system, phonology, phonetics",50,5,55,3,0,58,58,0,16
+472,Etymology of classical Latin,12,1,13,0,0,13,13,0,1
+473,Dictionaries of classical Latin,50,5,55,2,0,57,57,0,15
+474,[Unassigned],0,0,0,0,0,0,0,0,0
+475,Grammar of classical Latin,15,1,16,0,0,16,16,0,2
+476,[Unassigned],0,0,0,0,0,0,0,0,0
+477,"Old, postclassical, Vulgar Latin",14,1,15,0,0,15,15,0,2
+478,Classical Latin usage,12,1,13,0,0,13,13,0,2
+479,Other Italic languages,12,1,13,0,0,13,13,0,2
+480,Classical Greek; Hellenic languages,10,1,11,0,0,11,11,0,1
+481,"Writing system, phonology, phonetics",16,1,17,0,0,17,17,0,3
+482,Etymology of classical Greek,16,1,17,0,0,17,17,0,2
+483,Dictionaries of classical Greek,34,1,35,0,0,35,35,0,7
+484,[Unassigned],0,0,0,0,0,0,0,0,0
+485,Grammar of classical Greek,12,1,13,0,0,13,13,0,2
+486,[Unassigned],0,0,0,0,0,0,0,0,0
+487,Preclassical and postclassical Greek,15,1,16,0,0,16,16,0,2
+488,Classical Greek usage,9,0,9,0,0,9,9,0,2
+489,Other Hellenic languages,50,4,54,3,0,57,57,0,15
+490,Other languages,13,1,14,0,0,14,14,0,2
+491,East Indo-European and Celtic languages,28,1,29,0,0,29,29,0,6
+492,Afro-Asiatic languages,26,1,27,0,0,27,27,0,5
+493,Non-Semitic Afro-Asiatic languages,16,1,17,0,0,17,17,0,3
+494,"Altaic, Uralic, Hyperborean & Dravidian",12,1,13,0,0,13,13,0,2
+495,Languages of east and southeast Asia,50,5,55,2,0,57,57,0,15
+496,African languages,13,1,14,0,0,14,14,0,2
+497,North American native languages,20,1,21,0,0,21,21,0,4
+498,South American native languages,8,0,8,0,0,8,8,0,2
+499,Austronesian & other languages,15,1,16,0,0,16,16,0,2
+500,Natural sciences and mathematics,21,1,22,0,28,50,22,0,4
+501,Philosophy and theory,50,4,54,4,0,58,58,0,16
+502,Miscellany,50,5,55,2,0,57,57,0,16
+503,Dictionaries & encyclopedias,50,3,53,0,0,53,53,0,13
+504,[Unassigned],0,0,0,0,0,0,0,0,0
+505,Serial publications,50,5,55,3,0,58,58,0,15
+506,Organizations and management,46,1,47,0,0,47,47,0,10
+507,"Education, research, related topics",50,5,55,2,0,57,58,0,15
+508,Natural history,50,5,55,3,0,58,58,0,15
+509,"History, geographic treatment, biography",50,5,55,2,0,57,57,0,16
+510,Mathematics,50,5,55,3,0,58,58,0,15
+511,General principles of mathematics,50,5,55,2,0,57,57,0,15
+512,Algebra,50,4,54,4,0,58,58,0,16
+513,Arithmetic,50,5,55,3,0,58,58,0,15
+514,Topology,50,5,55,2,0,57,57,0,16
+515,Analysis,50,5,55,2,0,57,57,0,15
+516,Geometry,50,4,54,4,0,58,58,0,16
+517,[Unassigned],0,0,0,0,0,0,0,0,0
+518,Numerical analysis,50,5,55,3,0,58,58,0,15
+519,Probabilities and applied mathematics,50,5,55,3,0,58,58,0,15
+520,Astronomy and allied sciences,50,5,55,3,0,58,58,0,15
+521,Celestial mechanics,50,4,54,3,0,57,57,0,15
+522,"Techniques, equipment & materials",50,5,55,2,0,57,57,0,15
+523,Specific celestial bodies and phenomena,50,5,55,3,0,58,58,0,15
+524,[Unassigned],0,0,0,0,0,0,0,0,0
+525,Earth (Astronomical geography),50,4,54,4,0,58,58,0,15
+526,Mathematical geography,50,5,55,3,0,58,58,0,15
+527,Celestial navigation,20,1,21,0,0,21,21,0,4
+528,Ephemerides,32,1,33,0,0,33,33,0,6
+529,Chronology,50,4,54,4,0,58,58,0,16
+530,Physics,50,5,55,3,0,58,58,0,15
+531,Classical mechanics,50,5,55,3,0,58,58,0,15
+532,Fluid mechanics,50,5,55,2,0,57,58,0,15
+533,Pneumatics (Gas mechanics),50,5,55,2,0,57,57,0,15
+534,Sound and related vibrations,50,5,55,2,0,57,57,0,15
+535,Light and related radiation,50,5,55,2,0,57,57,0,15
+536,Heat,50,4,54,4,0,58,58,0,15
+537,Electricity and electronics,50,5,55,3,0,58,58,0,15
+538,Magnetism,50,5,55,2,0,57,57,0,15
+539,Modern physics,50,4,54,4,0,58,58,0,15
+540,Chemistry and allied sciences,50,5,55,3,0,58,58,0,16
+541,Physical chemistry,50,4,54,4,0,58,58,0,15
+542,"Techniques, equipment & materials",50,4,54,3,0,57,57,0,16
+543,Analytical chemistry,50,5,55,3,0,58,58,0,15
+544,[Unassigned],0,0,0,0,0,0,0,0,0
+545,[Unassigned],0,0,0,0,0,0,0,0,0
+546,Inorganic chemistry,50,5,55,3,0,58,58,0,15
+547,Organic chemistry,50,5,55,2,0,57,57,0,15
+548,Crystallography,50,5,55,2,0,57,58,0,15
+549,Mineralogy,50,5,55,3,0,58,58,0,15
+550,Earth sciences,50,4,54,4,0,58,58,0,16
+551,"Geology, hydrology, meteorology",50,5,55,3,0,58,58,0,16
+552,Petrology,50,5,55,2,0,57,57,0,15
+553,Economic geology,6,0,6,0,0,6,6,0,1
+554,Earth sciences of Europe,50,5,55,2,0,57,57,0,15
+555,Earth sciences of Asia,50,4,54,4,0,58,58,0,15
+556,Earth sciences of Africa,50,5,55,2,0,57,57,0,15
+557,Earth sciences of North America,50,5,55,3,0,58,58,0,15
+558,Earth sciences of South America,50,5,55,3,0,58,58,0,15
+559,Earth sciences of other areas,50,5,55,3,0,58,58,0,16
+560,Paleontology,50,5,55,2,0,57,57,0,15
+561,Paleobotany; fossil microorganisms,50,5,55,3,0,58,58,0,15
+562,Fossil invertebrates,37,1,38,0,0,38,38,0,8
+563,Fossil marine & seashore invertebrates,50,5,55,3,0,58,58,0,15
+564,Fossil Mollusca & Molluscoidea,50,4,54,4,0,58,58,0,15
+565,Fossil Arthropoda,50,5,55,2,0,57,57,0,15
+566,Fossil Chordata,50,5,55,2,0,57,57,0,15
+567,Fossil cold-blooded vertebrates,50,5,55,2,0,57,57,0,15
+568,Fossil Aves (birds),50,5,55,3,0,58,58,0,15
+569,Fossil Mammalia,50,4,54,4,0,58,58,0,15
+570,Biology,50,4,54,3,0,57,57,0,15
+571,Physiology & related subjects,50,4,54,3,0,57,57,0,15
+572,Biochemistry,50,5,55,2,0,57,57,0,14
+573,Specific physiological systems in animals,50,4,54,4,0,58,58,0,15
+574,[Unassigned],0,0,0,0,0,0,0,0,0
+575,Specific parts of & systems in plants,50,4,54,3,0,57,57,0,16
+576,Genetics and evolution,50,4,54,4,0,58,58,0,16
+577,Ecology,50,5,55,3,0,58,58,0,15
+578,Natural history of organisms,50,5,55,2,0,57,57,0,16
+579,"Microorganisms, fungi & algae",50,4,54,3,0,57,58,0,15
+580,Plants,50,5,55,3,0,58,58,0,15
+581,Specific topics in natural history of plants,50,5,55,3,0,58,58,0,15
+582,Plants noted for characteristics & flowers,50,5,55,3,0,58,58,0,16
+583,Eudicots and Ceratophyllales,50,5,55,2,0,57,57,0,15
+584,"Monocots, Chloranthales, magnoliids",50,5,55,2,0,57,57,0,15
+585,Pinophyta,50,5,55,3,0,58,58,0,15
+586,Cryptogamia,10,1,11,0,0,11,11,0,1
+587,Pteridophyta,44,1,45,0,0,45,45,0,9
+588,Bryophyta,50,1,51,0,0,51,51,0,12
+589,[Unassigned],0,0,0,0,0,0,0,0,0
+590,Animals,50,5,55,3,0,58,58,0,15
+591,Specific topics in natural history of animals,50,5,55,2,0,57,57,0,16
+592,Invertebrates,50,5,55,3,0,58,58,0,15
+593,Marine & seashore invertebrates,50,5,55,3,0,58,58,0,15
+594,Mollusca and Molluscoidea,50,4,54,4,0,58,58,0,15
+595,Arthropoda,50,4,54,4,0,58,58,0,15
+596,Chordata,50,4,54,3,0,57,58,0,15
+597,Cold-blooded vertebrates,50,4,54,4,0,58,58,0,15
+598,Aves,50,5,55,3,0,58,58,0,15
+599,Mammalia,50,5,55,2,0,57,58,0,15
+600,Technology (Applied sciences),50,4,54,4,0,58,58,0,15
+601,Philosophy and theory,50,4,54,4,0,58,58,0,15
+602,Miscellany,50,5,55,1,0,56,56,0,14
+603,"Dictionaries, encyclopedias, concordances",41,1,42,0,0,42,42,0,9
+604,"Technical drawing, hazardous materials",50,5,55,2,0,57,57,0,16
+605,Serial publications,44,1,45,0,0,45,45,0,9
+606,Organizations,7,0,7,0,0,7,7,0,1
+607,"Education, research, related topics",50,5,55,2,0,57,57,0,16
+608,Patents,50,5,55,3,0,58,58,0,15
+609,"History, geographic treatment, biography",50,5,55,2,0,57,57,0,16
+610,Medicine and health,50,5,55,3,0,58,58,0,15
+611,"Human anatomy, cytology, histology",50,5,55,3,0,58,58,0,15
+612,Human physiology,50,4,54,4,0,58,58,0,16
+613,Personal health & safety,50,5,55,2,0,57,57,0,15
+614,Forensic medicine; incidence of disease,50,5,55,3,0,58,58,0,15
+615,Pharmacology and therapeutics,50,4,54,3,0,57,57,0,15
+616,Diseases,50,4,54,4,0,58,58,0,15
+617,Surgery & related medical specialties,50,5,55,3,0,58,58,0,16
+618,"Gynecology, obstetrics, pediatrics, geriatrics",50,5,55,2,0,57,57,0,16
+619,[Unassigned],0,0,0,0,0,0,0,0,0
+620,Engineering and allied operations,50,5,55,3,0,58,58,0,15
+621,Applied physics,50,5,55,3,0,58,58,0,15
+622,Mining and related operations,50,5,55,3,0,58,58,0,15
+623,Military and nautical engineering,50,5,55,2,0,57,57,0,15
+624,Civil engineering,13,1,14,0,0,14,14,0,2
+625,Engineering of railroads and roads,50,4,54,3,0,57,57,0,15
+626,[Unassigned],0,0,0,0,0,0,0,0,0
+627,Hydraulic engineering,50,5,55,2,0,57,57,0,15
+628,Environmental & sanitary engineering,50,4,54,3,0,57,57,0,16
+629,Other branches of engineering,50,4,54,4,0,58,58,0,15
+630,Agriculture and related technologies,50,5,55,3,0,58,58,0,16
+631,"Techniques, equipment & materials",50,5,55,2,0,57,57,0,15
+632,"Plant injuries, diseases, pests",50,5,55,3,0,58,58,0,15
+633,Field and plantation crops,50,5,55,3,0,58,58,0,16
+634,"Orchards, fruits, forestry",50,5,55,2,0,57,57,0,15
+635,Garden crops (Horticulture),50,5,55,2,0,57,57,0,16
+636,Animal husbandry,50,5,55,2,0,57,57,0,15
+637,Processing dairy and related products,50,5,55,2,0,57,57,0,15
+638,Insect culture,50,5,55,2,0,57,57,0,15
+639,"Hunting, fishing & conservation",50,5,55,3,0,58,58,0,15
+640,Home and family management,50,5,55,3,0,58,58,0,16
+641,Food and drink,50,5,55,2,0,57,57,0,15
+642,Meals and table service,50,5,55,3,0,58,58,0,15
+643,Housing and household equipment,50,4,54,3,0,57,57,0,15
+644,Household utilities,50,3,53,0,0,53,53,0,13
+645,Household furnishings,50,5,55,2,0,57,57,0,16
+646,"Sewing, clothing & personal living",50,5,55,3,0,58,58,0,15
+647,Management of public households,50,5,55,2,0,57,57,0,15
+648,Housekeeping,50,5,55,3,0,58,58,0,16
+649,Child rearing & home care of people,50,5,55,3,0,58,58,0,16
+650,Management and auxiliary services,50,4,54,4,0,58,58,0,16
+651,Office services,50,5,55,3,0,58,58,0,16
+652,Processes of written communication,50,5,55,3,0,58,58,0,15
+653,Shorthand,50,5,55,2,0,57,58,0,15
+654,[Unassigned],0,0,0,0,0,0,0,0,0
+655,[Unassigned],0,0,0,0,0,0,0,0,0
+656,[Unassigned],0,0,0,0,0,0,0,0,0
+657,Accounting,50,5,55,3,0,58,58,0,15
+658,General management,50,5,55,2,0,57,57,0,15
+659,Advertising and public relations,50,5,55,2,0,57,57,0,16
+660,Chemical engineering,50,5,55,2,0,57,57,0,15
+661,Technology of industrial chemicals,50,5,55,3,0,58,58,0,15
+662,"Explosives, fuels & related products",50,5,55,3,0,58,58,0,16
+663,Beverage technology,50,5,55,3,0,58,58,0,15
+664,Food technology,50,5,55,2,0,57,57,0,16
+665,"Industrial oils, fats, waxes & gases",50,5,55,3,0,58,58,0,15
+666,Ceramic & allied technologies,50,5,55,3,0,58,58,0,15
+667,"Cleaning, color & coating technologies",50,4,54,3,0,57,57,0,15
+668,Technology of other organic products,50,4,54,3,0,57,57,0,15
+669,Metallurgy,50,5,55,2,0,57,57,0,16
+670,Manufacturing,50,5,55,2,0,57,57,0,15
+671,Metalworking & primary metal products,50,5,55,3,0,58,58,0,15
+672,"Iron, steel, other iron alloys",50,5,55,2,0,57,57,0,15
+673,Nonferrous metals,36,1,37,0,0,37,37,0,8
+674,"Lumber processing, wood products, cork",50,5,55,1,0,56,56,0,13
+675,Leather and fur processing,26,1,27,0,0,27,27,0,5
+676,Pulp and paper technology,50,5,55,3,0,58,58,0,15
+677,Textiles,50,4,54,4,0,58,58,0,15
+678,Elastomers and elastomer products,50,5,55,3,0,58,58,0,16
+679,Other products of specific materials,24,1,25,0,0,25,25,0,4
+680,Manufacture of products for specific uses,11,1,12,0,0,12,12,0,1
+681,Precision instruments and other devices,32,1,33,0,0,33,33,0,6
+682,Small forge work (Blacksmithing),50,5,55,3,0,58,58,0,15
+683,"Hardware, weapons & household appliances",50,5,55,2,0,57,57,0,15
+684,Furnishings and home workshops,50,4,54,4,0,58,58,0,15
+685,"Leather, fur goods & related products",50,4,54,4,0,58,58,0,15
+686,Printing and related activities,50,4,54,3,0,57,57,0,15
+687,Clothing and accessories,50,5,55,2,0,57,57,0,15
+688,Other final products & packaging,50,5,55,3,0,58,58,0,15
+689,[Unassigned],0,0,0,0,0,0,0,0,0
+690,Construction of buildings,50,5,55,3,0,58,58,0,15
+691,Building materials,50,5,55,1,0,56,56,0,14
+692,Auxiliary construction practices,50,5,55,3,0,58,58,0,15
+693,Specific materials & purposes,50,5,55,3,0,58,58,0,15
+694,Wood construction,50,5,55,3,0,58,58,0,15
+695,Roof covering,47,1,48,0,0,48,48,0,10
+696,Utilities,50,5,55,3,0,58,58,0,16
+697,"Heating, ventilating & air-conditioning",50,5,55,3,0,58,58,0,15
+698,Detail finishing,50,5,55,2,0,57,58,0,16
+699,[Unassigned],0,0,0,0,0,0,0,0,0
+700,The arts,50,5,55,3,0,58,58,0,15
+701,Philosophy of fine & decorative arts,50,4,54,4,0,58,58,0,15
+702,Miscellany of fine and decorative arts,50,4,54,4,0,58,58,0,15
+703,Dictionaries of fine & decorative arts,50,3,53,0,0,53,53,0,13
+704,Special topics in fine and decorative arts,50,4,54,4,0,58,58,0,15
+705,Serial publications of fine & decorative arts,27,1,28,0,0,28,28,0,5
+706,Organizations & management,50,5,55,2,0,57,57,0,14
+707,"Education, research & related topics",50,4,54,3,0,57,57,0,15
+708,"Galleries, museums & private collections",50,5,55,2,0,57,57,0,15
+709,"History, geographic treatment, biography",50,5,55,3,0,58,58,0,16
+710,Area planning and landscape architecture Area,29,1,30,0,0,30,30,0,6
+711,planning (Civic art),50,5,55,3,0,58,58,0,15
+712,Landscape architecture (Landscape design),50,4,54,4,0,58,58,0,15
+713,Landscape architecture of trafficways,12,1,13,0,0,13,13,0,2
+714,Water features in landscape architecture,28,1,29,0,0,29,29,0,5
+715,Woody plants in landscape architecture,22,1,23,0,0,23,23,0,4
+716,Herbaceous plants in landscape architecture,25,1,26,0,0,26,26,0,5
+717,Structures in landscape architecture,50,5,55,3,0,58,58,0,15
+718,Landscape design of cemeteries,12,1,13,0,0,13,13,0,1
+719,Natural landscapes,24,1,25,0,0,25,25,0,4
+720,Architecture,50,5,55,3,0,58,58,0,15
+721,Architectural materials and structure,50,5,55,2,0,57,57,0,15
+722,Architecture from earliest times to ca. 300,50,4,54,4,0,58,58,0,16
+723,Architecture from ca. 300 to 1399,37,1,38,0,0,38,38,0,8
+724,Architecture from 1400,50,5,55,3,0,58,58,0,15
+725,Public structures,50,5,55,3,0,58,58,0,15
+726,Buildings for religious and related purposes,50,5,55,3,0,58,58,0,15
+727,Buildings for education & research,50,5,55,2,0,57,57,0,15
+728,Residential and related buildings,50,5,55,2,0,57,57,0,15
+729,Design & decoration,50,4,54,3,0,57,57,0,16
+730,Sculpture and related arts,50,4,54,4,0,58,58,0,15
+731,"Processes, forms, subjects of sculpture",50,5,55,2,0,57,57,0,15
+732,Sculpture to ca. 500,46,1,47,0,0,47,47,0,10
+733,"Greek, Etruscan, Roman sculpture",50,4,54,3,0,57,58,0,15
+734,Sculpture from ca. 500 to 1399,14,1,15,0,0,15,15,0,2
+735,Sculpture from 1400,50,1,51,0,0,51,51,0,11
+736,Carving and carvings,50,5,55,3,0,58,58,0,15
+737,Numismatics and sigillography,50,5,55,3,0,58,58,0,15
+738,Ceramic arts,50,4,54,3,0,57,57,0,15
+739,Art metalwork,50,5,55,2,0,57,57,0,15
+740,Design and related arts,50,4,54,4,0,58,58,0,16
+741,Drawing and drawings,50,5,55,2,0,57,57,0,15
+742,Perspective in drawing,29,1,30,0,0,30,30,0,6
+743,Drawing and drawings by subject,50,5,55,2,0,57,57,0,15
+744,"Communication design, visual design, graphic design",50,5,55,1,0,56,56,0,13
+745,Decorative arts,50,4,54,3,0,57,57,0,16
+746,Textile arts,50,5,55,3,0,58,58,0,15
+747,Interior decoration,50,5,55,3,0,58,58,0,15
+748,Glass,50,5,55,3,0,58,58,0,15
+749,Furniture and accessories,50,4,54,4,0,58,58,0,15
+750,Painting and paintings,50,5,55,3,0,58,58,0,15
+751,"Techniques, equipment, materials & forms",50,5,55,3,0,58,58,0,16
+752,Color,48,1,49,0,0,49,49,0,10
+753,"Symbolism, allegory, mythology, legend",29,1,30,0,0,30,30,0,6
+754,Genre paintings,15,1,16,0,0,16,16,0,2
+755,Religion,48,1,49,0,0,49,49,0,10
+756,[Unassigned],0,0,0,0,0,0,0,0,0
+757,Human figures,50,5,55,3,0,58,58,0,15
+758,"Nature, cityscapes & other subjects",50,5,55,3,0,58,58,0,15
+759,"History, geographic treatment, biography",50,4,54,3,0,57,57,0,15
+760,Printmaking & prints,50,4,54,3,0,57,57,0,15
+761,Relief processes (Block printing),50,2,52,0,0,52,52,0,12
+762,[Unassigned],0,0,0,0,0,0,0,0,0
+763,Lithographic processes,24,1,25,0,0,25,25,0,4
+764,Chromolithography and serigraphy,23,1,24,0,0,24,24,0,4
+765,Metal engraving,12,1,13,0,0,13,13,0,2
+766,"Mezzotinting, aquatinting, related processes",9,0,9,0,0,9,9,0,2
+767,Etching and drypoint,20,1,21,0,0,21,21,0,3
+768,[Unassigned],0,0,0,0,0,0,0,0,0
+769,Prints,50,5,55,2,0,57,58,0,15
+770,"Photography, computer art, cinematography",50,5,55,3,0,58,58,0,16
+771,"Techniques, equipment & materials",50,5,55,3,0,58,58,0,15
+772,Metallic salt processes,29,1,30,0,0,30,30,0,6
+773,Pigment processes of printing,8,0,8,0,0,8,8,0,1
+774,Holography,0,0,0,0,0,0,0,0,0
+775,[Unassigned],0,0,0,0,0,0,0,0,0
+776,Computer art (Digital art),50,4,54,4,0,58,58,0,16
+777,Cinematography and videography,50,5,55,2,0,57,57,0,15
+778,Specific fields & kinds of photography,50,5,55,3,0,58,58,0,15
+779,Photographic images,50,4,54,3,0,57,57,0,15
+780,Music,50,5,55,2,0,57,57,0,15
+781,General principles and musical forms,50,4,54,4,0,58,58,0,15
+782,Vocal music,50,5,55,2,0,57,57,0,15
+783,Music for single voices,48,1,49,0,0,49,49,0,11
+784,Instruments & instrumental ensembles,50,5,55,3,0,58,58,0,15
+785,Ensembles with one instrument per part,17,1,18,0,0,18,18,0,3
+786,Keyboard & other instruments,50,4,54,4,0,58,58,0,15
+787,Stringed instruments (Chordophones),50,5,55,2,0,57,57,0,15
+788,Wind instruments (Aerophones),50,5,55,3,0,58,58,0,15
+789,(Optional number),0,0,0,0,0,0,0,0,0
+790,Recreational and performing arts,50,4,54,3,0,57,58,0,16
+791,Public performances,50,4,54,4,0,58,58,0,15
+792,Stage presentations,50,5,55,2,0,57,57,0,15
+793,Indoor games and amusements,50,4,54,4,0,58,58,0,15
+794,Indoor games of skill,50,4,54,4,0,58,58,0,15
+795,Games of chance,50,4,54,0,0,54,54,0,13
+796,Athletic and outdoor sports and games,50,5,55,2,0,57,57,0,15
+797,Aquatic and air sports,50,5,55,3,0,58,58,0,15
+798,Equestrian sports and animal racing,50,5,55,2,0,57,57,0,15
+799,"Fishing, hunting, shooting",50,5,55,2,0,57,57,0,16
+800,Literature (Belles-lettres) and rhetoric,50,4,54,4,0,58,58,0,15
+801,Philosophy and theory,50,5,55,3,0,58,58,0,16
+802,Miscellany,17,1,18,0,0,18,18,0,3
+803,Dictionaries & encyclopedias,12,1,13,0,0,13,13,0,2
+804,[Unassigned],0,0,0,0,0,0,0,0,0
+805,Serial publications,10,1,11,0,0,11,11,0,1
+806,Organizations and management,10,1,11,0,0,11,11,0,1
+807,"Education, research, related topics",7,0,7,0,0,7,7,0,1
+808,Rhetoric & collections of literature,50,5,55,2,0,57,57,0,16
+809,"History, description & criticism",50,5,55,2,0,57,57,0,15
+810,American literature in English,50,5,55,3,0,58,58,0,15
+811,American poetry in English,50,5,55,3,0,58,58,0,16
+812,American drama in English,29,1,30,0,0,30,30,0,6
+813,American fiction in English,50,5,55,3,0,58,58,0,16
+814,American essays in English,46,1,47,0,0,47,47,0,10
+815,American speeches in English,16,1,17,0,0,17,17,0,2
+816,American letters in English,16,1,17,0,0,17,17,0,2
+817,American humor and satire in English,15,1,16,0,0,16,16,0,2
+818,American miscellaneous writings,50,5,55,3,0,58,58,0,15
+819,(Optional number),0,0,0,0,0,0,0,0,0
+820,English & Old English literatures,50,5,55,3,0,58,58,0,15
+821,English poetry,50,5,55,2,0,57,57,0,15
+822,English drama,50,5,55,3,0,58,58,0,15
+823,English fiction,50,5,55,3,0,58,58,0,16
+824,English essays,22,1,23,0,0,23,23,0,4
+825,English speeches,27,1,28,0,0,28,28,0,5
+826,English letters,13,1,14,0,0,14,14,0,2
+827,English humor and satire,9,0,9,0,0,9,9,0,2
+828,English miscellaneous writings,50,5,55,3,0,58,58,0,15
+829,Old English (Anglo-Saxon) literature,12,1,13,0,0,13,13,0,1
+830,German & related literatures,12,1,13,0,0,13,13,0,2
+831,German poetry,19,1,20,0,0,20,20,0,3
+832,German drama,13,1,14,0,0,14,14,0,2
+833,German fiction,29,1,30,0,0,30,30,0,6
+834,German essays,11,1,12,0,0,12,12,0,1
+835,German speeches,12,1,13,0,0,13,13,0,1
+836,German letters,8,0,8,0,0,8,8,0,1
+837,German humor and satire,8,0,8,0,0,8,8,0,1
+838,German miscellaneous writings,12,1,13,0,0,13,13,0,1
+839,Other Germanic literatures,26,1,27,0,0,27,27,0,5
+840,French and related literatures,39,1,40,0,0,40,40,0,8
+841,French poetry,32,1,33,0,0,33,33,0,7
+842,French drama,13,1,14,0,0,14,14,0,2
+843,French fiction,50,5,55,1,0,56,56,0,14
+844,French essays,9,0,9,0,0,9,9,0,2
+845,French speeches,7,0,7,0,0,7,7,0,1
+846,French letters,8,0,8,0,0,8,8,0,1
+847,French humor and satire,4,0,4,0,0,4,4,0,1
+848,French miscellaneous writings,32,1,33,0,0,33,33,0,7
+849,Occitan & Catalan literatures,11,1,12,0,0,12,12,0,1
+850,"Italian, Romanian & related literatures",11,1,12,0,0,12,12,0,1
+851,Italian poetry,31,1,32,0,0,32,32,0,6
+852,Italian drama,12,1,13,0,0,13,13,0,2
+853,Italian fiction,12,1,13,0,0,13,13,0,1
+854,Italian essays,15,1,16,0,0,16,16,0,2
+855,Italian speeches,3,0,3,0,0,3,3,0,1
+856,Italian letters,10,1,11,0,0,11,11,0,1
+857,Italian humor and satire,5,0,5,0,0,5,5,0,1
+858,Italian miscellaneous writings,15,1,16,0,0,16,16,0,2
+859,Romanian & related literatures,11,1,12,0,0,12,12,0,1
+860,Spanish & Portuguese literatures,24,1,25,0,0,25,25,0,5
+861,Spanish poetry,11,1,12,0,0,12,12,0,1
+862,Spanish drama,20,1,21,0,0,21,21,0,3
+863,Spanish fiction,32,1,33,0,0,33,33,0,7
+864,Spanish essays,10,1,11,0,0,11,11,0,1
+865,Spanish speeches,5,0,5,0,0,5,5,0,1
+866,Spanish letters,3,0,3,0,0,3,3,0,1
+867,Spanish humor and satire,6,0,6,0,0,6,6,0,1
+868,Spanish miscellaneous writings,16,1,17,0,0,17,17,0,3
+869,Portuguese and Galician literatures,9,0,9,0,0,9,9,0,2
+870,Latin & related Italic literatures,12,1,13,0,0,13,13,0,1
+871,Latin poetry,17,1,18,0,0,18,18,0,3
+872,Latin dramatic poetry and drama,16,1,17,0,0,17,17,0,3
+873,Latin epic poetry and fiction,12,1,13,0,0,13,13,0,2
+874,Latin lyric poetry,16,1,17,0,0,17,17,0,2
+875,Latin speeches,12,1,13,0,0,13,13,0,1
+876,Latin letters,12,1,13,0,0,13,13,0,1
+877,Latin humor and satire,9,0,9,0,0,9,9,0,2
+878,Latin miscellaneous writings,13,1,14,0,0,14,14,0,2
+879,Literatures of other Italic languages,9,0,9,0,0,9,9,0,2
+880,Classical Greek & Hellenic literatures,34,1,35,0,0,35,35,0,7
+881,Classical Greek poetry,10,1,11,0,0,11,11,0,1
+882,Classical Greek dramatic poetry & drama,25,1,26,0,0,26,26,0,5
+883,Classical Greek epic poetry and fiction,23,1,24,0,0,24,24,0,4
+884,Classical Greek lyric poetry,17,1,18,0,0,18,18,0,3
+885,Classical Greek speeches,12,1,13,0,0,13,13,0,2
+886,Classical Greek letters,9,0,9,0,0,9,9,0,2
+887,Classical Greek humor and satire,11,1,12,0,0,12,12,0,1
+888,Classical Greek miscellaneous writings,13,1,14,0,0,14,14,0,2
+889,Modern Greek literature,16,1,17,0,0,17,17,0,3
+890,Literatures of other languages,16,1,17,0,0,17,17,0,3
+891,East Indo-European and Celtic literatures,50,4,54,4,0,58,58,0,15
+892,Afro-Asiatic literatures,35,1,36,0,0,36,36,0,7
+893,Non-Semitic Afro-Asiatic literatures,14,1,15,0,0,15,15,0,2
+894,"Altaic, Uralic, Hyperborean & Dravidian",14,1,15,0,0,15,15,0,2
+895,Literatures of East and Southeast Asia,50,5,55,2,0,57,57,0,15
+896,African literatures,15,1,16,0,0,16,16,0,2
+897,North American native literatures,12,1,13,0,0,13,13,0,1
+898,South American native literatures,8,0,8,0,0,8,8,0,2
+899,Austronesian & other literatures,16,1,17,0,0,17,17,0,3
+900,History & geography,50,5,55,3,0,58,58,0,15
+901,Philosophy and theory of history,50,4,54,4,0,58,58,0,15
+902,Miscellany of history,50,4,54,4,0,58,58,0,15
+903,Dictionaries & encyclopedias,49,1,50,0,0,50,50,0,11
+904,Collected accounts of events,50,5,55,2,0,57,57,0,15
+905,Serial publications of history,10,1,11,0,0,11,11,0,1
+906,Organizations & management,11,1,12,0,0,12,12,0,1
+907,"Education, research & related topics",50,5,55,3,0,58,58,0,15
+908,Groups of people,23,1,24,0,0,24,24,0,4
+909,World history,50,5,55,3,0,58,58,0,15
+910,Geography and travel,50,5,55,2,0,57,57,0,15
+911,Historical geography,50,5,55,2,0,57,57,0,15
+912,Maps and plans of surface of earth,37,1,38,0,0,38,38,0,8
+913,Geography of and travel in ancient world,50,5,55,3,0,58,58,0,15
+914,Geography of and travel in Europe,50,4,54,3,0,57,57,0,15
+915,Geography of and travel in Asia,50,4,54,3,0,57,58,0,15
+916,Geography of and travel in Africa,50,5,55,3,0,58,58,0,15
+917,Geography of & travel in North America,50,5,55,3,0,58,58,0,15
+918,Geography of & travel in South America,50,4,54,4,0,58,58,0,15
+919,Geography of and travel in other areas,50,5,55,2,0,57,57,0,15
+920,"Biography, genealogy, insignia",50,5,55,2,0,57,57,0,16
+921,(Optional number),0,0,0,0,0,0,0,0,0
+922,(Optional number),0,0,0,0,0,0,0,0,0
+923,(Optional number),0,0,0,0,0,0,0,0,0
+924,(Optional number),0,0,0,0,0,0,0,0,0
+925,(Optional number),0,0,0,0,0,0,0,0,0
+926,(Optional number),0,0,0,0,0,0,0,0,0
+927,(Optional number),0,0,0,0,0,0,0,0,0
+928,(Optional number),0,0,0,0,0,0,0,0,0
+929,"Genealogy, names & insignia",50,5,55,3,0,58,58,0,15
+930,History of ancient world to ca. 499,50,5,55,2,0,57,57,0,15
+931,China to 420,50,5,55,3,0,58,58,0,15
+932,Egypt to 640,50,5,55,3,0,58,58,0,16
+933,Palestine to 70,50,5,55,2,0,57,57,0,15
+934,India to 647,50,5,55,2,0,57,58,0,16
+935,Mesopotamia & Iranian Plateau to 637,50,5,55,2,0,57,57,0,15
+936,Europe north & west of Italy to ca. 499,50,5,55,3,0,58,58,0,15
+937,Italy & adjacent territories to 476,50,5,55,2,0,57,57,0,15
+938,Greece to 323,50,4,54,4,0,58,58,0,15
+939,Other parts of ancient world,50,5,55,2,0,57,57,0,16
+940,History of Europe,50,5,55,2,0,57,57,0,15
+941,British Isles,50,5,55,3,0,58,58,0,16
+942,England and Wales,50,4,54,3,0,57,58,0,15
+943,Germany and central Europe,50,5,55,3,0,58,58,0,15
+944,France and Monaco,50,5,55,3,0,58,58,0,15
+945,"Italy, San Marino, Vatican City, Malta",50,4,54,3,0,57,57,0,15
+946,"Spain, Andorra, Gibraltar, Portugal",50,5,55,2,0,57,57,0,16
+947,Russia and east Europe,50,5,55,2,0,57,57,0,16
+948,Scandinavia and Finland,50,5,55,2,0,57,57,0,15
+949,Other parts of Europe,50,5,55,2,0,57,57,0,15
+950,History of Asia,50,5,55,3,0,58,58,0,15
+951,China and adjacent areas,50,4,54,4,0,58,58,0,15
+952,Japan,50,5,55,3,0,58,58,0,15
+953,Arabian Peninsula and adjacent areas,50,5,55,2,0,57,57,0,15
+954,India & south Asia,50,5,55,2,0,57,57,0,16
+955,Iran,50,5,55,3,0,58,58,0,15
+956,Middle East (Near East),50,4,54,4,0,58,58,0,15
+957,Siberia (Asiatic Russia),50,5,55,2,0,57,57,0,14
+958,Central Asia,50,5,55,3,0,58,58,0,15
+959,Southeast Asia,50,5,55,2,0,57,57,0,15
+960,History of Africa,50,5,55,3,0,58,58,0,15
+961,Tunisia and Libya,50,5,55,3,0,58,58,0,15
+962,"Egypt, Sudan, South Sudan",50,4,54,4,0,58,58,0,15
+963,Ethiopia and Eritrea,50,5,55,3,0,58,58,0,15
+964,"Morocco, Ceuta, Melilla, Western Sahara",50,4,54,4,0,58,58,0,14
+965,Algeria,50,4,54,4,0,58,58,0,14
+966,West Africa and offshore islands,50,5,55,3,0,58,58,0,16
+967,Central Africa and offshore islands,50,5,55,2,0,57,57,0,15
+968,South Africa & southern Africa,50,4,54,4,0,58,58,0,15
+969,South Indian Ocean islands,36,1,37,0,0,37,37,0,7
+970,History of North America,50,4,54,4,0,58,58,0,15
+971,Canada,50,5,55,2,0,57,58,0,15
+972,"Mexico, Central America, West Indies",50,5,55,3,0,58,58,0,16
+973,United States,50,5,55,2,0,57,57,0,15
+974,Northeastern United States,50,5,55,2,0,57,57,0,15
+975,Southeastern United States,50,4,54,3,0,57,57,0,15
+976,South central United States,50,5,55,3,0,58,58,0,15
+977,North central United States,50,5,55,3,0,58,58,0,15
+978,Western United States,50,5,55,3,0,58,58,0,15
+979,Great Basin & Pacific Slope region,50,5,55,3,0,58,58,0,15
+980,History of South America,50,5,55,2,0,57,57,0,15
+981,Brazil,50,4,54,1,0,55,55,0,13
+982,Argentina,47,1,48,0,0,48,48,0,10
+983,Chile,50,5,55,3,0,58,58,0,16
+984,Bolivia,50,5,55,3,0,58,58,0,14
+985,Peru,50,5,55,3,0,58,58,0,15
+986,Colombia and Ecuador,50,5,55,3,0,58,58,0,16
+987,Venezuela,50,1,51,0,0,51,51,0,12
+988,Guiana,50,4,54,3,0,57,57,0,14
+989,Paraguay and Uruguay,46,1,47,0,0,47,47,0,10
+990,History of other areas,44,1,45,0,0,45,45,0,10
+991,[Unassigned],0,0,0,0,0,0,0,0,0
+992,[Unassigned],0,0,0,0,0,0,0,0,0
+993,New Zealand,50,5,55,2,0,57,57,0,15
+994,Australia,50,5,55,2,0,57,57,0,15
+995,New Guinea & Melanesia,50,5,55,3,0,58,58,0,15
+996,Polynesia & Pacific Ocean islands,50,5,55,2,0,57,57,0,15
+997,Atlantic Ocean islands,50,5,55,3,0,58,58,0,15
+998,Arctic islands and Antarctica,50,5,55,3,0,58,58,0,15
+999,Extraterrestrial worlds,31,1,32,0,0,32,32,0,6
