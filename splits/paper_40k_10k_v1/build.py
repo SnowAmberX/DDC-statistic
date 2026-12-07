@@ -12,6 +12,7 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 from ag_review import review, shortlist
+from subtitles import subtitle_quarantine
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
@@ -80,6 +81,7 @@ def checked_inputs(corpus):
     require(codes == [f"{i:03}" for i in range(1000)], "Incomplete quota table")
     works = defaultdict(list)
     pool = []
+    title_rows = []
     work_ids, source_ids = set(), set()
     for row in rows(corpus / "works.csv.gz"):
         wid, sid = row["work_id"], row["source_id"]
@@ -87,6 +89,7 @@ def checked_inputs(corpus):
             wid not in work_ids and sid not in source_ids,
             "Repeated work or representative",
         )
+        title_rows.append({"work_id": wid, "Title": row["Title"]})
         work_ids.add(wid)
         source_ids.add(sid)
         if row["source"] == "other":
@@ -108,7 +111,19 @@ def checked_inputs(corpus):
         if r["source_id"] in wanted
     }
     audit = review(pool, list(rows(HERE / "ag500_decisions.csv")), provenance)
-    return plan, works, audit
+    quarantine = subtitle_quarantine(title_rows, rows(corpus / "catalogue_verified.csv"))
+    require(
+        all(r["work_id"] not in quarantine for r in audit if r["decision"] == "include"),
+        "An admitted news work requires subtitle review",
+    )
+    return plan, works, audit, quarantine
+
+
+def class_order(codes):
+    return sorted(
+        codes,
+        key=lambda c: (hashlib.sha256(("ddc-train-40k-v1:" + c).encode()).digest(), c),
+    )
 
 
 def train_quotas(plan, capacities, admitted):
@@ -122,10 +137,7 @@ def train_quotas(plan, capacities, admitted):
         all(targets[c] <= bounds[c] for c in targets), "Insufficient baseline capacity"
     )
     require(sum(bounds.values()) >= 40000, "Insufficient total training capacity")
-    order = sorted(
-        targets,
-        key=lambda c: (hashlib.sha256(("ddc-train-40k-v1:" + c).encode()).digest(), c),
-    )
+    order = class_order(targets)
     remaining = 40000 - sum(targets.values())
     for level in range(1, max(bounds.values()) + 1):
         for code in order:
@@ -165,7 +177,31 @@ def draw(pool, count, code, stage, cuts):
     )
 
 
-def assemble(plan, groups, audit):
+def fit_training_places(places, capacities):
+    """Keep feasible class/stage quotas and move only unfillable training places."""
+    ordered = class_order(places)
+    deficits = Counter()
+    totals = {}
+    for code in ordered:
+        available = capacities[code] - places[code]["reviewed_ag500"]
+        require(available >= 0, f"Insufficient common test capacity for {code}")
+        for stage in STAGES[:-1]:
+            requested = places[code][stage]
+            kept = min(requested, available)
+            places[code][stage] = kept
+            available -= kept
+            deficits[stage] += requested - kept
+        totals[code] = sum(places[code].values())
+    for stage, count in deficits.items():
+        for _ in range(count):
+            available = (c for c in ordered if totals[c] < capacities[c])
+            code = min(available, key=totals.get, default=None)
+            require(code is not None, "Insufficient training capacity after quarantine")
+            places[code][stage] += 1
+            totals[code] += 1
+
+
+def assemble(plan, groups, audit, quarantine):
     news = [{k: r[k] for k in WORK_FIELDS} for r in audit if r["decision"] == "include"]
     test_counts = {r["DDC文本"]: int(r["共同测试配额"]) for r in plan}
     capacity = {c: len(groups[c]) - n for c, n in test_counts.items()}
@@ -179,29 +215,38 @@ def assemble(plan, groups, audit):
             "Quota endpoints differ",
         )
     targets = train_quotas(plan, capacity, len(news))
-    sets = {"train": [], "test": []}
-    assignments, classes = [], []
+    places = {}
+    eligible = {}
+    capacities = {}
     for p in plan:
         code = p["DDC文本"]
-        pool = groups[code]
-        cuts = length_bands(pool)
         core, folded = int(p["原训练配额"]), int(p["并入训练的原验证配额"])
         require(
             core + folded == int(p["扩充前训练合计"]) and not int(p["独立验证配额"]),
             f"Inconsistent approved baseline for {code}",
         )
         ag = len(news) if code == "500" else 0
-        counts = {
-            "common_test": test_counts[code],
+        places[code] = {
             "original_train": core,
             "folded_validation": folded,
             "additional_other": targets[code] - core - folded - ag,
             "reviewed_ag500": ag,
         }
+        eligible[code] = [r for r in groups[code] if r["work_id"] not in quarantine]
+        capacities[code] = len(eligible[code]) - test_counts[code] + ag
+    fit_training_places(places, capacities)
+
+    sets = {"train": [], "test": []}
+    assignments, classes = [], []
+    for p in plan:
+        code = p["DDC文本"]
+        pool = eligible[code]
+        cuts = length_bands(pool)
+        counts = {"common_test": test_counts[code], **places[code]}
         for stage, quota in counts.items():
             split = "test" if stage == "common_test" else "train"
             if stage == "reviewed_ag500":
-                selected = news if ag else []
+                selected = news if quota else []
             else:
                 selected, pool = draw(pool, quota, code, stage, cuts)
             sets[split].extend(selected)
@@ -219,14 +264,15 @@ def assemble(plan, groups, audit):
                 "DDC": code,
                 "label": p["类名"],
                 **counts,
-                "train": targets[code],
+                "train": sum(places[code].values()),
                 "unused_other": len(pool),
+                "quarantined_other": len(groups[code]) - len(eligible[code]),
             }
         )
     return sets, assignments, classes
 
 
-def write_release(output, corpus, sets, assignments, classes, audit):
+def write_release(output, corpus, sets, assignments, classes, audit, quarantine):
     counts = Counter(r["selection_stage"] for r in assignments)
     require(
         counts["original_train"] == 35351
@@ -253,7 +299,13 @@ def write_release(output, corpus, sets, assignments, classes, audit):
     )
     write_table(output / "per_class.csv", classes[0].keys(), classes)
     write_table(output / "ag500_review.csv", audit[0].keys(), audit)
+    write_table(
+        output / "subtitle_quarantine.csv",
+        ["work_id", "normalized_main_title"],
+        ({"work_id": wid, "normalized_main_title": quarantine[wid]} for wid in sorted(quarantine)),
+    )
     manifest = {
+        "subtitle_quarantine_works": len(quarantine),
         "version": VERSION,
         "clean_commit": SOURCE_COMMIT,
         "clean_manifest_sha256": SOURCE_MANIFEST,
@@ -276,6 +328,7 @@ def write_release(output, corpus, sets, assignments, classes, audit):
             for n in (
                 "build.py",
                 "ag_review.py",
+                "subtitles.py",
                 "ag500_decisions.csv",
                 "approved_quotas.csv",
             )
@@ -292,13 +345,13 @@ def write_release(output, corpus, sets, assignments, classes, audit):
 def build(corpus, output):
     if output.exists():
         raise FileExistsError(f"Choose a new output directory: {output}")
-    plan, groups, audit = checked_inputs(corpus)
-    sets, assignments, classes = assemble(plan, groups, audit)
+    plan, groups, audit, quarantine = checked_inputs(corpus)
+    sets, assignments, classes = assemble(plan, groups, audit, quarantine)
     output.parent.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory(dir=output.parent, prefix=".ddc-paper-") as tmp:
         stage = Path(tmp) / "result"
         stage.mkdir()
-        manifest = write_release(stage, corpus, sets, assignments, classes, audit)
+        manifest = write_release(stage, corpus, sets, assignments, classes, audit, quarantine)
         if output.exists():
             raise FileExistsError(output)
         os.rename(stage, output)

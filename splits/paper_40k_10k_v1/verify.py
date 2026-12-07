@@ -12,6 +12,7 @@ from build import FROZEN, HERE, RELEASE, ROOT, WORK_FIELDS, digest, require, row
 
 sys.path.insert(0, str(ROOT / "cleaning"))
 from records import norm
+from subtitles import subtitle_quarantine
 
 
 def fingerprint(text):
@@ -88,9 +89,22 @@ def verify(output, corpus, near=False):
     require(len(catalogue) == 26, "Incomplete special set")
     for r in catalogue:
         observe("catalogue", r["Title"], r["description"])
+    quarantine = subtitle_quarantine(rows(corpus / "works.csv.gz"), catalogue)
+    ledger = list(rows(output / "subtitle_quarantine.csv"))
+    require(
+        {r["work_id"]: r["normalized_main_title"] for r in ledger} == quarantine
+        and len(ledger) == len(quarantine) == manifest["subtitle_quarantine_works"],
+        "Incomplete subtitle quarantine ledger",
+    )
+    require(quarantine.keys().isdisjoint(selected), "Unresolved subtitle variant selected")
     seen = set()
+    other, blocked = Counter(), Counter()
     for r in rows(corpus / "works.csv.gz"):
         wid = r["work_id"]
+        if r["source"] == "other":
+            other[r["DDC"]] += 1
+            if wid in quarantine:
+                blocked[r["DDC"]] += 1
         if wid in selected:
             require(
                 selected[wid] == r and wid not in seen, f"Source row changed for {wid}"
@@ -148,8 +162,10 @@ def verify(output, corpus, near=False):
             == int(p["共同测试配额"])
             == class_counts[code, "test"]
             and int(c["train"]) == class_counts[code, "train"]
-            and int(c["original_train"]) == int(p["原训练配额"])
-            and int(c["folded_validation"]) == int(p["并入训练的原验证配额"]),
+            and int(c["quarantined_other"]) == blocked[code]
+            and int(c["unused_other"]) >= 0
+            and int(c["unused_other"]) + blocked[code] + int(c["train"])
+            + int(c["common_test"]) - int(c["reviewed_ag500"]) == other[code],
             f"Class quota differs for {code}",
         )
         for stage in manifest["selection_stages"]:
@@ -157,6 +173,13 @@ def verify(output, corpus, near=False):
                 int(c[stage]) == stage_counts[code, stage],
                 f"Stage counts differ for {code}",
             )
+    require(
+        sum(class_counts[c, "train"] for c in other) == 40000
+        and sum(class_counts[c, "test"] for c in other) == 10000
+        and sum(n for (_, s), n in stage_counts.items() if s == "original_train") == 35351
+        and sum(n for (_, s), n in stage_counts.items() if s == "folded_validation") == 3000,
+        "Global split or baseline training totals differ",
+    )
     news = {wid for wid, r in selected.items() if r["source"] == "AG News"}
     reviewed = list(rows(output / "ag500_review.csv"))
     require(
