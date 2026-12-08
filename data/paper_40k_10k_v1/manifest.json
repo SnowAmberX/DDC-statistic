@@ -1,0 +1,79 @@
+{
+  "ag500_pool": 9322,
+  "ag500_review_outcomes": {
+    "exclude": 21,
+    "include": 1,
+    "uncertain": 6
+  },
+  "build_inputs_sha256": {
+    "ag500_decisions.csv": "06fb1796e997ec77a4ec4376ebae15e75d7ab8cc1348a553fe281cde8c1f0cd2",
+    "ag_review.py": "e581ce35661ff0f74c5193e1a5f0902d63751341ce26a02733db10fb1f391e3a",
+    "approved_quotas.csv": "3c0f36c19e655d7ae8ee8ebc51a34cfcf107e467a5bd9c5b069f7b7d5df23006",
+    "build.py": "cf3aeefc7fb70a143d6e8c18778ebcc3372be6ce75a5f5ea89eabc3fe234c41f",
+    "families.py": "fb36ef902181c40b07a30d9fe49919b2dacfa9830e25163904f938a861209308",
+    "near_match.cpp": "8888e921610abded5fb12258038f99b2bde8ae13ca432dca8193134eb319f207",
+    "preprocess.py": "c1bd78b05808d88b27afcc259da40ad0a1602739711d803a48df15081605eca3"
+  },
+  "catalogue_sha256": "ff27bb576e756317476276b8dcfbc1c2a91648d14222129ee6f00fb9e923dd84",
+  "clean_commit": "6cef354177e824f541bff2437f3119cd5bc07387",
+  "clean_manifest_sha256": "64cfe9ec819da8f0f4cf972b3805d6368bd5bf3e813837776046102619ed0911",
+  "gold_audit_candidates": 400,
+  "independent_validation": 3000,
+  "output_sha256": {
+    "ag500_review.csv": "3c5f1d28efb608f224c7acf39c76a361911431ce98d68c9fc41b458d795fd8e5",
+    "assignments.csv": "93ff2b8570f4e8a59fcba38c97e6e494edd1cee19bc02c5fc33021d8b72b9be4",
+    "family_audit.csv": "5807eb1e6da7c1845dcd92ad76cf60ddddf2f32018a83c56ecbf6043a9c992f9",
+    "gold_audit_candidates.csv": "f7e3287c6a9f789df38d4d8ab65aa8c0119554696539794691ac628c3614e156",
+    "per_class.csv": "93442b77a5746ce7bd8b0f1841fe993e0584d491043d0be40b8de8decf1b7d21",
+    "test.csv": "24413b44c08c3201269aed2b71f10dd0a699051ef48a00c2911929c9d252cda7",
+    "train.csv": "b3568f457a0cb88108278a97c32a34901e9bec0aebcbe273851b1c3fcf96bae1",
+    "val.csv": "c527ea6e7afb65ebcade0f510b20ee71c7ac5122a4edc60f612b59345dcda0bc"
+  },
+  "preprocessing_and_isolation": {
+    "excluded_author_bio_works": 10,
+    "excluded_catalogue_linked_works": 2,
+    "excluded_cross_ddc_families": 656,
+    "multi_member_families": 1660,
+    "ood_classes": 103,
+    "ood_lineage_withheld_families": 6547,
+    "ood_test_works": 314,
+    "quality_exceptions_by_split": {
+      "test": 1,
+      "train": 269
+    },
+    "text_repaired_selected_works": 2278
+  },
+  "reserved_catalogue_works": 26,
+  "selection_stages": {
+    "common_test_in_source": 9686,
+    "common_test_ood": 314,
+    "independent_val": 3000,
+    "reviewed_ag500": 1,
+    "train_other": 39999
+  },
+  "splits": {
+    "test": {
+      "classes": 893,
+      "sources": {
+        "other": 10000
+      },
+      "works": 10000
+    },
+    "train": {
+      "classes": 899,
+      "sources": {
+        "AG News": 1,
+        "other": 39999
+      },
+      "works": 40000
+    },
+    "val": {
+      "classes": 829,
+      "sources": {
+        "other": 3000
+      },
+      "works": 3000
+    }
+  },
+  "version": "ddc-paper-40k-10k-v1"
+}
